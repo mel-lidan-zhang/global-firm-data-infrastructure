@@ -1,0 +1,11 @@
+firm_name,country,year,reporting_scope,profit,tax,assets
+Demo Firm 1,US,2020,consolidated,100,25,500
+Demo Firm 1,US,2021,consolidated,80,18,520
+Demo Firm 2,DE,2020,unconsolidated,105,28,900
+Demo Firm 2,DE,2021,unconsolidated,130,35,1100
+Demo Parent A,CN,2020,consolidated,400,80,10000
+Demo Parent A,CN,2021,consolidated,420,90,10500
+Demo Parent B,US,2020,consolidated,700,140,30000
+Demo Parent B,US,2021,consolidated,730,150,32000
+Demo Parent C,MX,2020,consolidated,900,180,60000
+Demo Parent C,MX,2021,consolidated,950,190,65000

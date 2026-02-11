@@ -1,0 +1,11 @@
+master_firm_id,country,year,firm_name_raw,firm_name_std,reporting_scope,profit,tax,assets,parent_master_firm_id,top_parent_name,top_parent_share,parent_count,parent_profit,parent_tax,parent_assets
+1,CN,2020,Demo Parent A,demo parent a,consolidated,400,80,10000,,,,,,,
+1,CN,2021,Demo Parent A,demo parent a,consolidated,420,90,10500,,,,,,,
+2,DE,2020,Demo Firm 2,demo firm 2,unconsolidated,105,28,900,3.0,Demo Parent C,0.8,1.0,900.0,180.0,60000.0
+2,DE,2021,Demo Firm 2,demo firm 2,unconsolidated,130,35,1100,3.0,Demo Parent C,0.8,1.0,950.0,190.0,65000.0
+3,MX,2020,Demo Parent C,demo parent c,consolidated,900,180,60000,,,,,,,
+3,MX,2021,Demo Parent C,demo parent c,consolidated,950,190,65000,,,,,,,
+4,US,2020,Demo Firm 1,demo firm 1,consolidated,100,25,500,1.0,Demo Parent A,0.75,1.0,400.0,80.0,10000.0
+4,US,2021,Demo Firm 1,demo firm 1,consolidated,80,18,520,1.0,Demo Parent A,0.6,2.0,420.0,90.0,10500.0
+5,US,2020,Demo Parent B,demo parent b,consolidated,700,140,30000,,,,,,,
+5,US,2021,Demo Parent B,demo parent b,consolidated,730,150,32000,,,,,,,
