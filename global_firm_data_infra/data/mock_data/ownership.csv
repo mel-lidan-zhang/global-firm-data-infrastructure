@@ -1,6 +1,0 @@
-parent_name,subsidiary_name,parent_country,subsidiary_country,year,ownership_share
-Demo Parent A,Demo Firm 1,CN,US,2020,0.75
-Demo Parent A,Demo Firm 1,CN,US,2021,0.6
-Demo Parent B,Demo Firm 1,US,US,2021,0.4
-Demo Parent C,Demo Firm 2,MX,DE,2020,0.8
-Demo Parent C,Demo Firm 2,MX,DE,2021,0.8
