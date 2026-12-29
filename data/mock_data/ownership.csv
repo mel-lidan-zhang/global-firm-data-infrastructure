@@ -1,6 +1,891 @@
 parent_name,subsidiary_name,parent_country,subsidiary_country,year,ownership_share
-Demo Parent A,Demo Firm 1,CN,US,2020,0.75
-Demo Parent A,Demo Firm 1,CN,US,2021,0.6
-Demo Parent B,Demo Firm 1,US,US,2021,0.4
-Demo Parent C,Demo Firm 2,MX,DE,2020,0.8
-Demo Parent C,Demo Firm 2,MX,DE,2021,0.8
+Demo Group 01 Holdings,Demo Firm 001,XA,XD,2018,1.0
+Demo Group 01 Holdings,Demo Firm 001,XA,XD,2019,1.0
+Demo  Group  01  Holdings ,Demo Firm 001,XA,XD,2020,1.0
+Demo Group 01 Holdings,Demo Firm 001,XA,XD,2021,1.0
+Demo Group 01 Holdings,DEMO FIRM 001,XA,XD,2022,1.0
+Demo Group 01 Holdings,Demo Firm 002,XA,XA,2018,0.83
+Demo Group 01 Holdings,Demo Firm 002,XA,XA,2019,0.83
+Demo Group 01 Holdings,Demo Firm 003,XA,XD,2018,0.37
+Demo Group 01 Holdings,Demo Firm 003,XA,XD,2019,0.37
+Demo Group 01 Holdings,Demo Firm 003,XA,XD,2020,0.37
+Demo Group 01 Holdings,Demo Firm 003,XA,XD,2021,0.37
+Demo Group 01 Holdings,Demo Firm 003,XA,XD,2022,0.37
+Demo Investor 02,Demo Firm 003,XC,XD,2018,0.29
+Demo Investor 02,Demo Firm 003,XC,XD,2019,0.29
+Demo Investor 02,Demo Firm 003,XC,XD,2020,0.29
+ demo investor 02,Demo Firm 003,XC,XD,2021,0.29
+Demo Investor 02,Demo Firm 003,XC,XD,2022,0.29
+Demo Group 01 Holdings,Demo Firm 004,XA,XB,2018,0.61
+Demo Group 01 Holdings,Demo Firm 004,XA,XB,2019,0.61
+Demo Group 01 Holdings,Demo Firm 004,XA,XB,2020,0.61
+Demo Group 01 Holdings,Demo Firm 004,XA,XB,2021,0.61
+Demo Group 01 Holdings,Demo Firm 004,XA,XB,2022,0.61
+Demo Investor 03,Demo Firm 004,XB,XB,2018,0.31
+Demo Investor 03,Demo Firm 004,XB,XB,2019,0.31
+Demo Investor 03,Demo Firm 004,XB,XB,2020,0.31
+Demo Investor 03,Demo Firm 004,XB,XB,2021,0.31
+Demo Investor 03,DEMO FIRM 004,XB,XB,2022,0.31
+Demo Group 02 Holdings,Demo Firm 005,XE,XE,2018,0.48
+Demo Group 02 Holdings,DEMO FIRM 005,XE,XE,2019,0.48
+Demo Group 02 Holdings,Demo Firm 005,XE,XE,2020,0.48
+Demo Group 02 Holdings,Demo Firm 005,XE,XE,2021,0.48
+Demo Group 02 Holdings,Demo Firm 005,XE,XE,2022,0.48
+Demo Firm 130,Demo Firm 005,XF,XE,2018,0.17
+Demo Firm 130,Demo Firm 005,XF,XE,2019,0.17
+Demo Firm 130,Demo Firm 005,XF,XE,2020,0.17
+Demo Firm 130,Demo Firm 005,XF,XE,2021,0.17
+Demo Firm 130,Demo Firm 005,XF,XE,2022,0.17
+Demo Firm 005,Demo Firm 006,XE,XE,2018,1.0
+Demo Firm 005,Demo Firm 006,XE,XE,2019,1.0
+Demo Firm 005, demo firm 006,XE,XE,2020,1.0
+Demo Firm 005,Demo Firm 006,XE,XE,2021,1.0
+Demo Firm 005,Demo Firm 006,XE,XE,2022,1.0
+Demo Firm 005,Demo Firm 007,XE,XC,2018,0.84
+Demo Firm 005,Demo Firm 007,XE,XC,2019,0.84
+Demo Firm 005,Demo Firm 007,XE,XC,2020,0.84
+Demo Firm 005,Demo Firm 007,XE,XC,2021,0.84
+Demo Firm 005,Demo Firm 007,XE,XC,2022,0.84
+Demo Group 02 Holdings,Demo Firm 008,XE,XE,2018,0.84
+Demo Group 02 Holdings,Demo Firm 008,XE,XE,2019,0.84
+Demo Group 02 Holdings,Demo Firm 008,XE,XE,2020,0.84
+Demo Group 02 Holdings,Demo Firm 008,XE,XE,2021,0.84
+Demo Group 02 Holdings,Demo Firm 008,XE,XE,2022,0.84
+Demo  Investor  01 ,Demo Firm 008,XC,XE,2018,0.11
+Demo Investor 01,Demo Firm 008,XC,XE,2019,0.11
+Demo Investor 01,Demo  Firm  008 ,XC,XE,2020,0.11
+Demo Investor 01,Demo Firm 008,XC,XE,2021,0.11
+Demo Investor 01,Demo Firm 008,XC,XE,2022,0.11
+Demo Group 02 Holdings,Demo Firm 009,XE,XE,2018,0.35
+Demo Group 02 Holdings,Demo Firm 009,XE,XE,2019,0.35
+Demo Group 02 Holdings,Demo Firm 009,XE,XE,2020,0.35
+Demo Investor 05,Demo Firm 009,XD,XE,2018,0.32
+Demo Investor 05,Demo Firm 009,XD,XE,2019,0.32
+Demo Investor 05,Demo Firm 009,XD,XE,2020,0.32
+Demo Investor 05,Demo Firm 009,XD,XE,2021,0.32
+Demo Investor 05,Demo Firm 009,XD,XE,2022,0.32
+Demo Firm 135,Demo Firm 009,XC,XE,2018,0.15
+Demo Firm 135,Demo Firm 009,XC,XE,2019,0.15
+Demo Firm 135,Demo Firm 009,XC,XE,2020,0.15
+Demo Firm 135,Demo Firm 009,XC,XE,2021,0.15
+Demo Firm 135,Demo Firm 009,XC,XE,2022,0.15
+Demo Group 03 Holdings,Demo Firm 010,XE,XF,2018,0.63
+Demo Group 03 Holdings,Demo Firm 010,XE,XF,2019,0.63
+Demo Group 03 Holdings,Demo Firm 010,XE,XF,2020,0.63
+Demo Firm 128,Demo Firm 010,XE,XF,2018,0.23
+Demo Firm 128,Demo Firm 010,XE,XF,2019,0.23
+Demo Firm 128,Demo  Firm  010 ,XE,XF,2020,0.23
+Demo Firm 128,Demo Firm 010,XE,XF,2021,0.23
+Demo Firm 128,Demo Firm 010,XE,XF,2022,0.23
+Demo Firm 010,Demo Firm 011,XF,XE,2018,0.57
+Demo Firm 010,DEMO FIRM 011,XF,XE,2019,0.57
+Demo Firm 010,Demo Firm 011,XF,XE,2020,0.57
+Demo Firm 010,Demo Firm 011,XF,XE,2021,0.57
+Demo Firm 010,Demo Firm 011,XF,XE,2022,0.57
+Demo Firm 010,Demo Firm 012,XF,XF,2018,1.0
+Demo Firm 010,Demo Firm 012,XF,XF,2019,1.0
+Demo Firm 010,Demo Firm 012,XF,XF,2020,1.0
+Demo Firm 010,Demo Firm 012,XF,XF,2021,1.0
+Demo Firm 010,Demo Firm 012,XF,XF,2022,1.0
+Demo Group 03 Holdings,Demo Firm 013,XE,XA,2018,1.0
+Demo Group 03 Holdings,Demo Firm 013,XE,XA,2019,1.0
+Demo Group 03 Holdings,Demo Firm 013,XE,XA,2020,1.0
+Demo Group 03 Holdings,Demo Firm 013,XE,XA,2021,1.0
+Demo Group 03 Holdings,Demo Firm 013,XE,XA,2022,1.0
+Demo Group 03 Holdings,Demo Firm 014,XE,XD,2018,0.42
+Demo Group 03 Holdings,Demo Firm 014,XE,XD,2019,0.42
+Demo Group 03 Holdings,Demo Firm 014,XE,XD,2020,0.42
+ demo group 03 holdings,Demo Firm 014,XE,XD,2021,0.42
+Demo Group 04 Holdings,Demo Firm 014,XD,XD,2018,0.18
+Demo Group 04 Holdings,Demo Firm 014,XD,XD,2019,0.18
+Demo Group 04 Holdings,Demo Firm 014,XD,XD,2020,0.18
+Demo Group 04 Holdings,Demo Firm 014,XD,XD,2021,0.18
+Demo Group 04 Holdings,Demo Firm 014,XD,XD,2022,0.18
+Demo Group 02 Holdings,Demo Firm 014,XE,XD,2018,0.33
+Demo Group 02 Holdings,Demo Firm 014,XE,XD,2019,0.33
+Demo Group 02 Holdings,Demo Firm 014,XE,XD,2020,0.33
+Demo Group 02 Holdings,Demo Firm 014,XE,XD,2021,0.33
+Demo Group 02 Holdings,Demo  Firm  014 ,XE,XD,2022,0.33
+Demo Firm 014,Demo Firm 015,XD,XE,2018,1.0
+Demo Firm 014,Demo Firm 015,XD,XE,2019,1.0
+Demo Firm 014, demo firm 015,XD,XE,2020,1.0
+Demo Firm 014,Demo Firm 015,XD,XE,2021,1.0
+Demo  Firm  014 ,DEMO FIRM 015,XD,XE,2022,1.0
+Demo Firm 014,Demo Firm 016,XD,XE,2018,1.0
+DEMO FIRM 014,Demo Firm 016,XD,XE,2019,1.0
+Demo Firm 014,Demo Firm 016,XD,XE,2020,1.0
+Demo Firm 014,Demo Firm 016,XD,XE,2021,1.0
+Demo Firm 014,Demo Firm 016,XD,XE,2022,1.0
+Demo Firm 014,Demo Firm 017,XD,XE,2018,1.0
+Demo Firm 014,Demo Firm 017,XD,XE,2019,1.0
+Demo Firm 014,Demo Firm 017,XD,XE,2020,1.0
+Demo Firm 014, demo firm 017,XD,XE,2021,1.0
+DEMO FIRM 014,Demo Firm 017,XD,XE,2022,1.0
+DEMO FIRM 017,Demo Firm 018,XE,XE,2018,1.0
+Demo Firm 017,Demo Firm 018,XE,XE,2019,1.0
+Demo  Firm  017 ,DEMO FIRM 018,XE,XE,2020,1.0
+Demo Firm 017,Demo Firm 018,XE,XE,2021,1.0
+Demo Firm 017,Demo Firm 018,XE,XE,2022,1.0
+Demo Group 04 Holdings,Demo Firm 019,XD,XD,2018,1.0
+Demo Group 04 Holdings,Demo Firm 019,XD,XD,2019,1.0
+Demo Group 04 Holdings,Demo Firm 019,XD,XD,2020,1.0
+Demo  Group  04  Holdings ,Demo Firm 019,XD,XD,2021,1.0
+Demo Group 04 Holdings, demo firm 019,XD,XD,2022,1.0
+Demo Firm 019,Demo Firm 020,XD,XD,2018,0.39
+Demo Firm 019,Demo Firm 020,XD,XD,2019,0.39
+Demo Firm 019,Demo Firm 020,XD,XD,2020,0.39
+Demo  Firm  019 ,Demo Firm 020,XD,XD,2021,0.39
+Demo Firm 019,Demo Firm 020,XD,XD,2022,0.39
+Demo Investor 08,Demo Firm 020,XB,XD,2018,0.38
+Demo Investor 08,Demo Firm 020,XB,XD,2019,0.38
+Demo Investor 08,Demo Firm 020,XB,XD,2020,0.38
+Demo Investor 08,Demo Firm 020,XB,XD,2021,0.38
+Demo Investor 08,Demo Firm 020,XB,XD,2022,0.38
+Demo Investor 02,Demo Firm 020,XC,XD,2018,0.07
+Demo Investor 02,Demo Firm 020,XC,XD,2019,0.07
+Demo Investor 02,Demo Firm 020,XC,XD,2020,0.07
+Demo Investor 02,Demo Firm 020,XC,XD,2021,0.07
+Demo Investor 02,Demo Firm 020,XC,XD,2022,0.07
+ demo firm 020,Demo Firm 021,XD,XF,2018,1.0
+Demo Firm 020,Demo Firm 021,XD,XF,2019,1.0
+Demo Firm 020,Demo Firm 021,XD,XF,2020,1.0
+Demo Firm 020,Demo Firm 021,XD,XF,2021,1.0
+Demo Firm 020,Demo Firm 021,XD,XF,2022,1.0
+Demo Firm 019,Demo Firm 022,XD,XD,2018,0.4
+Demo Firm 019,Demo Firm 022,XD,XD,2019,0.4
+Demo Firm 019,Demo Firm 022,XD,XD,2020,0.4
+Demo Firm 019,Demo Firm 022,XD,XD,2021,0.4
+ demo firm 019,Demo Firm 022,XD,XD,2022,0.4
+Demo Group 04 Holdings,Demo Firm 023,XD,XD,2018,0.55
+Demo Group 04 Holdings,Demo Firm 023,XD,XD,2019,0.55
+Demo Group 04 Holdings,Demo Firm 023,XD,XD,2020,0.55
+Demo Group 04 Holdings,Demo Firm 023,XD,XD,2021,0.55
+Demo Firm 111,Demo Firm 023,XB,XD,2018,0.37
+Demo Firm 111, demo firm 023,XB,XD,2019,0.37
+Demo Firm 111,Demo Firm 023,XB,XD,2020,0.37
+Demo Firm 111,Demo Firm 023,XB,XD,2021,0.37
+Demo Firm 111,Demo Firm 023,XB,XD,2022,0.37
+Demo Investor 01,Demo Firm 023,XC,XD,2018,0.04
+ demo investor 01,Demo Firm 023,XC,XD,2019,0.04
+Demo Investor 01,Demo  Firm  023 ,XC,XD,2020,0.04
+Demo Investor 01,Demo Firm 023,XC,XD,2021,0.04
+Demo Investor 01,Demo Firm 023,XC,XD,2022,0.04
+Demo Firm 023,Demo Firm 024,XD,XE,2018,1.0
+Demo Firm 023,Demo  Firm  024 ,XD,XE,2019,1.0
+ demo firm 023,DEMO FIRM 024,XD,XE,2020,1.0
+Demo Firm 023,Demo Firm 024,XD,XE,2021,1.0
+Demo Firm 023,Demo Firm 024,XD,XE,2022,1.0
+Demo Firm 023,Demo Firm 025,XD,XD,2018,0.93
+Demo Firm 023,Demo Firm 025,XD,XD,2019,0.93
+Demo Firm 023,Demo Firm 025,XD,XD,2020,0.93
+Demo Firm 023,Demo Firm 025,XD,XD,2021,0.93
+Demo Firm 023,Demo Firm 025,XD,XD,2022,0.93
+Demo Investor 01,Demo Firm 025,XC,XD,2018,0.05
+Demo Investor 01,Demo Firm 025,XC,XD,2019,0.05
+Demo Investor 01,Demo Firm 025,XC,XD,2020,0.05
+Demo Investor 01,Demo Firm 025,XC,XD,2021,0.05
+Demo Investor 01,Demo Firm 025,XC,XD,2022,0.05
+Demo Firm 025,Demo Firm 026,XD,XD,2018,1.0
+Demo Firm 025,Demo Firm 026,XD,XD,2019,1.0
+Demo Firm 025,Demo Firm 026,XD,XD,2020,1.0
+Demo Firm 025,Demo Firm 026,XD,XD,2021,1.0
+Demo Firm 025,Demo Firm 026,XD,XD,2022,1.0
+Demo Firm 023,DEMO FIRM 027,XD,XE,2018,1.0
+Demo Firm 023,Demo Firm 027,XD,XE,2019,1.0
+Demo Firm 023,Demo Firm 027,XD,XE,2020,1.0
+Demo Firm 023,Demo Firm 027,XD,XE,2021,1.0
+DEMO FIRM 023,Demo Firm 027,XD,XE,2022,1.0
+Demo Group 04 Holdings,Demo Firm 028,XD,XE,2018,0.55
+Demo Group 04 Holdings,Demo Firm 028,XD,XE,2019,0.55
+Demo Group 04 Holdings,Demo Firm 028,XD,XE,2020,0.55
+ demo group 04 holdings, demo firm 028,XD,XE,2021,0.55
+Demo Group 04 Holdings,DEMO FIRM 028,XD,XE,2022,0.55
+Demo Investor 05,Demo Firm 028,XD,XE,2018,0.38
+Demo Investor 05,Demo Firm 028,XD,XE,2019,0.38
+Demo Investor 05,Demo Firm 028,XD,XE,2020,0.38
+Demo Investor 05,Demo Firm 028,XD,XE,2021,0.38
+Demo Investor 05,Demo Firm 028,XD,XE,2022,0.38
+Demo Group 05 Holdings,Demo Firm 029,XB,XB,2018,0.32
+Demo Group 05 Holdings,Demo Firm 029,XB,XB,2019,0.32
+Demo Group 05 Holdings,Demo Firm 029,XB,XB,2020,0.32
+Demo Group 05 Holdings,Demo Firm 029,XB,XB,2021,0.32
+Demo  Group  05  Holdings ,Demo Firm 029,XB,XB,2022,0.32
+Demo Firm 029,Demo Firm 030,XB,XA,2018,0.53
+Demo Firm 029,Demo Firm 030,XB,XA,2019,0.53
+Demo Firm 029,Demo Firm 030,XB,XA,2020,0.53
+Demo Firm 029,Demo Firm 030,XB,XA,2021,0.53
+Demo Firm 029,Demo Firm 030,XB,XA,2022,0.53
+Demo Firm 030,Demo Firm 031,XA,XB,2018,0.85
+Demo Firm 030,Demo Firm 031,XA,XB,2019,0.85
+DEMO FIRM 030,Demo Firm 031,XA,XB,2020,0.85
+Demo Firm 030,Demo Firm 031,XA,XB,2021,0.85
+Demo Firm 030,Demo Firm 031,XA,XB,2022,0.85
+Demo Firm 029,Demo Firm 032,XB,XB,2018,0.52
+Demo Firm 029,Demo Firm 032,XB,XB,2019,0.52
+Demo Firm 029,Demo Firm 032,XB,XB,2020,0.52
+Demo Firm 029,DEMO FIRM 032,XB,XB,2021,0.52
+Demo Firm 029,Demo Firm 032,XB,XB,2022,0.52
+Demo Firm 124,Demo Firm 032,XC,XB,2018,0.35
+Demo Firm 124,Demo Firm 032,XC,XB,2019,0.35
+Demo Firm 124,Demo Firm 032,XC,XB,2020,0.35
+Demo Firm 124,Demo Firm 032,XC,XB,2021,0.35
+Demo Firm 124,Demo Firm 032,XC,XB,2022,0.35
+Demo Group 05 Holdings,Demo Firm 033,XB,XF,2018,1.0
+Demo Group 05 Holdings,Demo Firm 033,XB,XF,2019,1.0
+Demo Group 05 Holdings,Demo Firm 033,XB,XF,2020,1.0
+Demo Group 05 Holdings,Demo Firm 033,XB,XF,2021,1.0
+Demo Group 05 Holdings,Demo Firm 033,XB,XF,2022,1.0
+Demo Firm 033,Demo Firm 034,XF,XB,2018,0.54
+Demo Firm 033,Demo Firm 034,XF,XB,2019,0.54
+Demo Firm 033,Demo Firm 034,XF,XB,2020,0.54
+Demo Firm 033,Demo Firm 034,XF,XB,2021,0.54
+Demo Firm 033,Demo Firm 034,XF,XB,2022,0.54
+Demo Firm 033,Demo Firm 035,XF,XB,2018,1.0
+Demo Firm 033, demo firm 035,XF,XB,2019,1.0
+Demo Firm 033,Demo Firm 035,XF,XB,2020,1.0
+Demo Firm 033,Demo Firm 035,XF,XB,2021,1.0
+Demo Firm 033,Demo Firm 035,XF,XB,2022,1.0
+Demo Firm 033,Demo Firm 036,XF,XA,2018,0.88
+Demo Firm 033,Demo Firm 036,XF,XA,2019,0.88
+Demo Firm 033,Demo Firm 036,XF,XA,2020,0.88
+Demo Firm 033,Demo Firm 036,XF,XA,2021,0.88
+Demo Firm 033,Demo Firm 036,XF,XA,2022,0.88
+Demo Group 05 Holdings,Demo Firm 037,XB,XA,2018,0.55
+Demo Group 05 Holdings,Demo Firm 037,XB,XA,2019,0.55
+Demo Group 05 Holdings,Demo Firm 037,XB,XA,2020,0.55
+Demo Group 05 Holdings,Demo Firm 037,XB,XA,2021,0.55
+Demo Group 05 Holdings,Demo Firm 037,XB,XA,2022,0.55
+Demo Investor 05,Demo Firm 037,XD,XA,2018,0.37
+Demo Investor 05,Demo Firm 037,XD,XA,2019,0.37
+Demo Investor 05,Demo Firm 037,XD,XA,2020,0.37
+Demo Investor 05,Demo Firm 037,XD,XA,2021,0.37
+Demo Investor 05,Demo Firm 037,XD,XA,2022,0.37
+Demo Firm 037,Demo Firm 038,XA,XD,2018,0.42
+Demo Firm 037,Demo  Firm  038 ,XA,XD,2019,0.42
+Demo Firm 037,Demo Firm 038,XA,XD,2020,0.42
+Demo Firm 037,Demo Firm 038,XA,XD,2021,0.42
+Demo Firm 037,Demo Firm 038,XA,XD,2022,0.42
+Demo Firm 038,Demo Firm 039,XD,XC,2018,0.49
+ demo firm 038,Demo Firm 039,XD,XC,2019,0.49
+Demo Firm 038,Demo Firm 039,XD,XC,2020,0.49
+Demo Firm 038,Demo Firm 039,XD,XC,2021,0.49
+Demo Firm 038, demo firm 039,XD,XC,2022,0.49
+Demo Firm 037,Demo Firm 040,XA,XB,2018,0.66
+Demo  Firm  037 ,Demo Firm 040,XA,XB,2019,0.66
+Demo Firm 037,Demo Firm 040,XA,XB,2020,0.66
+Demo Firm 037,Demo Firm 040,XA,XB,2021,0.66
+Demo Firm 037,Demo Firm 040,XA,XB,2022,0.66
+Demo Investor 08, demo firm 040,XB,XB,2018,0.11
+Demo Investor 08,Demo Firm 040,XB,XB,2019,0.11
+Demo Investor 08,Demo Firm 040,XB,XB,2020,0.11
+Demo Investor 08,Demo Firm 040,XB,XB,2021,0.11
+Demo Investor 08, demo firm 040,XB,XB,2022,0.11
+Demo Investor 04,Demo Firm 040,XD,XB,2018,0.18
+Demo Investor 04,DEMO FIRM 040,XD,XB,2019,0.18
+Demo Investor 04,Demo Firm 040,XD,XB,2020,0.18
+Demo Investor 04,Demo Firm 040,XD,XB,2021,0.18
+Demo Investor 04,DEMO FIRM 040,XD,XB,2022,0.18
+Demo Firm 037,Demo Firm 041,XA,XB,2018,0.74
+Demo Firm 037,Demo Firm 041,XA,XB,2019,0.74
+Demo Firm 037,Demo Firm 041,XA,XB,2020,0.74
+Demo Firm 037,Demo Firm 041,XA,XB,2021,0.74
+Demo Firm 037,Demo Firm 041,XA,XB,2022,0.74
+Demo Group 05 Holdings,Demo Firm 042,XB,XB,2018,0.77
+Demo Group 05 Holdings,Demo Firm 042,XB,XB,2019,0.77
+Demo Group 05 Holdings,Demo Firm 042,XB,XB,2020,0.77
+Demo Group 05 Holdings,Demo Firm 042,XB,XB,2021,0.77
+Demo Group 05 Holdings,Demo Firm 042,XB,XB,2022,0.77
+Demo Investor 04,Demo Firm 042,XD,XB,2018,0.08
+Demo Investor 04,Demo Firm 042,XD,XB,2019,0.08
+Demo Investor 04,Demo Firm 042,XD,XB,2020,0.08
+Demo Investor 04,Demo Firm 042,XD,XB,2021,0.08
+Demo Investor 04,Demo Firm 042,XD,XB,2022,0.08
+Demo Firm 126,Demo Firm 042,XC,XB,2018,0.13
+Demo Firm 126,Demo Firm 042,XC,XB,2019,0.13
+Demo Firm 126, demo firm 042,XC,XB,2020,0.13
+Demo Firm 126, demo firm 042,XC,XB,2021,0.13
+Demo Firm 126,Demo Firm 042,XC,XB,2022,0.13
+Demo Firm 042,Demo Firm 043,XB,XA,2018,1.0
+Demo Firm 042,Demo Firm 043,XB,XA,2019,1.0
+Demo Firm 042,Demo Firm 043,XB,XA,2020,1.0
+Demo Firm 042,Demo Firm 043,XB,XA,2021,1.0
+Demo Firm 042,Demo Firm 043,XB,XA,2022,1.0
+Demo Group 06 Holdings,Demo Firm 044,XF,XA,2018,1.0
+Demo Group 06 Holdings,Demo Firm 044,XF,XA,2019,1.0
+Demo Group 06 Holdings,Demo Firm 044,XF,XA,2020,1.0
+Demo Group 06 Holdings,Demo Firm 044,XF,XA,2021,1.0
+Demo Group 06 Holdings,Demo Firm 044,XF,XA,2022,1.0
+Demo Firm 044,Demo Firm 045,XA,XE,2018,0.84
+Demo Firm 044,Demo Firm 045,XA,XE,2019,0.84
+Demo Firm 044,Demo Firm 045,XA,XE,2020,0.84
+Demo Firm 044,Demo Firm 045,XA,XE,2021,0.84
+ demo firm 044,Demo Firm 045,XA,XE,2022,0.84
+Demo Investor 01,Demo Firm 045,XC,XE,2018,0.1
+Demo Investor 01,Demo Firm 045,XC,XE,2019,0.1
+Demo Investor 01,Demo Firm 045,XC,XE,2020,0.1
+Demo Investor 01,Demo Firm 045,XC,XE,2021,0.1
+Demo Investor 01,Demo Firm 045,XC,XE,2022,0.1
+Demo Firm 138, demo firm 045,XB,XE,2018,0.04
+Demo Firm 138,Demo Firm 045,XB,XE,2019,0.04
+Demo Firm 138,Demo Firm 045,XB,XE,2020,0.04
+Demo Firm 138,Demo Firm 045,XB,XE,2021,0.04
+Demo Firm 138,Demo  Firm  045 ,XB,XE,2022,0.04
+Demo Firm 044,Demo Firm 046,XA,XF,2018,1.0
+Demo Firm 044,Demo Firm 046,XA,XF,2019,1.0
+Demo Firm 044,Demo Firm 046,XA,XF,2020,1.0
+ demo firm 044,Demo Firm 046,XA,XF,2021,1.0
+Demo  Firm  044 ,Demo Firm 046,XA,XF,2022,1.0
+Demo Firm 044,Demo Firm 047,XA,XF,2018,0.82
+Demo Firm 044,Demo Firm 047,XA,XF,2019,0.82
+Demo Firm 044,Demo Firm 047,XA,XF,2020,0.82
+Demo Firm 044,Demo Firm 047,XA,XF,2021,0.82
+Demo Firm 044,Demo Firm 047,XA,XF,2022,0.82
+Demo Investor 06,Demo Firm 047,XE,XF,2018,0.07
+Demo Investor 06,Demo Firm 047,XE,XF,2019,0.07
+Demo Investor 06,Demo Firm 047,XE,XF,2020,0.07
+DEMO INVESTOR 06,Demo Firm 047,XE,XF,2021,0.07
+Demo Investor 06,Demo Firm 047,XE,XF,2022,0.07
+Demo Investor 02,Demo Firm 047,XC,XF,2018,0.04
+Demo Investor 02,Demo Firm 047,XC,XF,2019,0.04
+Demo Investor 02,Demo Firm 047,XC,XF,2020,0.04
+Demo Investor 02,Demo Firm 047,XC,XF,2021,0.04
+Demo Investor 02,Demo Firm 047,XC,XF,2022,0.04
+Demo Firm 047,Demo Firm 048,XF,XF,2018,0.94
+Demo Firm 047,Demo Firm 048,XF,XF,2019,0.94
+Demo Firm 047,Demo Firm 048,XF,XF,2020,0.94
+Demo Firm 047,Demo Firm 048,XF,XF,2021,0.94
+Demo Firm 047,Demo Firm 048,XF,XF,2022,0.94
+Demo Group 06 Holdings,Demo Firm 049,XF,XE,2018,0.77
+Demo Group 06 Holdings,Demo Firm 049,XF,XE,2019,0.77
+Demo Group 06 Holdings,Demo Firm 049,XF,XE,2020,0.77
+Demo Group 06 Holdings,Demo Firm 049,XF,XE,2021,0.77
+Demo  Group  06  Holdings ,Demo Firm 049,XF,XE,2022,0.77
+Demo Firm 049,Demo Firm 050,XE,XA,2018,1.0
+Demo Firm 049,Demo Firm 050,XE,XA,2019,1.0
+Demo Firm 049,Demo  Firm  050 ,XE,XA,2020,1.0
+Demo Firm 049,Demo Firm 050,XE,XA,2021,1.0
+DEMO FIRM 049,Demo Firm 050,XE,XA,2022,1.0
+Demo Firm 049,Demo  Firm  051 ,XE,XB,2018,1.0
+Demo Firm 049,Demo Firm 051,XE,XB,2019,1.0
+ demo firm 049,Demo Firm 051,XE,XB,2020,1.0
+Demo Firm 049,Demo Firm 051,XE,XB,2021,1.0
+Demo Firm 049,Demo Firm 051,XE,XB,2022,1.0
+Demo Firm 051,Demo Firm 052,XB,XF,2018,0.32
+Demo Firm 051,Demo Firm 052,XB,XF,2019,0.32
+Demo Firm 051,Demo Firm 052,XB,XF,2020,0.32
+Demo Firm 051,Demo Firm 052,XB,XF,2021,0.32
+Demo Firm 051,Demo  Firm  052 ,XB,XF,2022,0.32
+Demo Firm 049,Demo Firm 053,XE,XF,2018,0.75
+Demo Firm 049,Demo Firm 053,XE,XF,2019,0.75
+Demo Firm 049,Demo Firm 053,XE,XF,2020,0.75
+Demo Firm 049,Demo Firm 053,XE,XF,2021,0.75
+Demo Firm 049,Demo Firm 053,XE,XF,2022,0.75
+Demo Group 03 Holdings,Demo Firm 053,XE,XF,2018,0.09
+Demo Group 03 Holdings,Demo Firm 053,XE,XF,2019,0.09
+Demo Group 03 Holdings,Demo Firm 053,XE,XF,2020,0.09
+Demo Group 03 Holdings,Demo Firm 053,XE,XF,2021,0.09
+Demo Group 03 Holdings,Demo Firm 053,XE,XF,2022,0.09
+Demo Group 07 Holdings,Demo Firm 054,XE,XF,2018,1.0
+Demo Group 07 Holdings,Demo Firm 054,XE,XF,2019,1.0
+Demo Group 07 Holdings,Demo Firm 054,XE,XF,2020,1.0
+Demo Group 07 Holdings,Demo Firm 054,XE,XF,2021,1.0
+Demo Group 07 Holdings, demo firm 054,XE,XF,2022,1.0
+Demo Group 07 Holdings,Demo Firm 055,XE,XE,2018,1.0
+Demo Group 07 Holdings,Demo Firm 055,XE,XE,2019,1.0
+Demo Group 07 Holdings,Demo Firm 055,XE,XE,2020,1.0
+Demo Firm 055,Demo Firm 056,XE,XE,2018,0.66
+Demo Firm 055,Demo Firm 056,XE,XE,2019,0.66
+Demo Firm 055,Demo Firm 056,XE,XE,2020,0.66
+Demo Firm 055,Demo Firm 056,XE,XE,2021,0.66
+Demo Firm 055,Demo Firm 056,XE,XE,2022,0.66
+Demo Investor 08,Demo Firm 056,XB,XE,2018,0.28
+Demo Investor 08,Demo Firm 056,XB,XE,2019,0.28
+Demo Investor 08,Demo Firm 056,XB,XE,2020,0.28
+Demo Investor 08,Demo Firm 056,XB,XE,2021,0.28
+Demo Investor 08,Demo Firm 056,XB,XE,2022,0.28
+Demo Investor 07,Demo Firm 056,XF,XE,2018,0.05
+Demo Investor 07,Demo Firm 056,XF,XE,2019,0.05
+Demo Investor 07,Demo Firm 056,XF,XE,2020,0.05
+Demo Investor 07,Demo Firm 056,XF,XE,2021,0.05
+Demo Investor 07,Demo Firm 056,XF,XE,2022,0.05
+Demo Firm 055, demo firm 057,XE,XB,2018,0.91
+Demo Firm 055,Demo Firm 057,XE,XB,2019,0.91
+Demo Firm 055,Demo Firm 057,XE,XB,2020,0.91
+Demo Firm 055,Demo Firm 057,XE,XB,2021,0.91
+Demo Firm 055,Demo Firm 057,XE,XB,2022,0.91
+Demo Investor 07,Demo Firm 057,XF,XB,2018,0.05
+Demo Investor 07,Demo Firm 057,XF,XB,2019,0.05
+Demo Investor 07, demo firm 057,XF,XB,2020,0.05
+Demo Investor 07,Demo Firm 057,XF,XB,2021,0.05
+Demo Investor 07,Demo Firm 057,XF,XB,2022,0.05
+Demo Firm 055,Demo Firm 058,XE,XE,2018,0.56
+Demo Firm 055,Demo Firm 058,XE,XE,2019,0.56
+ demo firm 055,Demo Firm 058,XE,XE,2020,0.56
+Demo Firm 055,Demo Firm 058,XE,XE,2021,0.56
+Demo Firm 055,Demo Firm 058,XE,XE,2022,0.56
+Demo Investor 01, demo firm 058,XC,XE,2018,0.22
+Demo Investor 01,Demo Firm 058,XC,XE,2019,0.22
+Demo Investor 01,Demo Firm 058,XC,XE,2020,0.22
+Demo Investor 01,Demo Firm 058,XC,XE,2021,0.22
+Demo Investor 01,Demo Firm 058,XC,XE,2022,0.22
+Demo Investor 04,Demo Firm 058,XD,XE,2018,0.09
+Demo Investor 04,Demo Firm 058,XD,XE,2019,0.09
+Demo Investor 04,Demo Firm 058,XD,XE,2020,0.09
+Demo Investor 04, demo firm 058,XD,XE,2021,0.09
+Demo Investor 04,Demo Firm 058,XD,XE,2022,0.09
+Demo Group 07 Holdings,Demo Firm 059,XE,XE,2018,0.77
+Demo  Group  07  Holdings ,Demo Firm 059,XE,XE,2019,0.77
+Demo Group 07 Holdings,Demo Firm 059,XE,XE,2020,0.77
+Demo Group 07 Holdings,Demo Firm 059,XE,XE,2021,0.77
+Demo Group 07 Holdings,Demo Firm 059,XE,XE,2022,0.77
+Demo Group 07 Holdings,Demo Firm 060,XE,XE,2018,1.0
+Demo Group 07 Holdings,Demo Firm 060,XE,XE,2019,1.0
+Demo Group 07 Holdings,Demo Firm 060,XE,XE,2020,1.0
+Demo Group 07 Holdings, demo firm 060,XE,XE,2021,1.0
+Demo Group 07 Holdings,Demo Firm 060,XE,XE,2022,1.0
+Demo Group 08 Holdings,Demo Firm 061,XD,XD,2018,1.0
+Demo Group 08 Holdings,Demo Firm 061,XD,XD,2019,1.0
+Demo Group 08 Holdings,DEMO FIRM 061,XD,XD,2020,1.0
+Demo Group 08 Holdings,Demo Firm 061,XD,XD,2021,1.0
+Demo Group 08 Holdings,Demo Firm 061,XD,XD,2022,1.0
+Demo Firm 061,Demo Firm 062,XD,XD,2018,1.0
+Demo Firm 061,Demo Firm 062,XD,XD,2019,1.0
+Demo Firm 061,Demo Firm 062,XD,XD,2020,1.0
+Demo Firm 061, demo firm 062,XD,XD,2021,1.0
+Demo Firm 061,DEMO FIRM 062,XD,XD,2022,1.0
+Demo Firm 062,Demo Firm 063,XD,XD,2018,1.0
+Demo Firm 062,Demo Firm 063,XD,XD,2019,1.0
+Demo Firm 062,Demo Firm 063,XD,XD,2020,1.0
+Demo Firm 062,Demo Firm 063,XD,XD,2021,1.0
+Demo Firm 062,Demo Firm 063,XD,XD,2022,1.0
+Demo Firm 061, demo firm 064,XD,XA,2018,1.0
+Demo Firm 061,Demo Firm 064,XD,XA,2019,1.0
+Demo Firm 061,DEMO FIRM 064,XD,XA,2020,1.0
+Demo Firm 061,Demo Firm 064,XD,XA,2021,1.0
+Demo Firm 061,Demo Firm 064,XD,XA,2022,1.0
+Demo Group 08 Holdings,Demo Firm 065,XD,XD,2018,1.0
+Demo Group 08 Holdings,Demo Firm 065,XD,XD,2019,1.0
+Demo Group 08 Holdings,Demo Firm 065,XD,XD,2020,1.0
+Demo  Group  08  Holdings ,Demo Firm 065,XD,XD,2021,1.0
+Demo Group 08 Holdings,Demo Firm 065,XD,XD,2022,1.0
+Demo Firm 065,Demo Firm 066,XD,XD,2018,1.0
+Demo Firm 065,Demo Firm 066,XD,XD,2019,1.0
+Demo Firm 065,Demo Firm 066,XD,XD,2020,1.0
+Demo Firm 065,Demo Firm 066,XD,XD,2021,1.0
+Demo Firm 065,Demo Firm 066,XD,XD,2022,1.0
+Demo Firm 065, demo firm 067,XD,XC,2018,1.0
+Demo Firm 065, demo firm 067,XD,XC,2019,1.0
+Demo Firm 065,Demo Firm 067,XD,XC,2020,1.0
+Demo Firm 065,Demo Firm 067,XD,XC,2021,1.0
+ demo firm 065,Demo Firm 067,XD,XC,2022,1.0
+Demo Firm 065,Demo Firm 068,XD,XA,2018,0.45
+Demo Firm 065,Demo Firm 068,XD,XA,2019,0.45
+Demo Firm 065,Demo Firm 068,XD,XA,2020,0.45
+Demo Firm 065,Demo Firm 068,XD,XA,2021,0.45
+Demo Firm 065,Demo Firm 068,XD,XA,2022,0.45
+Demo Investor 02,Demo Firm 068,XC,XA,2018,0.44
+Demo Investor 02,DEMO FIRM 068,XC,XA,2019,0.44
+Demo Investor 02,Demo Firm 068,XC,XA,2020,0.44
+Demo Investor 02,Demo Firm 068,XC,XA,2021,0.44
+Demo Investor 02,Demo Firm 068,XC,XA,2022,0.44
+Demo Investor 01,Demo Firm 068,XC,XA,2018,0.09
+Demo Investor 01,Demo Firm 068,XC,XA,2019,0.09
+ demo investor 01,Demo Firm 068,XC,XA,2020,0.09
+Demo Investor 01,Demo Firm 068,XC,XA,2021,0.09
+Demo Investor 01,Demo Firm 068,XC,XA,2022,0.09
+Demo Group 08 Holdings,Demo Firm 069,XD,XF,2018,0.9
+Demo Group 08 Holdings,Demo Firm 069,XD,XF,2019,0.9
+Demo Group 08 Holdings,Demo Firm 069,XD,XF,2020,0.9
+Demo Group 08 Holdings,Demo Firm 069,XD,XF,2021,0.9
+Demo Group 08 Holdings,Demo Firm 069,XD,XF,2022,0.9
+Demo Firm 133,Demo Firm 069,XD,XF,2018,0.04
+Demo Firm 133,Demo Firm 069,XD,XF,2019,0.04
+Demo Firm 133,Demo Firm 069,XD,XF,2020,0.04
+Demo Firm 133,Demo Firm 069,XD,XF,2021,0.04
+Demo Firm 133,Demo Firm 069,XD,XF,2022,0.04
+Demo Group 03 Holdings,Demo Firm 069,XE,XF,2018,0.03
+DEMO GROUP 03 HOLDINGS,Demo Firm 069,XE,XF,2019,0.03
+Demo Group 03 Holdings,Demo Firm 069,XE,XF,2020,0.03
+Demo Group 03 Holdings,Demo Firm 069,XE,XF,2021,0.03
+Demo Group 03 Holdings,Demo Firm 069,XE,XF,2022,0.03
+Demo Firm 069,Demo Firm 070,XF,XC,2018,1.0
+Demo Firm 069,Demo Firm 070,XF,XC,2019,1.0
+Demo Firm 069,Demo Firm 070,XF,XC,2020,1.0
+ demo firm 069,Demo Firm 070,XF,XC,2021,1.0
+Demo Firm 069,Demo Firm 070,XF,XC,2022,1.0
+ demo group 08 holdings,Demo Firm 071,XD,XC,2018,1.0
+Demo Group 08 Holdings,Demo Firm 071,XD,XC,2019,1.0
+Demo Group 08 Holdings, demo firm 071,XD,XC,2020,1.0
+Demo Group 08 Holdings,DEMO FIRM 071,XD,XC,2021,1.0
+Demo Group 08 Holdings,Demo Firm 071,XD,XC,2022,1.0
+Demo Firm 071,Demo Firm 072,XC,XD,2018,0.75
+Demo Firm 071,Demo Firm 072,XC,XD,2019,0.75
+Demo Firm 071,Demo Firm 072,XC,XD,2020,0.75
+Demo Firm 071,Demo Firm 072,XC,XD,2021,0.75
+Demo Firm 071,Demo Firm 072,XC,XD,2022,0.75
+Demo Investor 02,Demo Firm 072,XC,XD,2018,0.19
+Demo Investor 02,Demo Firm 072,XC,XD,2019,0.19
+ demo investor 02,Demo Firm 072,XC,XD,2020,0.19
+Demo Investor 02,Demo Firm 072,XC,XD,2021,0.19
+Demo Investor 02,Demo Firm 072,XC,XD,2022,0.19
+Demo Investor 08,Demo  Firm  072 ,XB,XD,2018,0.03
+Demo Investor 08,Demo Firm 072,XB,XD,2019,0.03
+Demo Investor 08,Demo Firm 072,XB,XD,2020,0.03
+Demo Investor 08,Demo Firm 072,XB,XD,2021,0.03
+Demo Investor 08,Demo Firm 072,XB,XD,2022,0.03
+Demo Firm 072,Demo Firm 073,XD,XA,2018,0.33
+ demo firm 072,Demo Firm 073,XD,XA,2019,0.33
+Demo Firm 072,Demo Firm 073,XD,XA,2020,0.33
+Demo Firm 072,Demo Firm 073,XD,XA,2021,0.33
+Demo Firm 072,Demo Firm 073,XD,XA,2022,0.33
+Demo Investor 03,Demo Firm 073,XB,XA,2018,0.32
+DEMO INVESTOR 03,Demo Firm 073,XB,XA,2019,0.32
+Demo Investor 03,Demo Firm 073,XB,XA,2020,0.32
+Demo Investor 03,Demo Firm 073,XB,XA,2021,0.32
+Demo  Investor  03 ,Demo Firm 073,XB,XA,2022,0.32
+Demo Firm 071,Demo Firm 074,XC,XD,2018,0.55
+Demo Firm 071, demo firm 074,XC,XD,2019,0.55
+Demo Firm 071,Demo Firm 074,XC,XD,2020,0.55
+Demo Firm 071,Demo Firm 074,XC,XD,2021,0.55
+Demo Firm 071,Demo Firm 074,XC,XD,2022,0.55
+DEMO FIRM 131,DEMO FIRM 074,XE,XD,2018,0.31
+Demo Firm 131,Demo Firm 074,XE,XD,2019,0.31
+Demo Firm 131,Demo Firm 074,XE,XD,2020,0.31
+Demo Firm 131,Demo Firm 074,XE,XD,2021,0.31
+Demo Firm 131,Demo Firm 074,XE,XD,2022,0.31
+Demo Group 09 Holdings,Demo Firm 075,XF,XF,2018,0.36
+Demo Group 09 Holdings,Demo Firm 075,XF,XF,2019,0.36
+Demo Group 09 Holdings,Demo Firm 075,XF,XF,2020,0.36
+Demo Group 09 Holdings,Demo Firm 075,XF,XF,2021,0.36
+Demo Group 09 Holdings,Demo Firm 075,XF,XF,2022,0.36
+Demo Investor 05,Demo Firm 075,XD,XF,2018,0.24
+Demo Investor 05,Demo Firm 075,XD,XF,2019,0.24
+Demo Investor 05,Demo Firm 075,XD,XF,2020,0.24
+Demo Investor 05,Demo Firm 075,XD,XF,2021,0.24
+Demo Investor 05,Demo Firm 075,XD,XF,2022,0.24
+Demo Investor 02,Demo Firm 075,XC,XF,2018,0.3
+Demo Investor 02,Demo Firm 075,XC,XF,2019,0.3
+Demo Investor 02,Demo Firm 075,XC,XF,2020,0.3
+Demo Investor 02,Demo Firm 075,XC,XF,2021,0.3
+Demo Investor 02,Demo Firm 075,XC,XF,2022,0.3
+Demo Firm 075, demo firm 076,XF,XF,2018,0.83
+Demo Firm 075,Demo Firm 076,XF,XF,2019,0.83
+Demo Firm 075,Demo Firm 076,XF,XF,2020,0.83
+Demo Firm 075,Demo Firm 076,XF,XF,2021,0.83
+Demo Firm 075,Demo Firm 076,XF,XF,2022,0.83
+Demo  Firm  075 ,Demo Firm 077,XF,XF,2018,1.0
+Demo Firm 075,Demo Firm 077,XF,XF,2019,1.0
+Demo Firm 075,Demo Firm 077,XF,XF,2020,1.0
+Demo Firm 075,Demo Firm 077,XF,XF,2021,1.0
+Demo Firm 075,Demo Firm 077,XF,XF,2022,1.0
+Demo Firm 077,Demo Firm 078,XF,XF,2018,1.0
+Demo Firm 077,Demo Firm 078,XF,XF,2019,1.0
+Demo Firm 077,Demo Firm 078,XF,XF,2020,1.0
+Demo Firm 077,Demo Firm 078,XF,XF,2021,1.0
+Demo Firm 077,Demo Firm 078,XF,XF,2022,1.0
+Demo Group 09 Holdings,Demo Firm 079,XF,XA,2018,1.0
+Demo Group 09 Holdings,Demo Firm 079,XF,XA,2019,1.0
+Demo Group 09 Holdings,Demo Firm 079,XF,XA,2020,1.0
+Demo Group 09 Holdings,Demo Firm 079,XF,XA,2021,1.0
+Demo Group 09 Holdings,Demo Firm 079,XF,XA,2022,1.0
+Demo Group 09 Holdings,Demo Firm 080,XF,XF,2018,0.74
+Demo Group 09 Holdings,Demo Firm 080,XF,XF,2019,0.74
+Demo Group 09 Holdings,Demo Firm 080,XF,XF,2020,0.74
+Demo Group 09 Holdings,Demo Firm 080,XF,XF,2021,0.74
+Demo Group 09 Holdings,Demo Firm 080,XF,XF,2022,0.74
+Demo Group 09 Holdings,Demo Firm 081,XF,XE,2018,1.0
+Demo Group 09 Holdings,Demo Firm 081,XF,XE,2019,1.0
+Demo Group 09 Holdings,Demo Firm 081,XF,XE,2020,1.0
+ demo group 09 holdings,DEMO FIRM 081,XF,XE,2021,1.0
+Demo Group 09 Holdings,Demo Firm 081,XF,XE,2022,1.0
+Demo Firm 081,Demo Firm 082,XE,XF,2018,0.91
+Demo Firm 081,Demo Firm 082,XE,XF,2019,0.91
+Demo Firm 081,Demo Firm 082,XE,XF,2020,0.91
+Demo Firm 081,Demo Firm 082,XE,XF,2021,0.91
+Demo Firm 081,Demo Firm 082,XE,XF,2022,0.91
+Demo  Firm  081 ,Demo Firm 083,XE,XF,2018,0.68
+Demo Firm 081,Demo Firm 083,XE,XF,2019,0.68
+Demo Firm 081,Demo Firm 083,XE,XF,2020,0.68
+Demo Firm 081,Demo Firm 083,XE,XF,2021,0.68
+Demo Firm 081,Demo Firm 083,XE,XF,2022,0.68
+Demo Investor 07,Demo Firm 083,XF,XF,2018,0.15
+Demo Investor 07,Demo  Firm  083 ,XF,XF,2019,0.15
+Demo Investor 07,Demo Firm 083,XF,XF,2020,0.15
+Demo Investor 07,Demo  Firm  083 ,XF,XF,2021,0.15
+Demo Investor 07,Demo Firm 083,XF,XF,2022,0.15
+Demo Firm 083,Demo Firm 084,XF,XA,2018,0.65
+Demo Firm 083,Demo Firm 084,XF,XA,2019,0.65
+Demo Firm 083,Demo Firm 084,XF,XA,2020,0.65
+Demo Firm 083,Demo Firm 084,XF,XA,2021,0.65
+Demo Firm 083,Demo Firm 084,XF,XA,2022,0.65
+Demo Group 10 Holdings,Demo Firm 085,XB,XD,2018,1.0
+Demo Group 10 Holdings,Demo Firm 085,XB,XD,2019,1.0
+Demo Group 10 Holdings,Demo Firm 085,XB,XD,2020,1.0
+Demo Group 10 Holdings,Demo Firm 085,XB,XD,2021,1.0
+Demo Group 10 Holdings,Demo Firm 085,XB,XD,2022,1.0
+Demo Group 10 Holdings,Demo Firm 086,XB,XB,2018,0.7
+Demo Group 10 Holdings,Demo Firm 086,XB,XB,2019,0.7
+Demo Group 10 Holdings,Demo Firm 086,XB,XB,2020,0.7
+Demo Group 10 Holdings,Demo Firm 086,XB,XB,2021,0.7
+Demo Group 10 Holdings,Demo Firm 086,XB,XB,2022,0.7
+Demo Group 10 Holdings,Demo Firm 087,XB,XB,2018,1.0
+Demo Group 10 Holdings,Demo Firm 087,XB,XB,2019,1.0
+Demo Group 10 Holdings,Demo Firm 087,XB,XB,2020,1.0
+Demo Group 10 Holdings,Demo Firm 087,XB,XB,2021,1.0
+Demo Group 10 Holdings,Demo Firm 087,XB,XB,2022,1.0
+Demo Firm 087,Demo Firm 088,XB,XC,2018,0.78
+Demo Firm 087,Demo Firm 088,XB,XC,2019,0.78
+Demo Firm 087,Demo Firm 088,XB,XC,2020,0.78
+Demo Firm 087,Demo Firm 088,XB,XC,2021,0.78
+Demo Firm 087,Demo Firm 088,XB,XC,2022,0.78
+Demo Firm 087,Demo Firm 089,XB,XA,2018,0.73
+Demo Firm 087,Demo Firm 089,XB,XA,2019,0.73
+Demo Firm 087,Demo Firm 089,XB,XA,2020,0.73
+Demo Firm 087,Demo Firm 089,XB,XA,2021,0.73
+Demo Firm 087,Demo Firm 089,XB,XA,2022,0.73
+Demo Investor 07,Demo Firm 089,XF,XA,2018,0.15
+Demo Investor 07,Demo Firm 089,XF,XA,2019,0.15
+Demo Investor 07,Demo  Firm  089 ,XF,XA,2020,0.15
+Demo Investor 07,Demo Firm 089,XF,XA,2021,0.15
+Demo Investor 07,Demo Firm 089,XF,XA,2022,0.15
+Demo Investor 02,Demo Firm 089,XC,XA,2018,0.1
+Demo Investor 02,Demo Firm 089,XC,XA,2019,0.1
+Demo Investor 02,Demo Firm 089,XC,XA,2020,0.1
+Demo Investor 02,Demo Firm 089,XC,XA,2021,0.1
+ demo investor 02,Demo Firm 089,XC,XA,2022,0.1
+Demo Group 10 Holdings,Demo Firm 090,XB,XB,2018,1.0
+DEMO GROUP 10 HOLDINGS,Demo Firm 090,XB,XB,2019,1.0
+Demo Group 10 Holdings,Demo Firm 090,XB,XB,2020,1.0
+Demo Group 10 Holdings,Demo Firm 090,XB,XB,2021,1.0
+Demo Group 10 Holdings,Demo Firm 090,XB,XB,2022,1.0
+Demo Firm 090,Demo Firm 091,XB,XE,2018,0.8
+Demo Firm 090, demo firm 091,XB,XE,2019,0.8
+Demo Firm 090,Demo  Firm  091 ,XB,XE,2020,0.8
+Demo Firm 090,Demo Firm 091,XB,XE,2021,0.8
+ demo firm 090,Demo Firm 091,XB,XE,2022,0.8
+Demo Group 01 Holdings,Demo Firm 091,XA,XE,2018,0.11
+Demo Group 01 Holdings,Demo Firm 091,XA,XE,2019,0.11
+Demo Group 01 Holdings,Demo Firm 091,XA,XE,2020,0.11
+Demo Group 01 Holdings,Demo Firm 091,XA,XE,2021,0.11
+Demo Group 01 Holdings,Demo Firm 091,XA,XE,2022,0.11
+Demo Group 10 Holdings,Demo Firm 092,XB,XB,2018,0.66
+Demo Group 10 Holdings,Demo Firm 092,XB,XB,2019,0.66
+Demo Group 10 Holdings,Demo Firm 092,XB,XB,2020,0.66
+Demo Group 10 Holdings,Demo Firm 092,XB,XB,2021,0.66
+Demo Group 10 Holdings,Demo Firm 092,XB,XB,2022,0.66
+Demo Investor 07,Demo Firm 092,XF,XB,2018,0.14
+Demo Investor 07, demo firm 092,XF,XB,2019,0.14
+Demo Investor 07,Demo Firm 092,XF,XB,2020,0.14
+Demo Investor 07,Demo Firm 092,XF,XB,2021,0.14
+Demo Investor 07,Demo Firm 092,XF,XB,2022,0.14
+Demo Group 11 Holdings,Demo Firm 093,XA,XA,2018,0.58
+Demo Group 11 Holdings,Demo Firm 093,XA,XA,2019,0.58
+Demo Group 11 Holdings,Demo Firm 093,XA,XA,2020,0.58
+Demo Group 11 Holdings,Demo  Firm  093 ,XA,XA,2021,0.58
+Demo Group 11 Holdings,Demo Firm 093,XA,XA,2022,0.58
+Demo Firm 135,Demo Firm 093,XC,XA,2018,0.15
+ demo firm 135,Demo Firm 093,XC,XA,2019,0.15
+Demo Firm 135,Demo Firm 093,XC,XA,2020,0.15
+Demo Firm 135,Demo Firm 093,XC,XA,2021,0.15
+Demo Firm 135,DEMO FIRM 093,XC,XA,2022,0.15
+DEMO GROUP 11 HOLDINGS,Demo Firm 094,XA,XA,2018,0.62
+Demo Group 11 Holdings,Demo Firm 094,XA,XA,2019,0.62
+Demo Group 11 Holdings,Demo Firm 094,XA,XA,2020,0.62
+Demo Group 11 Holdings,Demo Firm 094,XA,XA,2021,0.62
+Demo Group 11 Holdings,Demo Firm 094,XA,XA,2022,0.62
+ demo investor 02,Demo  Firm  094 ,XC,XA,2018,0.3
+Demo Investor 02,Demo Firm 094,XC,XA,2019,0.3
+Demo Investor 02,Demo Firm 094,XC,XA,2020,0.3
+Demo Investor 02,Demo Firm 094,XC,XA,2021,0.3
+Demo Investor 02,Demo Firm 094,XC,XA,2022,0.3
+Demo Investor 05,Demo Firm 094,XD,XA,2018,0.03
+Demo Investor 05,Demo Firm 094,XD,XA,2019,0.03
+Demo Investor 05,Demo Firm 094,XD,XA,2020,0.03
+Demo Investor 05,Demo Firm 094,XD,XA,2021,0.03
+Demo Investor 05,Demo Firm 094,XD,XA,2022,0.03
+Demo Firm 094,Demo Firm 095,XA,XA,2018,0.91
+Demo Firm 094,Demo Firm 095,XA,XA,2019,0.91
+Demo Firm 094,Demo Firm 095,XA,XA,2020,0.91
+Demo Firm 094,Demo Firm 095,XA,XA,2021,0.91
+Demo Firm 094,Demo Firm 095,XA,XA,2022,0.91
+Demo Group 11 Holdings,Demo Firm 096,XA,XF,2018,1.0
+Demo Group 11 Holdings,Demo Firm 096,XA,XF,2019,1.0
+Demo Group 11 Holdings,Demo Firm 096,XA,XF,2020,1.0
+Demo  Group  11  Holdings ,Demo Firm 096,XA,XF,2021,1.0
+Demo Group 11 Holdings,Demo Firm 096,XA,XF,2022,1.0
+Demo Firm 096,Demo Firm 097,XF,XA,2018,0.51
+Demo Firm 096,Demo Firm 097,XF,XA,2019,0.51
+Demo Firm 096,Demo Firm 097,XF,XA,2020,0.51
+Demo Firm 096,Demo Firm 097,XF,XA,2021,0.51
+Demo Firm 096,Demo Firm 097,XF,XA,2022,0.51
+Demo Investor 04,Demo Firm 097,XD,XA,2018,0.42
+Demo Investor 04,Demo Firm 097,XD,XA,2019,0.42
+Demo Investor 04,Demo Firm 097,XD,XA,2020,0.42
+Demo Investor 04,Demo Firm 097,XD,XA,2021,0.42
+Demo Investor 04,Demo Firm 097,XD,XA,2022,0.42
+Demo  Investor  05 ,DEMO FIRM 097,XD,XA,2018,0.03
+Demo Investor 05,Demo Firm 097,XD,XA,2019,0.03
+Demo Investor 05,Demo Firm 097,XD,XA,2020,0.03
+Demo Investor 05,Demo Firm 097,XD,XA,2021,0.03
+Demo Investor 05,Demo Firm 097,XD,XA,2022,0.03
+Demo Group 12 Holdings,Demo Firm 098,XF,XF,2018,1.0
+Demo Group 12 Holdings,Demo Firm 098,XF,XF,2019,1.0
+Demo Group 12 Holdings,Demo Firm 098,XF,XF,2020,1.0
+Demo Group 12 Holdings,Demo Firm 098,XF,XF,2021,1.0
+Demo Group 12 Holdings,Demo Firm 098,XF,XF,2022,1.0
+Demo Group 12 Holdings,Demo Firm 099,XF,XE,2018,0.9
+Demo Group 12 Holdings,Demo Firm 099,XF,XE,2019,0.9
+Demo Group 12 Holdings,Demo Firm 099,XF,XE,2020,0.9
+Demo Group 12 Holdings, demo firm 099,XF,XE,2021,0.9
+Demo Group 12 Holdings,Demo Firm 099,XF,XE,2022,0.9
+Demo Firm 120,Demo Firm 099,XA,XE,2018,0.04
+Demo Firm 120,Demo Firm 099,XA,XE,2019,0.04
+Demo Firm 120,Demo Firm 099,XA,XE,2020,0.04
+Demo Firm 120,Demo Firm 099,XA,XE,2021,0.04
+Demo Firm 120,Demo Firm 099,XA,XE,2022,0.04
+Demo Firm 099,Demo Firm 100,XE,XF,2018,0.76
+Demo Firm 099,Demo Firm 100,XE,XF,2019,0.76
+Demo Firm 099,Demo Firm 100,XE,XF,2020,0.76
+Demo Firm 099,Demo Firm 100,XE,XF,2021,0.76
+Demo Firm 099,Demo Firm 100,XE,XF,2022,0.76
+Demo  Investor  01 ,Demo Firm 100,XC,XF,2018,0.18
+Demo Investor 01,Demo Firm 100,XC,XF,2019,0.18
+Demo Investor 01,Demo Firm 100,XC,XF,2020,0.18
+Demo Investor 01,Demo Firm 100,XC,XF,2021,0.18
+Demo  Investor  01 ,Demo Firm 100,XC,XF,2022,0.18
+Demo Firm 123,Demo Firm 100,XC,XF,2018,0.02
+Demo Firm 123,Demo Firm 100,XC,XF,2019,0.02
+Demo Firm 123,Demo Firm 100,XC,XF,2020,0.02
+Demo Firm 123,Demo Firm 100,XC,XF,2021,0.02
+Demo Firm 123,Demo Firm 100,XC,XF,2022,0.02
+Demo Firm 100,Demo Firm 101,XF,XF,2018,0.8
+Demo Firm 100,Demo  Firm  101 ,XF,XF,2019,0.8
+Demo Firm 100,Demo Firm 101,XF,XF,2020,0.8
+Demo Firm 100,Demo Firm 101,XF,XF,2021,0.8
+Demo Firm 100,Demo Firm 101,XF,XF,2022,0.8
+Demo Investor 01,Demo Firm 101,XC,XF,2018,0.16
+Demo Investor 01,Demo Firm 101,XC,XF,2019,0.16
+Demo Investor 01,Demo Firm 101,XC,XF,2020,0.16
+Demo Investor 01,Demo  Firm  101 ,XC,XF,2021,0.16
+Demo Investor 01,Demo Firm 101,XC,XF,2022,0.16
+Demo Firm 124,Demo Firm 101,XC,XF,2018,0.02
+Demo Firm 124,Demo Firm 101,XC,XF,2019,0.02
+Demo Firm 124,Demo Firm 101,XC,XF,2020,0.02
+Demo Firm 124,Demo Firm 101,XC,XF,2021,0.02
+Demo Firm 124,Demo Firm 101,XC,XF,2022,0.02
+Demo Firm 099, demo firm 102,XE,XF,2018,0.93
+Demo Firm 099,Demo Firm 102,XE,XF,2019,0.93
+Demo Firm 099,Demo Firm 102,XE,XF,2020,0.93
+Demo Firm 099,DEMO FIRM 102,XE,XF,2021,0.93
+DEMO FIRM 099,Demo Firm 102,XE,XF,2022,0.93
+Demo Investor 04,Demo Firm 102,XD,XF,2018,0.03
+Demo Investor 04,Demo Firm 102,XD,XF,2019,0.03
+Demo Investor 04,Demo Firm 102,XD,XF,2020,0.03
+Demo Investor 04,Demo Firm 102,XD,XF,2021,0.03
+Demo Investor 04,Demo Firm 102,XD,XF,2022,0.03
+Demo Firm 128,Demo Firm 102,XE,XF,2018,0.02
+Demo Firm 128,Demo Firm 102,XE,XF,2019,0.02
+Demo Firm 128,Demo Firm 102,XE,XF,2020,0.02
+Demo Firm 128,Demo Firm 102,XE,XF,2021,0.02
+Demo Firm 128,Demo Firm 102,XE,XF,2022,0.02
+Demo Group 12 Holdings,Demo Firm 103,XF,XE,2018,0.63
+Demo Group 12 Holdings,Demo Firm 103,XF,XE,2019,0.63
+Demo Group 12 Holdings,Demo Firm 103,XF,XE,2020,0.63
+Demo Group 12 Holdings,Demo Firm 103,XF,XE,2021,0.63
+Demo Group 12 Holdings,Demo Firm 103,XF,XE,2022,0.63
+Demo Investor 04,Demo Firm 103,XD,XE,2018,0.21
+Demo Investor 04,Demo Firm 103,XD,XE,2019,0.21
+Demo Investor 04,Demo Firm 103,XD,XE,2020,0.21
+Demo Investor 04,Demo Firm 103,XD,XE,2021,0.21
+DEMO INVESTOR 04,Demo Firm 103,XD,XE,2022,0.21
+Demo Firm 103,Demo Firm 104,XE,XD,2018,0.63
+ demo firm 103,Demo Firm 104,XE,XD,2019,0.63
+Demo Firm 103,Demo Firm 104,XE,XD,2020,0.63
+Demo Firm 103,Demo Firm 104,XE,XD,2021,0.63
+Demo Firm 103,Demo Firm 104,XE,XD,2022,0.63
+Demo Investor 04,Demo Firm 104,XD,XD,2018,0.21
+Demo Investor 04,Demo Firm 104,XD,XD,2019,0.21
+Demo Investor 04,Demo Firm 104,XD,XD,2020,0.21
+Demo Investor 04,Demo Firm 104,XD,XD,2021,0.21
+Demo Investor 04,Demo Firm 104,XD,XD,2022,0.21
+Demo Group 12 Holdings, demo firm 105,XF,XC,2018,0.55
+Demo Group 12 Holdings,Demo Firm 105,XF,XC,2019,0.55
+Demo Group 12 Holdings,Demo Firm 105,XF,XC,2020,0.55
+Demo Group 12 Holdings,Demo Firm 105,XF,XC,2021,0.55
+Demo Group 12 Holdings,Demo Firm 105,XF,XC,2022,0.55
+Demo Firm 129,Demo Firm 105,XF,XC,2018,0.39
+Demo Firm 129,Demo Firm 105,XF,XC,2019,0.39
+Demo Firm 129,Demo Firm 105,XF,XC,2020,0.39
+Demo Firm 129,Demo Firm 105,XF,XC,2021,0.39
+Demo Firm 129,Demo Firm 105,XF,XC,2022,0.39
+Demo Firm 105,Demo Firm 106,XC,XF,2018,1.0
+Demo Firm 105,Demo Firm 106,XC,XF,2019,1.0
+ demo firm 105,Demo Firm 106,XC,XF,2020,1.0
+Demo  Firm  105 ,Demo Firm 106,XC,XF,2021,1.0
+Demo Firm 105,Demo Firm 106,XC,XF,2022,1.0
+Demo Firm 105,Demo Firm 107,XC,XF,2018,0.86
+Demo Firm 105,Demo Firm 107,XC,XF,2019,0.86
+Demo  Firm  105 , demo firm 107,XC,XF,2020,0.86
+Demo Firm 105,Demo Firm 107,XC,XF,2021,0.86
+Demo Firm 105,Demo Firm 107,XC,XF,2022,0.86
+DEMO GROUP 12 HOLDINGS,Demo Firm 108,XF,XB,2018,1.0
+Demo Group 12 Holdings,Demo Firm 108,XF,XB,2019,1.0
+Demo Group 12 Holdings,Demo Firm 108,XF,XB,2020,1.0
+DEMO GROUP 12 HOLDINGS,Demo Firm 108,XF,XB,2021,1.0
+Demo Group 12 Holdings,Demo Firm 108,XF,XB,2022,1.0
+Demo Firm 108,Demo Firm 109,XB,XF,2018,1.0
+Demo Firm 108,Demo Firm 109,XB,XF,2019,1.0
+Demo Firm 108,Demo Firm 109,XB,XF,2020,1.0
+Demo Firm 108,Demo Firm 109,XB,XF,2021,1.0
+Demo Firm 108,Demo Firm 109,XB,XF,2022,1.0
+Demo Firm 108,Demo Firm 110,XB,XB,2018,1.0
+Demo Firm 108,Demo Firm 110,XB,XB,2019,1.0
+Demo Firm 108,Demo Firm 110,XB,XB,2020,1.0
+Demo Firm 108,Demo Firm 110,XB,XB,2021,1.0
+Demo Firm 108,Demo Firm 110,XB,XB,2022,1.0
+Demo Group 08 Holdings,Demo Firm 010,XD,XF,2021,0.63
+DEMO GROUP 08 HOLDINGS,Demo Firm 010,XD,XF,2022,0.63
+Demo Group 03 Holdings,Demo Firm 002,XE,XA,2020,0.83
+Demo Group 03 Holdings,Demo Firm 002,XE,XA,2021,0.83
+Demo Group 03 Holdings,Demo Firm 002,XE,XA,2022,0.83
+Demo Group 06 Holdings,Demo Firm 009,XF,XE,2021,0.35
+Demo Group 06 Holdings,Demo Firm 009,XF,XE,2022,0.35
+Demo Group 12 Holdings,Demo Firm 055,XF,XE,2021,1.0
+Demo Group 12 Holdings,Demo Firm 055,XF,XE,2022,1.0
+Demo Group 05 Holdings,Demo Firm 014,XB,XD,2022,0.42
+Demo Group 02 Holdings,Demo Firm 023,XE,XD,2022,0.55
+Demo Group 09 Holdings,Demo Firm 126,XF,XC,2020,0.75
+Demo Group 09 Holdings,Demo Firm 126,XF,XC,2021,0.75
+Demo Group 09 Holdings,Demo Firm 126,XF,XC,2022,0.75
+DEMO GROUP 12 HOLDINGS,Demo Firm 111,XF,XB,2021,0.57
+Demo Group 12 Holdings,Demo Firm 111,XF,XB,2022,0.57
+Demo Group 02 Holdings,Demo Firm 129,XE,XF,2020,0.6
+Demo Group 02 Holdings,Demo Firm 129,XE,XF,2021,0.6
+Demo Group 02 Holdings,Demo Firm 129,XE,XF,2022,0.6
+Demo Group 05 Holdings,Demo Firm 116,XB,XA,2021,0.67
+Demo Group 05 Holdings,Demo Firm 116,XB,XA,2022,0.67
+Demo Investor 01,Demo Firm 117,XC,XF,2018,0.85
+Demo Investor 01,Demo Firm 117,XC,XF,2019,0.85
+Demo Investor 01,Demo Firm 117,XC,XF,2020,0.85
+Demo Investor 01,Demo Firm 117,XC,XF,2021,0.85
+Demo Investor 01,Demo Firm 117,XC,XF,2022,0.85
+Demo Investor 03,Demo Firm 118,XB,XA,2018,0.72
+Demo Investor 03,Demo Firm 118,XB,XA,2019,0.72
+Demo Investor 03,Demo Firm 118,XB,XA,2020,0.72
+Demo Investor 03,Demo Firm 118,XB,XA,2021,0.72
+Demo Investor 03,Demo Firm 118,XB,XA,2022,0.72
+Demo Investor 06,Demo Firm 134,XE,XE,2018,0.95
+Demo Investor 06,Demo Firm 134,XE,XE,2019,0.95
+Demo Investor 06,Demo Firm 134,XE,XE,2020,0.95
+Demo Investor 06, demo firm 134,XE,XE,2021,0.95
+Demo Investor 06,Demo Firm 134,XE,XE,2022,0.95
+ demo investor 01,Demo Firm 120,XC,XA,2018,0.93
+Demo Investor 01,Demo Firm 120,XC,XA,2019,0.93
+Demo Investor 01,Demo Firm 120,XC,XA,2020,0.93
+Demo Investor 01,Demo Firm 120,XC,XA,2021,0.93
+Demo Investor 01,Demo Firm 120,XC,XA,2022,0.93
+Demo Investor 03,Demo Firm 113,XB,XF,2018,0.98
+Demo Investor 03,Demo Firm 113,XB,XF,2019,0.98
+Demo Investor 03,Demo Firm 113,XB,XF,2020,0.98
+Demo  Investor  03 ,Demo Firm 113,XB,XF,2021,0.98
+DEMO INVESTOR 03,Demo Firm 113,XB,XF,2022,0.98

@@ -1,11 +1,670 @@
-firm_name,country,year,reporting_scope,profit,tax,assets
-Demo Firm 1,US,2020,consolidated,100,25,500
-Demo Firm 1,US,2021,consolidated,80,18,520
-Demo Firm 2,DE,2020,unconsolidated,105,28,900
-Demo Firm 2,DE,2021,unconsolidated,130,35,1100
-Demo Parent A,CN,2020,consolidated,400,80,10000
-Demo Parent A,CN,2021,consolidated,420,90,10500
-Demo Parent B,US,2020,consolidated,700,140,30000
-Demo Parent B,US,2021,consolidated,730,150,32000
-Demo Parent C,MX,2020,consolidated,900,180,60000
-Demo Parent C,MX,2021,consolidated,950,190,65000
+firm_name,country,sector,year,reporting_scope,profit,tax,assets
+Demo Group 01 Holdings,XA,Finance,2018,unconsolidated,-921,0,68837
+Demo Group 01 Holdings,XA,Finance,2019,unconsolidated,-1347,0,74732
+Demo Group 01 Holdings,XA,Finance,2020,unconsolidated,1563,362,82197
+Demo Group 01 Holdings,XA,Finance,2021,unconsolidated,415,101,90374
+ demo group 01 holdings,XA,Finance,2022,unconsolidated,3655,880,88759
+Demo Firm 001,XD,Energy,2018,unconsolidated,1049,146,9095
+Demo Firm 001,XD,Energy,2019,unconsolidated,1029,126,9096
+Demo Firm 001,XD,Energy,2020,unconsolidated,516,83,9025
+Demo Firm 001,XD,Energy,2021,unconsolidated,633,106,8758
+Demo Firm 001,XD,Energy,2022,unconsolidated,524,67,9132
+Demo Firm 002,XA,Energy,2020,unconsolidated,137,46,947
+DEMO FIRM 002,XA,Energy,2021,unconsolidated,151,46,
+Demo Firm 002,XA,Energy,2022,unconsolidated,163,45,1030
+Demo Firm 004,XB,Services,2018,consolidated,276,38,3797
+Demo Firm 004,XB,Services,2019,consolidated,235,,
+Demo Firm 004,XB,Services,2020,consolidated,201,25,3980
+Demo Firm 004,XB,Services,2021,consolidated,152,23,4013
+Demo Firm 004,XB,Services,2022,consolidated,216,28,4148
+Demo Group 02 Holdings,XE,Energy,2018,consolidated,3627,1139,93276
+Demo Group 02 Holdings,XE,Energy,2019,consolidated,907,280,102097
+Demo Group 02 Holdings,XE,Energy,2020,consolidated,2426,700,106682
+Demo Group 02 Holdings,XE,Energy,2021,consolidated,2807,787,111842
+Demo Group 02 Holdings,XE,Energy,2022,consolidated,9101,3035,117146
+Demo Firm 005,XE,Energy,2018,consolidated,19,6,201
+Demo Firm 005,XE,Energy,2019,consolidated,27,8,219
+Demo Firm 005,XE,Energy,2020,consolidated,22,7,225
+Demo Firm 005,XE,Energy,2021,consolidated,16,5,232
+Demo Firm 006,XE,Energy,2018,consolidated,4422,838,131449
+Demo Firm 006,XE,Energy,2019,consolidated,3770,705,135646
+Demo Firm 006,XE,Energy,2020,consolidated,2890,647,135402
+Demo Firm 006,XE,Energy,2021,consolidated,13151,2928,142997
+Demo Firm 006,XE,Energy,2022,consolidated,13812,3108,155177
+Demo Firm 007,XC,Energy,2018,unconsolidated,116,22,1438
+Demo Firm 007,XC,Energy,2019,unconsolidated,73,14,1428
+Demo Firm 007,XC,Energy,2020,unconsolidated,39,8,1498
+Demo Firm 007,XC,Energy,2021,unconsolidated,90,18,1472
+Demo Firm 007,XC,Energy,2022,unconsolidated,115,28,1518
+Demo Firm 008,XE,Energy,2018,consolidated,14,3,397
+Demo Firm 008,XE,Energy,2019,consolidated,39,7,386
+Demo Firm 008,XE,Energy,2020,consolidated,43,10,405
+Demo Firm 008,XE,Energy,2021,consolidated,31,7,415
+Demo Firm 008,XE,Energy,2022,consolidated,30,6,405
+Demo Firm 009,XE,Services,2018,consolidated,2031,482,13916
+Demo Firm 009,XE,Services,2019,consolidated,1380,293,13742
+Demo Firm 009,XE,Services,2020,consolidated,1903,418,14920
+Demo Firm 009,XE,Services,2021,consolidated,2280,495,16034
+Demo Firm 009,XE,Services,2022,consolidated,1413,313,16088
+Demo Group 03 Holdings,XE,Services,2018,unconsolidated,28,6,386
+Demo Group 03 Holdings,XE,Services,2019,unconsolidated,55,11,393
+Demo Group 03 Holdings,XE,Services,2020,unconsolidated,33,7,387
+Demo Group 03 Holdings,XE,Services,2021,unconsolidated,51,12,378
+DEMO GROUP 03 HOLDINGS,XE,Services,2022,unconsolidated,41,9,382
+Demo Firm 010,XF,Finance,2018,consolidated,15,4,1153
+Demo Firm 010,XF,Finance,2019,consolidated,-29,0,1137
+Demo Firm 010,XF,Finance,2020,consolidated,-51,0,1219
+Demo Firm 010,XF,Finance,2021,consolidated,-30,0,1270
+Demo Firm 010,XF,Finance,2022,consolidated,-39,0,1247
+Demo Firm 011,XE,Finance,2018,unconsolidated,6176,986,66348
+Demo Firm 011,XE,Finance,2019,unconsolidated,5005,900,72852
+Demo Firm 011,XE,Finance,2020,unconsolidated,8058,1463,79751
+Demo Firm 011,XE,Finance,2021,unconsolidated,10460,1873,84806
+Demo Firm 011,XE,Finance,2022,unconsolidated,9610,1653,89358
+Demo Firm 012,XF,Energy,2019,consolidated,163,47,1160
+Demo Firm 012,XF,Energy,2020,consolidated,104,34,1258
+Demo Firm 012,XF,Energy,2021,consolidated,168,56,1310
+Demo Firm 012,XF,Energy,2022,consolidated,103,33,1417
+Demo Firm 013,XA,Services,2018,unconsolidated,10632,1628,145438
+Demo Firm 013,XA,Services,2019,unconsolidated,4281,540,146057
+Demo Firm 013,XA,Services,2020,unconsolidated,11840,1945,157841
+Demo Firm 013,XA,Services,2021,unconsolidated,11347,1686,160252
+Demo Firm 013,XA,Services,2022,unconsolidated,3719,517,161161
+Demo Firm 014,XD,Services,2018,consolidated,,,35170
+Demo Firm 014,XD,Services,2019,consolidated,-275,0,36304
+Demo Firm 014,XD,Services,2020,consolidated,1058,102,36555
+Demo Firm 014,XD,Services,2021,consolidated,-723,0,35766
+Demo  Firm  014 ,XD,Services,2022,consolidated,-1020,0,35967
+Demo Firm 015,XE,Services,2018,consolidated,937,159,19319
+Demo Firm 015,XE,Services,2019,consolidated,493,,21237
+Demo Firm 015,XE,Services,2020,consolidated,2068,336,
+Demo Firm 015,XE,Services,2021,consolidated,1985,324,21228
+Demo Firm 015,XE,Services,2022,consolidated,1956,311,21374
+Demo Firm 016,XE,Services,2018,unconsolidated,589,114,13986
+Demo Firm 016,XE,Services,2019,unconsolidated,-20,0,13777
+Demo Firm 016,XE,Services,2020,unconsolidated,426,98,13747
+ demo firm 017,XE,Services,2018,unconsolidated,14,4,302
+Demo Firm 017,XE,Services,2019,unconsolidated,0,0,306
+Demo Firm 017,XE,Services,2020,unconsolidated,-2,0,308
+Demo Firm 017,XE,Services,2021,unconsolidated,15,4,317
+DEMO FIRM 017,XE,Services,2022,unconsolidated,-2,0,331
+Demo Firm 018,XE,Finance,2018,unconsolidated,196,30,1298
+Demo Firm 018,XE,Finance,2019,unconsolidated,189,32,1269
+Demo Firm 018,XE,Finance,2020,unconsolidated,149,26,1388
+Demo Firm 018,XE,Finance,2021,unconsolidated,213,30,1511
+Demo Firm 018,XE,Finance,2022,unconsolidated,172,22,1483
+Demo Group 04 Holdings,XD,Energy,2018,unconsolidated,7889,1389,78885
+Demo Group 04 Holdings,XD,Energy,2019,unconsolidated,6813,1348,79446
+ demo group 04 holdings,XD,Energy,2020,unconsolidated,8634,1901,79680
+Demo Group 04 Holdings,XD,Energy,2021,unconsolidated,10520,1916,81267
+Demo Group 04 Holdings,XD,Energy,2022,unconsolidated,10070,2022,80606
+Demo Firm 019,XD,Energy,2020,consolidated,183,52,3023
+Demo Firm 019,XD,Energy,2021,consolidated,,39,2953
+Demo Firm 019,XD,Energy,2022,consolidated,267,67,2998
+Demo Firm 020,XD,Energy,2018,consolidated,5745,1567,41921
+Demo Firm 020,XD,Energy,2019,consolidated,5340,1613,44338
+Demo Firm 020,XD,Energy,2020,consolidated,4170,1153,43191
+Demo Firm 020,XD,Energy,2021,consolidated,5577,1578,43129
+Demo Firm 020,XD,Energy,2022,consolidated,6054,1832,46975
+Demo Firm 021,XF,Finance,2018,unconsolidated,21982,4268,127207
+Demo Firm 021,XF,Finance,2019,unconsolidated,18550,3029,135087
+Demo Firm 021,XF,Finance,2020,unconsolidated,16723,3074,136497
+Demo Firm 021,XF,Finance,2021,unconsolidated,21860,,148995
+Demo Firm 021,XF,Finance,2022,unconsolidated,18709,3031,162004
+Demo Firm 022,XD,Energy,2018,unconsolidated,690,176,6910
+Demo Firm 022,XD,Energy,2019,unconsolidated,900,234,6968
+Demo Firm 022,XD,Energy,2020,unconsolidated,853,198,7119
+Demo  Firm  022 ,XD,Energy,2021,unconsolidated,575,124,7546
+Demo Firm 022,XD,Energy,2022,unconsolidated,613,,7944
+Demo Firm 023,XD,Energy,2018,not reported,109,34,6840
+Demo Firm 023,XD,Energy,2019,consolidated,151,50,7375
+Demo Firm 023,XD,Energy,2020,consolidated,-109,0,7875
+Demo Firm 023,XD,Energy,2021,consolidated,288,96,8639
+Demo Firm 023,XD,Energy,2022,consolidated,164,51,8430
+Demo Firm 024,XE,Energy,2018,unconsolidated,953,176,8911
+Demo Firm 024,XE,Energy,2019,unconsolidated,761,129,9449
+Demo Firm 024,XE,Energy,2020,unconsolidated,1129,224,9567
+Demo Firm 024,XE,Energy,2021,unconsolidated,934,179,9759
+Demo Firm 024,XE,Energy,2022,unconsolidated,1349,279,10116
+Demo Firm 025,XD,Energy,2018,consolidated,9840,1484,138389
+Demo Firm 025,XD,Energy,2019,consolidated,6568,716,141609
+Demo Firm 025,XD,Energy,2020,consolidated,2504,258,138890
+Demo Firm 025,XD,Energy,2021,consolidated,6981,912,145804
+Demo  Firm  025 ,XD,Energy,2022,consolidated,4299,587,156445
+Demo Firm 026,XD,Energy,2018,unconsolidated,1191,359,16121
+Demo Firm 026,XD,Energy,2019,unconsolidated,90,27,16848
+Demo Firm 026,XD,Energy,2020,unconsolidated,1267,375,17404
+ demo firm 026,XD,Energy,2021,unconsolidated,821,229,17486
+Demo Firm 026,XD,Energy,2022,unconsolidated,371,93,17004
+Demo Firm 027,XE,Technology,2018,consolidated,122,34,1071
+Demo Firm 027,XE,Technology,2019,consolidated,115,34,1107
+Demo Firm 027,XE,Technology,2020,consolidated,166,50,1088
+Demo Firm 028,XE,Services,2018,unconsolidated,338,,4064
+Demo Firm 028,XE,Services,2019,unconsolidated,357,50,4385
+DEMO FIRM 028,XE,Services,2020,unconsolidated,354,40,4408
+Demo Firm 028,XE,Services,2021,unconsolidated,51,8,4828
+Demo Firm 028,XE,Services,2022,unconsolidated,365,41,5115
+Demo Group 05 Holdings,XB,Technology,2018,unconsolidated,3,1,448
+Demo Group 05 Holdings,XB,Technology,2019,unconsolidated,10,3,490
+ demo group 05 holdings,XB,Technology,2020,unconsolidated,14,4,511
+Demo Group 05 Holdings,XB,Technology,2021,unconsolidated,19,6,508
+Demo Group 05 Holdings,XB,Technology,2022,unconsolidated,5,2,517
+Demo Firm 029,XB,Technology,2018,unconsolidated,11,,375
+Demo Firm 029,XB,Technology,2019,unconsolidated,-4,0,395
+Demo Firm 029,XB,Technology,2020,unconsolidated,-9,0,427
+Demo Firm 029,XB,Technology,2021,unconsolidated,-13,0,434
+Demo Firm 029,XB,Technology,2022,unconsolidated,14,2,464
+ demo firm 030,XA,Technology,2018,consolidated,195,29,2498
+Demo Firm 030,XA,Technology,2019,consolidated,145,24,
+Demo Firm 030,XA,Technology,2020,consolidated,153,23,2719
+ demo firm 030,XA,Technology,2021,consolidated,138,21,2989
+Demo Firm 030,XA,Technology,2022,consolidated,51,7,3189
+Demo Firm 032,XB,Technology,2018,consolidated,122,35,1677
+Demo Firm 032,XB,Technology,2019,consolidated,204,61,1844
+Demo Firm 032,XB,Technology,2020,consolidated,202,58,1976
+Demo Firm 032,XB,Technology,2021,consolidated,143,43,2045
+Demo Firm 032,XB,Technology,2022,consolidated,127,35,2018
+Demo Firm 033,XF,Technology,2018,consolidated,872,220,13629
+Demo Firm 033,XF,Technology,2019,consolidated,-46,0,14410
+Demo Firm 033,XF,Technology,2020,consolidated,1004,,14503
+Demo Firm 033,XF,Technology,2021,consolidated,937,256,15176
+Demo Firm 033,XF,Technology,2022,consolidated,58,16,16001
+Demo Firm 034,XB,Energy,2018,unconsolidated,11304,3751,155654
+Demo Firm 034,XB,Energy,2019,unconsolidated,7683,2384,166862
+Demo Firm 034,XB,Energy,2020,unconsolidated,11547,3844,178001
+Demo Firm 034,XB,Energy,2021,unconsolidated,14336,4236,184737
+Demo Firm 035,XB,Services,2018,consolidated,203,49,3925
+Demo Firm 035,XB,Services,2019,consolidated,406,99,4205
+Demo Firm 035,XB,Services,2020,consolidated,168,34,4363
+Demo Firm 035,XB,Services,2021,consolidated,376,88,4586
+Demo Firm 035,XB,Services,2022,consolidated,317,62,4646
+Demo Firm 036,XA,Manufacturing,2018,unconsolidated,16821,4263,150951
+Demo Firm 036,XA,Manufacturing,2019,unconsolidated,23178,,156602
+Demo Firm 036,XA,Manufacturing,2020,unconsolidated,17657,4779,156465
+Demo Firm 036,XA,Manufacturing,2021,unconsolidated,22118,6309,159282
+Demo Firm 036,XA,Manufacturing,2022,unconsolidated,21320,6118,158316
+Demo Firm 037,XA,Technology,2018,unconsolidated,73,7,422
+Demo Firm 037,XA,Technology,2019,unconsolidated,50,7,456
+Demo Firm 037,XA,Technology,2020,unconsolidated,76,8,464
+Demo Firm 037,XA,Technology,2021,unconsolidated,78,10,505
+Demo Firm 037,XA,Technology,2022,unconsolidated,92,9,547
+Demo Firm 038,XD,Services,2018,unconsolidated,-367,0,
+Demo Firm 038,XD,Services,2019,unconsolidated,38,8,13860
+Demo Firm 038,XD,Services,2020,unconsolidated,-445,0,13562
+Demo Firm 038,XD,Services,2021,unconsolidated,273,66,14115
+Demo Firm 038,XD,Services,2022,unconsolidated,274,54,14263
+Demo Firm 039,XC,Services,2019,not reported,139,23,14333
+Demo Firm 039,XC,Services,2020,consolidated,-427,0,14047
+Demo Firm 039,XC,Services,2021,consolidated,221,43,13879
+Demo Firm 039,XC,Services,2022,consolidated,442,72,14930
+Demo Firm 041,XB,Technology,2018,unconsolidated,2741,397,79526
+Demo Firm 041,XB,Technology,2019,unconsolidated,7279,1275,82386
+Demo Firm 041,XB,Technology,2020,unconsolidated,4185,613,88596
+Demo Firm 041,XB,Technology,2021,unconsolidated,2313,323,90067
+Demo Firm 042,XB,Finance,2018,unconsolidated,405,82,6603
+Demo Firm 042,XB,Finance,2019,unconsolidated,518,,6902
+Demo Firm 042,XB,Finance,2020,unconsolidated,54,10,6762
+Demo Firm 042,XB,Finance,2021,unconsolidated,310,54,6788
+Demo Firm 042,XB,Finance,2022,unconsolidated,290,51,6689
+Demo Firm 043,XA,Finance,2018,unconsolidated,2509,677,30215
+Demo Firm 043,XA,Finance,2019,unconsolidated,2349,541,31785
+Demo Firm 043,XA,Finance,2020,unconsolidated,3380,933,33639
+Demo Firm 043,XA,Finance,2021,unconsolidated,2670,648,34251
+Demo Firm 043,XA,Finance,2022,unconsolidated,2820,696,36254
+Demo Group 06 Holdings,XF,Manufacturing,2018,unconsolidated,2068,450,40831
+Demo Group 06 Holdings,XF,Manufacturing,2019,unconsolidated,3241,753,40386
+Demo Group 06 Holdings,XF,Manufacturing,2020,unconsolidated,2125,544,41928
+Demo Group 06 Holdings,XF,Manufacturing,2021,unconsolidated,1891,492,44523
+Demo Group 06 Holdings,XF,Manufacturing,2022,unconsolidated,779,197,46792
+Demo Firm 044,XA,Manufacturing,2018,consolidated,618,152,25269
+Demo Firm 044,XA,Manufacturing,2019,consolidated,749,,25933
+Demo Firm 044,XA,Manufacturing,2020,consolidated,1534,380,27992
+Demo Firm 044,XA,Manufacturing,2021,consolidated,774,166,28316
+Demo Firm 044,XA,Manufacturing,2022,consolidated,-37,0,27563
+Demo Firm 045,XE,Manufacturing,2018,consolidated,1381,303,24228
+Demo Firm 045,XE,Manufacturing,2019,consolidated,1432,232,23806
+Demo Firm 045,XE,Manufacturing,2020,consolidated,1315,287,24322
+Demo Firm 045,XE,Manufacturing,2021,consolidated,1553,290,23842
+Demo Firm 045,XE,Manufacturing,2022,consolidated,2256,,24602
+Demo Firm 046,XF,Services,2018,consolidated,-1038,0,41315
+Demo Firm 046,XF,Services,2019,consolidated,-1143,0,41341
+Demo Firm 046,XF,Services,2020,consolidated,-437,0,42731
+Demo Firm 046,XF,Services,2021,consolidated,-513,0,44306
+Demo Firm 046,XF,Services,2022,consolidated,-141,0,47674
+Demo Firm 047,XF,Finance,2018,consolidated,1129,250,8467
+Demo Firm 047,XF,Finance,2019,consolidated,1028,233,9199
+Demo Firm 047,XF,Finance,2020,consolidated,1033,217,9437
+Demo Firm 047,XF,Finance,2021,consolidated,1557,371,9416
+Demo Firm 047,XF,Finance,2022,consolidated,1290,295,9665
+Demo Firm 049,XE,Technology,2018,unconsolidated,397,65,34116
+Demo Firm 049,XE,Technology,2019,unconsolidated,-399,0,36940
+Demo  Firm  049 ,XE,Technology,2020,unconsolidated,1785,288,38302
+Demo Firm 049,XE,Technology,2021,unconsolidated,-966,0,37361
+Demo Firm 050,XA,Technology,2018,consolidated,315,95,3799
+Demo Firm 050,XA,Technology,2019,consolidated,189,51,3737
+Demo Firm 050,XA,Technology,2020,consolidated,51,14,3643
+Demo Firm 050,XA,Technology,2021,consolidated,172,46,3734
+Demo Firm 050,XA,Technology,2022,consolidated,240,73,3734
+Demo Firm 051,XB,Technology,2018,consolidated,15,2,474
+ demo firm 051,XB,Technology,2019,consolidated,-3,0,516
+Demo Firm 051,XB,Technology,2020,consolidated,-6,0,517
+Demo Firm 052,XF,Technology,2018,unconsolidated,38,4,411
+Demo Firm 052,XF,Technology,2019,unconsolidated,18,2,428
+DEMO FIRM 052,XF,Technology,2020,unconsolidated,48,5,451
+Demo Firm 052,XF,Technology,2021,unconsolidated,37,5,447
+Demo Firm 052,XF,Technology,2022,unconsolidated,44,6,444
+ demo firm 053,XF,Technology,2018,consolidated,-53,0,3726
+Demo  Firm  053 ,XF,Technology,2019,consolidated,142,27,3674
+Demo Firm 053,XF,Technology,2020,consolidated,-23,0,3639
+Demo Firm 053,XF,Technology,2021,consolidated,-45,0,3836
+Demo  Firm  053 ,XF,Technology,2022,consolidated,103,17,3811
+Demo Group 07 Holdings,XE,Energy,2018,unconsolidated,6,1,262
+Demo Group 07 Holdings,XE,Energy,2019,unconsolidated,15,2,255
+Demo Group 07 Holdings,XE,Energy,2020,unconsolidated,9,1,264
+Demo Group 07 Holdings,XE,Energy,2021,unconsolidated,16,2,281
+Demo Group 07 Holdings,XE,Energy,2022,unconsolidated,21,4,295
+Demo Firm 054,XF,Energy,2018,consolidated,135,41,3826
+Demo Firm 054,XF,Energy,2019,consolidated,83,25,3870
+ demo firm 054,XF,Energy,2020,consolidated,41,12,4212
+Demo Firm 054,XF,Energy,2021,consolidated,261,74,4481
+Demo Firm 054,XF,Energy,2022,consolidated,34,11,4349
+Demo Firm 055,XE,Energy,2018,consolidated,3741,521,27050
+Demo Firm 055,XE,Energy,2019,consolidated,2517,417,27814
+Demo Firm 055,XE,Energy,2020,consolidated,1998,264,28275
+Demo Firm 055,XE,Energy,2021,consolidated,2409,328,29767
+Demo Firm 055,XE,Energy,2022,consolidated,3813,606,31024
+Demo Firm 056,XE,Energy,2018,consolidated,165,41,2113
+Demo Firm 056,XE,Energy,2019,consolidated,138,33,2115
+Demo Firm 056,XE,Energy,2020,consolidated,233,64,2168
+Demo Firm 057,XB,Energy,2020,consolidated,66,13,13028
+Demo Firm 057,XB,Energy,2021,consolidated,332,58,13498
+Demo Firm 057,XB,Energy,2022,consolidated,712,122,13834
+Demo Firm 058,XE,Technology,2018,consolidated,236,56,1631
+Demo Firm 058,XE,Technology,2019,consolidated,150,31,1733
+Demo Firm 058,XE,Technology,2020,consolidated,220,47,1831
+ demo firm 058,XE,Technology,2021,consolidated,275,65,2006
+Demo Firm 058,XE,Technology,2022,consolidated,277,68,2017
+Demo Firm 059,XE,Services,2020,consolidated,115,25,1234
+Demo Firm 059,XE,Services,2021,consolidated,79,17,1238
+Demo Firm 059,XE,Services,2022,consolidated,93,20,1316
+Demo Firm 060,XE,Finance,2018,unconsolidated,12216,2366,94936
+Demo Firm 060,XE,Finance,2019,unconsolidated,13314,2699,93351
+ demo firm 060,XE,Finance,2020,unconsolidated,16945,2868,95577
+Demo Firm 060,XE,Finance,2021,unconsolidated,9647,1984,96834
+DEMO FIRM 060,XE,Finance,2022,unconsolidated,18147,3350,104003
+Demo Group 08 Holdings,XD,Manufacturing,2018,unconsolidated,-1427,0,133019
+Demo Group 08 Holdings,XD,Manufacturing,2019,unconsolidated,-1812,0,135037
+Demo Group 08 Holdings,XD,Manufacturing,2020,unconsolidated,-4569,0,132656
+Demo Group 08 Holdings,XD,Manufacturing,2021,unconsolidated,5242,1491,144651
+Demo Group 08 Holdings,XD,Manufacturing,2022,unconsolidated,4753,1215,158581
+Demo Firm 061,XD,Manufacturing,2018,unconsolidated,830,185,76752
+Demo Firm 061,XD,Manufacturing,2019,unconsolidated,-572,0,76620
+Demo Firm 061,XD,Manufacturing,2020,unconsolidated,3575,753,78988
+Demo Firm 061,XD,Manufacturing,2021,unconsolidated,-499,0,86326
+Demo Firm 061,XD,Manufacturing,2022,unconsolidated,-1163,0,91329
+Demo Firm 062,XD,Manufacturing,2018,consolidated,26,6,407
+Demo Firm 062,XD,Manufacturing,2019,consolidated,32,8,395
+Demo Firm 062,XD,Manufacturing,2020,consolidated,8,,402
+Demo Firm 062,XD,Manufacturing,2021,consolidated,21,4,395
+Demo Firm 062,XD,Manufacturing,2022,consolidated,19,5,407
+Demo Firm 063,XD,Manufacturing,2018,unconsolidated,92,14,4328
+Demo Firm 063,XD,Manufacturing,2019,unconsolidated,143,25,4392
+Demo Firm 063,XD,Manufacturing,2020,unconsolidated,71,12,4314
+Demo Firm 063,XD,Manufacturing,2021,unconsolidated,-69,0,4220
+Demo Firm 063,XD,Manufacturing,2022,unconsolidated,-22,0,4598
+Demo Firm 064,XA,Manufacturing,2018,consolidated,914,181,12996
+Demo Firm 064,XA,Manufacturing,2019,consolidated,1462,246,12662
+Demo Firm 064,XA,Manufacturing,2020,consolidated,1790,290,13806
+Demo Firm 064,XA,Manufacturing,2021,consolidated,,299,14358
+Demo Firm 064,XA,Manufacturing,2022,consolidated,1864,284,14163
+Demo Firm 065,XD,Manufacturing,2018,not reported,254,44,3286
+Demo Firm 065,XD,Manufacturing,2019,unconsolidated,284,49,3447
+Demo Firm 065,XD,Manufacturing,2020,unconsolidated,538,78,3773
+Demo Firm 065,XD,Manufacturing,2021,unconsolidated,462,70,3757
+DEMO FIRM 065,XD,Manufacturing,2022,unconsolidated,335,45,3878
+Demo Firm 066,XD,Manufacturing,2018,unconsolidated,369,90,3290
+Demo Firm 066,XD,Manufacturing,2019,unconsolidated,367,91,3308
+Demo Firm 066,XD,Manufacturing,2020,unconsolidated,276,71,3216
+Demo Firm 066,XD,Manufacturing,2021,unconsolidated,313,88,3468
+Demo Firm 066,XD,Manufacturing,2022,unconsolidated,412,119,3505
+Demo Firm 067,XC,Energy,2018,consolidated,-1747,0,142823
+Demo Firm 067,XC,Energy,2019,consolidated,1978,303,141537
+Demo Firm 067,XC,Energy,2020,consolidated,3060,351,151450
+Demo Firm 067,XC,Energy,2021,consolidated,-922,0,164340
+Demo Firm 067,XC,Energy,2022,consolidated,-613,0,170335
+Demo Firm 068,XA,Manufacturing,2018,unconsolidated,193,25,1695
+Demo Firm 068,XA,Manufacturing,2019,unconsolidated,289,33,1694
+Demo Firm 068,XA,Manufacturing,2020,unconsolidated,209,28,1825
+Demo Firm 068,XA,Manufacturing,2021,unconsolidated,322,47,1859
+Demo Firm 068,XA,Manufacturing,2022,unconsolidated,259,32,1926
+Demo Firm 069,XF,Services,2018,consolidated,50,14,330
+Demo Firm 069,XF,Services,2019,consolidated,54,16,334
+Demo Firm 069,XF,Services,2020,consolidated,33,9,357
+Demo Firm 069,XF,Services,2021,consolidated,31,9,355
+ demo firm 069,XF,Services,2022,consolidated,34,10,355
+Demo Firm 070,XC,Finance,2018,unconsolidated,1996,409,15703
+Demo Firm 070,XC,Finance,2019,unconsolidated,1084,196,16132
+Demo Firm 070,XC,Finance,2020,unconsolidated,825,142,16086
+Demo Firm 070,XC,Finance,2021,unconsolidated,1517,276,15902
+Demo Firm 070,XC,Finance,2022,unconsolidated,1226,264,15430
+ demo firm 071,XC,Manufacturing,2020,unconsolidated,224,44,13807
+Demo Firm 071,XC,Manufacturing,2021,unconsolidated,112,18,13657
+Demo Firm 071,XC,Manufacturing,2022,unconsolidated,-361,0,13468
+Demo Firm 072,XD,Finance,2018,consolidated,1012,191,11993
+Demo Firm 072,XD,Finance,2019,consolidated,551,127,11659
+Demo Firm 072,XD,Finance,2020,consolidated,956,185,12342
+Demo Firm 072,XD,Finance,2021,consolidated,659,140,12810
+Demo Firm 072,XD,Finance,2022,consolidated,1175,282,13235
+Demo Firm 073,XA,Finance,2018,not reported,989,264,8391
+Demo Firm 073,XA,Finance,2019,consolidated,1424,354,8336
+Demo Firm 073,XA,Finance,2020,consolidated,1067,271,8398
+ demo firm 073,XA,Finance,2021,consolidated,966,250,8825
+Demo Firm 073,XA,Finance,2022,consolidated,1581,435,9702
+Demo Firm 074,XD,Manufacturing,2020,unconsolidated,3918,766,156655
+Demo Firm 074,XD,Manufacturing,2021,unconsolidated,1019,206,154580
+Demo Firm 074,XD,Manufacturing,2022,unconsolidated,7665,1633,153554
+Demo Group 09 Holdings,XF,Energy,2018,consolidated,758,176,14389
+Demo Group 09 Holdings,XF,Energy,2019,consolidated,846,173,14762
+Demo Group 09 Holdings,XF,Energy,2020,consolidated,143,31,14382
+Demo Firm 075,XF,Finance,2018,unconsolidated,248,51,1991
+Demo Firm 075,XF,Finance,2019,unconsolidated,332,56,2121
+Demo Firm 075,XF,Finance,2020,unconsolidated,218,,2293
+Demo Firm 075,XF,Finance,2021,unconsolidated,258,48,2507
+Demo Firm 075,XF,Finance,2022,unconsolidated,269,61,2539
+Demo Firm 076,XF,Finance,2018,unconsolidated,93,13,1063
+Demo Firm 076,XF,Finance,2019,unconsolidated,139,14,1060
+Demo Firm 076,XF,Finance,2020,unconsolidated,144,15,1059
+Demo Firm 076,XF,Finance,2021,unconsolidated,102,11,1142
+Demo Firm 076,XF,Finance,2022,unconsolidated,73,8,1243
+Demo Firm 077,XF,Manufacturing,2018,consolidated,26,5,723
+Demo Firm 077,XF,Manufacturing,2019,not reported,20,4,713
+Demo Firm 077,XF,Manufacturing,2020,consolidated,33,6,698
+Demo Firm 078,XF,Finance,2018,consolidated,124,32,861
+Demo Firm 078,XF,Finance,2019,consolidated,74,15,917
+Demo Firm 078,XF,Finance,2020,consolidated,76,17,990
+Demo Firm 078,XF,Finance,2021,consolidated,115,25,1005
+Demo Firm 078,XF,Finance,2022,consolidated,135,32,985
+Demo Firm 079,XA,Energy,2018,unconsolidated,146,35,1502
+Demo Firm 079,XA,Energy,2019,unconsolidated,110,23,1559
+Demo Firm 079,XA,Energy,2020,unconsolidated,203,50,1626
+Demo Firm 079,XA,Energy,2021,unconsolidated,182,42,1626
+Demo Firm 079,XA,Energy,2022,unconsolidated,178,40,1589
+Demo Firm 080,XF,Energy,2018,unconsolidated,16456,3455,142234
+Demo Firm 080,XF,Energy,2019,unconsolidated,17458,3714,142450
+Demo Firm 080,XF,Energy,2020,unconsolidated,,3834,152235
+Demo Firm 080,XF,Energy,2021,unconsolidated,24654,5297,162136
+ demo firm 080,XF,Energy,2022,unconsolidated,24671,6062,170843
+Demo Firm 081,XE,Energy,2020,unconsolidated,13,2,251
+Demo Firm 081,XE,Energy,2021,unconsolidated,20,4,258
+Demo Firm 081,XE,Energy,2022,unconsolidated,20,4,258
+Demo Firm 082,XF,Manufacturing,2018,unconsolidated,957,203,12233
+Demo  Firm  082 ,XF,Manufacturing,2019,unconsolidated,846,174,12126
+Demo Firm 082,XF,Manufacturing,2020,unconsolidated,476,101,13015
+Demo Firm 082,XF,Manufacturing,2021,unconsolidated,1310,271,13933
+DEMO FIRM 082,XF,Manufacturing,2022,unconsolidated,1215,310,13669
+Demo Firm 083,XF,Energy,2018,unconsolidated,,0,2651
+Demo Firm 083,XF,Energy,2019,unconsolidated,36,8,2750
+Demo Firm 083,XF,Energy,2020,unconsolidated,-10,0,3016
+Demo Firm 083,XF,Energy,2021,unconsolidated,-33,0,2963
+Demo Firm 083,XF,Energy,2022,unconsolidated,-183,0,3172
+Demo Firm 084,XA,Energy,2018,unconsolidated,533,130,9473
+Demo Firm 084,XA,Energy,2019,unconsolidated,384,89,10302
+Demo Firm 084,XA,Energy,2020,unconsolidated,609,144,10671
+Demo Group 10 Holdings,XB,Manufacturing,2018,consolidated,2467,666,23017
+Demo Group 10 Holdings,XB,Manufacturing,2019,consolidated,3264,968,25015
+Demo Group 10 Holdings,XB,Manufacturing,2020,consolidated,3974,1204,25758
+Demo Group 10 Holdings,XB,Manufacturing,2021,consolidated,3891,1043,25512
+Demo Group 10 Holdings,XB,Manufacturing,2022,consolidated,4544,1382,27549
+Demo Firm 085,XD,Energy,2018,consolidated,-101,0,2111
+Demo Firm 085,XD,Energy,2019,consolidated,-32,0,2053
+Demo Firm 085,XD,Energy,2020,consolidated,-86,0,2025
+Demo Firm 085,XD,Energy,2021,consolidated,-114,0,2173
+Demo Firm 085,XD,Energy,2022,consolidated,-60,0,2275
+Demo Firm 086,XB,Manufacturing,2018,unconsolidated,1058,235,10430
+Demo Firm 086,XB,Manufacturing,2019,unconsolidated,1535,393,11466
+Demo Firm 086,XB,Manufacturing,2020,unconsolidated,791,192,12308
+Demo Firm 086,XB,Manufacturing,2021,unconsolidated,839,184,12244
+Demo Firm 086,XB,Manufacturing,2022,unconsolidated,1044,273,12128
+Demo Firm 087,XB,Manufacturing,2018,consolidated,91,20,1381
+Demo Firm 087,XB,Manufacturing,2019,consolidated,161,40,1467
+Demo Firm 087,XB,Manufacturing,2020,consolidated,87,22,1563
+Demo Firm 087,XB,Manufacturing,2021,consolidated,125,26,1646
+Demo Firm 087,XB,Manufacturing,2022,consolidated,190,39,1722
+Demo Firm 088,XC,Energy,2018,unconsolidated,162,37,1065
+Demo Firm 088,XC,Energy,2019,unconsolidated,142,37,1043
+Demo Firm 088,XC,Energy,2020,unconsolidated,149,34,1048
+Demo Firm 088,XC,Energy,2021,unconsolidated,134,30,1103
+ demo firm 088,XC,Energy,2022,unconsolidated,146,32,1209
+Demo Firm 089,XA,Manufacturing,2020,unconsolidated,60,,1171
+Demo Firm 089,XA,Manufacturing,2021,unconsolidated,14,3,1140
+Demo Firm 089,XA,Manufacturing,2022,unconsolidated,17,3,1181
+Demo Firm 090,XB,Manufacturing,2018,unconsolidated,12,2,448
+Demo Firm 090,XB,Manufacturing,2019,unconsolidated,39,5,440
+Demo Firm 090,XB,Manufacturing,2020,unconsolidated,35,5,466
+Demo Firm 090,XB,Manufacturing,2021,unconsolidated,28,,466
+Demo Firm 090,XB,Manufacturing,2022,unconsolidated,35,4,487
+Demo Firm 091,XE,Services,2020,unconsolidated,22,3,2967
+Demo Firm 091,XE,Services,2021,unconsolidated,120,20,2943
+Demo Firm 091,XE,Services,2022,unconsolidated,-18,0,2866
+Demo Firm 092,XB,Manufacturing,2018,unconsolidated,1983,552,44616
+Demo Firm 092,XB,Manufacturing,2019,unconsolidated,1989,629,49033
+DEMO FIRM 092,XB,Manufacturing,2020,unconsolidated,1435,400,53629
+Demo Firm 092,XB,Manufacturing,2021,unconsolidated,544,153,53205
+Demo Firm 092,XB,Manufacturing,2022,unconsolidated,2975,852,51982
+Demo Group 11 Holdings,XA,Manufacturing,2018,consolidated,137,34,12872
+Demo Group 11 Holdings,XA,Manufacturing,2019,consolidated,277,66,14056
+Demo Group 11 Holdings,XA,Manufacturing,2020,consolidated,922,198,13903
+Demo Firm 093,XA,Energy,2018,consolidated,2068,307,87325
+Demo Firm 093,XA,Energy,2019,consolidated,3050,302,93079
+Demo Firm 093,XA,Energy,2020,consolidated,5976,900,97187
+Demo Firm 093,XA,Energy,2021,consolidated,4567,463,106134
+Demo Firm 093,XA,Energy,2022,consolidated,6070,646,114547
+Demo Firm 094,XA,Manufacturing,2018,consolidated,542,134,11365
+Demo Firm 094,XA,Manufacturing,2019,consolidated,129,27,12195
+Demo Firm 094,XA,Manufacturing,2020,consolidated,30,7,12326
+Demo Firm 094,XA,Manufacturing,2021,consolidated,887,192,13047
+Demo Firm 094,XA,Manufacturing,2022,consolidated,596,143,13169
+Demo Firm 095,XA,Manufacturing,2018,consolidated,104,23,1068
+Demo Firm 095,XA,Manufacturing,2019,consolidated,151,38,1127
+Demo Firm 095,XA,Manufacturing,2020,consolidated,122,28,1151
+Demo Firm 095,XA,Manufacturing,2021,consolidated,195,42,
+ demo firm 095,XA,Manufacturing,2022,consolidated,179,48,1109
+Demo Firm 096,XF,Manufacturing,2019,unconsolidated,12613,2746,127030
+Demo Firm 096,XF,Manufacturing,2020,unconsolidated,19299,3555,127309
+Demo Firm 096,XF,Manufacturing,2021,unconsolidated,20368,3517,137237
+Demo Firm 096,XF,Manufacturing,2022,unconsolidated,10534,2203,142113
+Demo Firm 097,XA,Manufacturing,2018,unconsolidated,10245,2180,144200
+Demo Firm 097,XA,Manufacturing,2019,unconsolidated,12300,2772,153908
+Demo Firm 097,XA,Manufacturing,2020,unconsolidated,18008,3761,154687
+Demo  Firm  097 ,XA,Manufacturing,2021,unconsolidated,21744,4754,153620
+Demo Firm 097,XA,Manufacturing,2022,unconsolidated,14611,3165,157204
+Demo Group 12 Holdings,XF,Technology,2020,consolidated,64,13,799
+Demo Group 12 Holdings,XF,Technology,2021,consolidated,78,19,825
+Demo Group 12 Holdings,XF,Technology,2022,consolidated,52,13,873
+Demo Firm 098,XF,Technology,2018,consolidated,-5,0,222
+Demo Firm 098,XF,Technology,2019,consolidated,0,0,234
+Demo Firm 098,XF,Technology,2020,consolidated,-1,0,254
+Demo Firm 098,XF,Technology,2021,consolidated,7,1,251
+Demo Firm 099,XE,Finance,2018,consolidated,-3451,0,70267
+Demo Firm 099,XE,Finance,2019,consolidated,1125,239,71727
+Demo Firm 099,XE,Finance,2020,consolidated,-1113,0,73354
+Demo Firm 099,XE,Finance,2021,consolidated,1779,326,75584
+Demo Firm 099,XE,Finance,2022,consolidated,-2447,0,76123
+Demo Firm 100,XF,Finance,2018,unconsolidated,10663,2324,112668
+ demo firm 100,XF,Finance,2019,unconsolidated,4483,1121,110860
+Demo Firm 100,XF,Finance,2020,unconsolidated,6647,1759,119498
+Demo Firm 100,XF,Finance,2021,unconsolidated,8444,2204,
+Demo Firm 100,XF,Finance,2022,not reported,11402,2424,122086
+Demo Firm 102,XF,Manufacturing,2018,unconsolidated,86,11,4994
+Demo Firm 102,XF,Manufacturing,2019,unconsolidated,350,37,5030
+Demo Firm 102,XF,Manufacturing,2020,unconsolidated,219,26,5326
+Demo Firm 103,XE,Technology,2018,consolidated,20,3,419
+Demo Firm 103,XE,Technology,2019,consolidated,12,3,431
+Demo Firm 103,XE,Technology,2020,consolidated,13,2,422
+Demo Firm 103,XE,Technology,2021,consolidated,21,4,461
+Demo Firm 103,XE,Technology,2022,consolidated,17,3,486
+Demo Firm 104,XD,Services,2018,unconsolidated,-5,0,38895
+Demo Firm 104,XD,Services,2019,unconsolidated,2157,526,38479
+Demo Firm 104,XD,Services,2020,unconsolidated,1201,341,41620
+Demo Firm 104,XD,Services,2021,unconsolidated,,46,45774
+Demo Firm 104,XD,Services,2022,unconsolidated,33,8,46176
+Demo Firm 105,XC,Services,2018,unconsolidated,12848,3276,92722
+Demo Firm 105,XC,Services,2019,unconsolidated,7445,1937,91490
+Demo Firm 105,XC,Services,2020,unconsolidated,11069,2915,92689
+Demo Firm 105,XC,Services,2021,unconsolidated,10964,2876,94722
+Demo Firm 105,XC,Services,2022,unconsolidated,10888,2427,99635
+Demo Firm 106,XF,Finance,2018,consolidated,1157,371,43692
+Demo Firm 106,XF,Finance,2019,consolidated,1654,495,42642
+Demo Firm 106,XF,Finance,2020,consolidated,-481,,43670
+Demo Firm 106,XF,Finance,2021,consolidated,-402,0,47189
+Demo Firm 106,XF,Finance,2022,consolidated,1370,395,49447
+Demo  Firm  107 ,XF,Services,2018,unconsolidated,8572,1320,93725
+Demo Firm 107,XF,Services,2019,unconsolidated,15316,2899,
+Demo Firm 107,XF,Services,2020,unconsolidated,12659,2469,105152
+Demo Firm 107,XF,Services,2021,unconsolidated,9117,1735,109901
+Demo Firm 107,XF,Services,2022,unconsolidated,13633,2498,119588
+Demo Firm 108,XB,Technology,2018,unconsolidated,,175,12718
+Demo Firm 108,XB,Technology,2019,unconsolidated,247,48,12478
+Demo Firm 108,XB,Technology,2020,unconsolidated,950,211,12107
+Demo Firm 108,XB,Technology,2021,unconsolidated,492,106,12437
+Demo Firm 108,XB,Technology,2022,unconsolidated,,103,13164
+Demo Firm 109,XF,Technology,2018,unconsolidated,352,86,4017
+Demo Firm 109,XF,Technology,2019,unconsolidated,333,83,4041
+DEMO FIRM 109,XF,Technology,2020,unconsolidated,401,105,4170
+Demo Firm 109,XF,Technology,2021,unconsolidated,277,67,4517
+Demo Firm 109,XF,Technology,2022,unconsolidated,282,68,4428
+Demo Firm 110,XB,Technology,2018,consolidated,258,55,3059
+Demo Firm 110,XB,Technology,2019,consolidated,151,33,3315
+Demo Firm 110,XB,Technology,2020,consolidated,82,,3470
+ demo firm 110,XB,Technology,2021,consolidated,174,39,3528
+Demo Firm 110,XB,Technology,2022,consolidated,,37,3703
+Demo Firm 111,XB,Technology,2019,unconsolidated,9,2,280
+Demo Firm 111,XB,Technology,2020,unconsolidated,7,1,306
+Demo Firm 111,XB,Technology,2021,unconsolidated,9,2,323
+Demo Firm 111,XB,Technology,2022,unconsolidated,10,,348
+Demo Firm 112,XF,Energy,2018,consolidated,7,2,732
+Demo Firm 112,XF,Energy,2019,consolidated,8,2,779
+Demo Firm 112,XF,Energy,2020,consolidated,29,8,819
+Demo Firm 112,XF,Energy,2021,consolidated,4,1,813
+Demo Firm 112,XF,Energy,2022,consolidated,18,5,812
+Demo Firm 113,XF,Technology,2018,unconsolidated,28,7,378
+Demo Firm 113,XF,Technology,2019,unconsolidated,23,6,380
+Demo Firm 113,XF,Technology,2020,unconsolidated,35,8,415
+Demo Firm 113,XF,Technology,2021,unconsolidated,32,7,447
+DEMO FIRM 113,XF,Technology,2022,unconsolidated,17,4,486
+Demo Firm 114,XB,Manufacturing,2018,consolidated,64,18,478
+Demo Firm 114,XB,Manufacturing,2019,consolidated,69,19,499
+Demo Firm 114,XB,Manufacturing,2020,consolidated,77,22,513
+Demo Firm 114,XB,Manufacturing,2021,consolidated,81,22,502
+Demo Firm 114,XB,Manufacturing,2022,consolidated,75,19,512
+Demo Firm 115,XA,Finance,2018,unconsolidated,264,66,2390
+Demo Firm 115,XA,Finance,2019,unconsolidated,412,95,2382
+Demo Firm 115,XA,Finance,2020,unconsolidated,406,83,2613
+Demo Firm 115,XA,Finance,2021,unconsolidated,,104,2856
+Demo Firm 115,XA,Finance,2022,unconsolidated,455,98,2850
+Demo Firm 116,XA,Energy,2020,consolidated,11544,2074,120514
+Demo Firm 116,XA,Energy,2021,consolidated,15514,3270,129504
+Demo Firm 116,XA,Energy,2022,consolidated,19159,3877,126176
+Demo Firm 117,XF,Finance,2018,consolidated,-321,0,16037
+Demo Firm 117,XF,Finance,2019,consolidated,66,13,16115
+Demo Firm 117,XF,Finance,2020,consolidated,529,114,15631
+Demo Firm 117,XF,Finance,2021,consolidated,685,140,16348
+Demo Firm 117,XF,Finance,2022,consolidated,-1,0,17110
+Demo Firm 118,XA,Finance,2018,unconsolidated,3429,873,33305
+Demo Firm 118,XA,Finance,2019,unconsolidated,4145,1120,34971
+Demo  Firm  118 ,XA,Finance,2020,unconsolidated,2594,729,35194
+Demo Firm 118,XA,Finance,2021,unconsolidated,3013,753,37480
+Demo Firm 118,XA,Finance,2022,unconsolidated,2881,872,39951
+Demo Firm 119,XB,Energy,2018,unconsolidated,380,94,2865
+Demo Firm 119,XB,Energy,2019,unconsolidated,268,53,2794
+ demo firm 119,XB,Energy,2020,unconsolidated,253,56,2887
+Demo Firm 119,XB,Energy,2021,unconsolidated,,49,2816
+Demo Firm 119,XB,Energy,2022,unconsolidated,246,54,2925
+Demo Firm 120,XA,Services,2018,unconsolidated,348,73,19246
+Demo  Firm  120 ,XA,Services,2019,unconsolidated,-767,0,20719
+Demo Firm 120,XA,Services,2020,unconsolidated,434,95,22355
+Demo Firm 120,XA,Services,2021,unconsolidated,-882,0,24454
+Demo Firm 120,XA,Services,2022,unconsolidated,-725,0,26206
+Demo Firm 121,XA,Services,2018,consolidated,4843,992,94355
+Demo Firm 121,XA,Services,2019,consolidated,11278,1904,95939
+Demo Firm 121,XA,Services,2020,consolidated,12100,1784,102197
+Demo  Firm  121 ,XA,Services,2021,consolidated,5757,1089,102108
+Demo Firm 121,XA,Services,2022,consolidated,10396,1881,101798
+Demo Firm 122,XB,Services,2019,consolidated,319,78,7581
+Demo Firm 122,XB,Services,2020,consolidated,238,60,8289
+ demo firm 122,XB,Services,2021,consolidated,354,99,8297
+Demo Firm 122,XB,Services,2022,consolidated,272,78,8687
+Demo Firm 123,XC,Services,2018,unconsolidated,9,2,224
+Demo  Firm  123 ,XC,Services,2019,unconsolidated,13,3,236
+Demo Firm 123,XC,Services,2020,unconsolidated,14,3,235
+Demo Firm 123,XC,Services,2021,unconsolidated,22,5,236
+Demo Firm 123,XC,Services,2022,unconsolidated,21,5,242
+Demo Firm 124,XC,Finance,2018,consolidated,199,43,1383
+Demo Firm 124,XC,Finance,2019,consolidated,226,46,1506
+Demo Firm 124,XC,Finance,2020,consolidated,165,32,1514
+Demo Firm 125,XF,Finance,2020,unconsolidated,73,24,1854
+Demo Firm 125,XF,Finance,2021,unconsolidated,169,56,2008
+ demo firm 125,XF,Finance,2022,unconsolidated,122,39,2125
+Demo Firm 126,XC,Technology,2018,unconsolidated,470,70,4891
+Demo Firm 126,XC,Technology,2019,unconsolidated,699,94,4896
+Demo Firm 126,XC,Technology,2020,unconsolidated,653,96,5105
+Demo Firm 126,XC,Technology,2021,unconsolidated,596,88,5124
+Demo Firm 126,XC,Technology,2022,unconsolidated,877,128,5504
+Demo Firm 127,XC,Technology,2018,unconsolidated,20,6,26609
+Demo Firm 127,XC,Technology,2019,unconsolidated,-1113,0,28141
+Demo Firm 127,XC,Technology,2020,unconsolidated,683,219,27562
+Demo Firm 127,XC,Technology,2021,unconsolidated,-1111,0,29912
+DEMO FIRM 127,XC,Technology,2022,unconsolidated,-128,0,32049
+Demo Firm 128,XE,Manufacturing,2018,consolidated,99,31,1624
+Demo Firm 128,XE,Manufacturing,2019,consolidated,122,35,1657
+Demo Firm 128,XE,Manufacturing,2020,consolidated,106,33,1629
+Demo Firm 128,XE,Manufacturing,2021,consolidated,142,43,1731
+Demo Firm 128,XE,Manufacturing,2022,consolidated,176,50,1773
+Demo Firm 129,XF,Services,2018,consolidated,20721,3127,122714
+Demo Firm 129,XF,Services,2019,consolidated,19600,2558,127276
+Demo Firm 129,XF,Services,2020,consolidated,15977,1943,136541
+Demo Firm 129,XF,Services,2021,consolidated,17434,2537,137867
+Demo Firm 129,XF,Services,2022,consolidated,19087,2665,138511
+Demo Firm 130,XF,Services,2018,not reported,138,38,938
+Demo Firm 130,XF,Services,2019,unconsolidated,141,39,969
+Demo  Firm  130 ,XF,Services,2020,unconsolidated,99,28,976
+Demo Firm 130,XF,Services,2021,unconsolidated,139,38,980
+Demo Firm 130,XF,Services,2022,unconsolidated,138,41,1044
+Demo Firm 131,XE,Finance,2018,unconsolidated,40,9,449
+Demo Firm 131,XE,Finance,2019,unconsolidated,48,11,493
+Demo Firm 131,XE,Finance,2020,unconsolidated,26,6,479
+Demo Firm 131,XE,Finance,2021,unconsolidated,49,10,485
+Demo Firm 131,XE,Finance,2022,unconsolidated,44,10,
+Demo Firm 132,XE,Energy,2018,consolidated,329,95,16192
+Demo Firm 132,XE,Energy,2019,consolidated,-310,0,16056
+Demo Firm 132,XE,Energy,2020,consolidated,-365,0,16336
+ demo firm 132,XE,Energy,2021,consolidated,123,36,17138
+Demo Firm 132,XE,Energy,2022,consolidated,419,137,17868
+Demo Firm 133,XD,Finance,2019,unconsolidated,720,213,15693
+Demo Firm 133,XD,Finance,2020,unconsolidated,1254,410,16840
+ demo firm 133,XD,Finance,2021,unconsolidated,1937,542,16651
+DEMO FIRM 133,XD,Finance,2022,unconsolidated,1063,303,18214
+Demo Firm 134,XE,Finance,2018,unconsolidated,14,4,355
+Demo Firm 134,XE,Finance,2019,unconsolidated,11,3,377
+Demo Firm 134,XE,Finance,2020,unconsolidated,25,8,373
+Demo Firm 134,XE,Finance,2021,unconsolidated,28,9,389
+Demo Firm 134,XE,Finance,2022,unconsolidated,38,12,419
+Demo Firm 135,XC,Manufacturing,2018,unconsolidated,7131,1213,165228
+Demo Firm 135,XC,Manufacturing,2019,unconsolidated,3011,501,167274
+Demo Firm 135,XC,Manufacturing,2020,unconsolidated,5862,1026,176925
+Demo Firm 135,XC,Manufacturing,2021,not reported,80,15,176792
+Demo Firm 135,XC,Manufacturing,2022,unconsolidated,6179,1157,185988
+Demo Firm 136,XB,Services,2018,unconsolidated,126,37,4080
+Demo Firm 136,XB,Services,2019,unconsolidated,39,11,
+Demo Firm 136,XB,Services,2020,unconsolidated,-28,0,4233
+Demo Firm 136,XB,Services,2021,unconsolidated,-169,0,4474
+Demo Firm 137,XD,Services,2018,consolidated,5167,1295,39372
+Demo  Firm  137 ,XD,Services,2019,consolidated,5324,1516,41008
+Demo Firm 137,XD,Services,2020,consolidated,6239,1656,43378
+Demo Firm 137,XD,Services,2021,consolidated,5179,1346,45450
+Demo Firm 137,XD,Services,2022,consolidated,4886,1300,45292
+Demo Firm 138,XB,Services,2018,consolidated,35,4,3303
+Demo Firm 138,XB,Services,2019,consolidated,127,15,3393
+Demo Firm 138,XB,Services,2020,consolidated,159,25,3599
+ demo firm 138,XB,Services,2021,consolidated,165,18,3499
+Demo Firm 138,XB,Services,2022,consolidated,,,3489
