@@ -1,11 +1,640 @@
-master_firm_id,country,year,firm_name_raw,firm_name_std,reporting_scope,profit,tax,assets
-1,CN,2020,Demo Parent A,demo parent a,consolidated,400,80,10000
-1,CN,2021,Demo Parent A,demo parent a,consolidated,420,90,10500
-2,DE,2020,Demo Firm 2,demo firm 2,unconsolidated,105,28,900
-2,DE,2021,Demo Firm 2,demo firm 2,unconsolidated,130,35,1100
-3,MX,2020,Demo Parent C,demo parent c,consolidated,900,180,60000
-3,MX,2021,Demo Parent C,demo parent c,consolidated,950,190,65000
-4,US,2020,Demo Firm 1,demo firm 1,consolidated,100,25,500
-4,US,2021,Demo Firm 1,demo firm 1,consolidated,80,18,520
-5,US,2020,Demo Parent B,demo parent b,consolidated,700,140,30000
-5,US,2021,Demo Parent B,demo parent b,consolidated,730,150,32000
+master_firm_id,country,sector,year,firm_name_raw,firm_name_std,reporting_scope,profit,tax,assets
+1,XA,Energy,2020,Demo Firm 002,demo firm 002,unconsolidated,137,46,947
+1,XA,Energy,2022,Demo Firm 002,demo firm 002,unconsolidated,163,45,1030
+2,XA,Services,2018,Demo Firm 013,demo firm 013,unconsolidated,10632,1628,145438
+2,XA,Services,2019,Demo Firm 013,demo firm 013,unconsolidated,4281,540,146057
+2,XA,Services,2020,Demo Firm 013,demo firm 013,unconsolidated,11840,1945,157841
+2,XA,Services,2021,Demo Firm 013,demo firm 013,unconsolidated,11347,1686,160252
+2,XA,Services,2022,Demo Firm 013,demo firm 013,unconsolidated,3719,517,161161
+3,XA,Technology,2018, demo firm 030,demo firm 030,consolidated,195,29,2498
+3,XA,Technology,2020,Demo Firm 030,demo firm 030,consolidated,153,23,2719
+3,XA,Technology,2021, demo firm 030,demo firm 030,consolidated,138,21,2989
+3,XA,Technology,2022,Demo Firm 030,demo firm 030,consolidated,51,7,3189
+4,XA,Manufacturing,2018,Demo Firm 036,demo firm 036,unconsolidated,16821,4263,150951
+4,XA,Manufacturing,2019,Demo Firm 036,demo firm 036,unconsolidated,23178,,156602
+4,XA,Manufacturing,2020,Demo Firm 036,demo firm 036,unconsolidated,17657,4779,156465
+4,XA,Manufacturing,2021,Demo Firm 036,demo firm 036,unconsolidated,22118,6309,159282
+4,XA,Manufacturing,2022,Demo Firm 036,demo firm 036,unconsolidated,21320,6118,158316
+5,XA,Technology,2018,Demo Firm 037,demo firm 037,unconsolidated,73,7,422
+5,XA,Technology,2019,Demo Firm 037,demo firm 037,unconsolidated,50,7,456
+5,XA,Technology,2020,Demo Firm 037,demo firm 037,unconsolidated,76,8,464
+5,XA,Technology,2021,Demo Firm 037,demo firm 037,unconsolidated,78,10,505
+5,XA,Technology,2022,Demo Firm 037,demo firm 037,unconsolidated,92,9,547
+6,XA,Finance,2018,Demo Firm 043,demo firm 043,unconsolidated,2509,677,30215
+6,XA,Finance,2019,Demo Firm 043,demo firm 043,unconsolidated,2349,541,31785
+6,XA,Finance,2020,Demo Firm 043,demo firm 043,unconsolidated,3380,933,33639
+6,XA,Finance,2021,Demo Firm 043,demo firm 043,unconsolidated,2670,648,34251
+6,XA,Finance,2022,Demo Firm 043,demo firm 043,unconsolidated,2820,696,36254
+7,XA,Manufacturing,2018,Demo Firm 044,demo firm 044,consolidated,618,152,25269
+7,XA,Manufacturing,2019,Demo Firm 044,demo firm 044,consolidated,749,,25933
+7,XA,Manufacturing,2020,Demo Firm 044,demo firm 044,consolidated,1534,380,27992
+7,XA,Manufacturing,2021,Demo Firm 044,demo firm 044,consolidated,774,166,28316
+7,XA,Manufacturing,2022,Demo Firm 044,demo firm 044,consolidated,-37,0,27563
+8,XA,Technology,2018,Demo Firm 050,demo firm 050,consolidated,315,95,3799
+8,XA,Technology,2019,Demo Firm 050,demo firm 050,consolidated,189,51,3737
+8,XA,Technology,2020,Demo Firm 050,demo firm 050,consolidated,51,14,3643
+8,XA,Technology,2021,Demo Firm 050,demo firm 050,consolidated,172,46,3734
+8,XA,Technology,2022,Demo Firm 050,demo firm 050,consolidated,240,73,3734
+9,XA,Manufacturing,2018,Demo Firm 064,demo firm 064,consolidated,914,181,12996
+9,XA,Manufacturing,2019,Demo Firm 064,demo firm 064,consolidated,1462,246,12662
+9,XA,Manufacturing,2020,Demo Firm 064,demo firm 064,consolidated,1790,290,13806
+9,XA,Manufacturing,2022,Demo Firm 064,demo firm 064,consolidated,1864,284,14163
+10,XA,Manufacturing,2018,Demo Firm 068,demo firm 068,unconsolidated,193,25,1695
+10,XA,Manufacturing,2019,Demo Firm 068,demo firm 068,unconsolidated,289,33,1694
+10,XA,Manufacturing,2020,Demo Firm 068,demo firm 068,unconsolidated,209,28,1825
+10,XA,Manufacturing,2021,Demo Firm 068,demo firm 068,unconsolidated,322,47,1859
+10,XA,Manufacturing,2022,Demo Firm 068,demo firm 068,unconsolidated,259,32,1926
+11,XA,Finance,2019,Demo Firm 073,demo firm 073,consolidated,1424,354,8336
+11,XA,Finance,2020,Demo Firm 073,demo firm 073,consolidated,1067,271,8398
+11,XA,Finance,2021, demo firm 073,demo firm 073,consolidated,966,250,8825
+11,XA,Finance,2022,Demo Firm 073,demo firm 073,consolidated,1581,435,9702
+12,XA,Energy,2018,Demo Firm 079,demo firm 079,unconsolidated,146,35,1502
+12,XA,Energy,2019,Demo Firm 079,demo firm 079,unconsolidated,110,23,1559
+12,XA,Energy,2020,Demo Firm 079,demo firm 079,unconsolidated,203,50,1626
+12,XA,Energy,2021,Demo Firm 079,demo firm 079,unconsolidated,182,42,1626
+12,XA,Energy,2022,Demo Firm 079,demo firm 079,unconsolidated,178,40,1589
+13,XA,Energy,2018,Demo Firm 084,demo firm 084,unconsolidated,533,130,9473
+13,XA,Energy,2019,Demo Firm 084,demo firm 084,unconsolidated,384,89,10302
+13,XA,Energy,2020,Demo Firm 084,demo firm 084,unconsolidated,609,144,10671
+14,XA,Manufacturing,2020,Demo Firm 089,demo firm 089,unconsolidated,60,,1171
+14,XA,Manufacturing,2021,Demo Firm 089,demo firm 089,unconsolidated,14,3,1140
+14,XA,Manufacturing,2022,Demo Firm 089,demo firm 089,unconsolidated,17,3,1181
+15,XA,Energy,2018,Demo Firm 093,demo firm 093,consolidated,2068,307,87325
+15,XA,Energy,2019,Demo Firm 093,demo firm 093,consolidated,3050,302,93079
+15,XA,Energy,2020,Demo Firm 093,demo firm 093,consolidated,5976,900,97187
+15,XA,Energy,2021,Demo Firm 093,demo firm 093,consolidated,4567,463,106134
+15,XA,Energy,2022,Demo Firm 093,demo firm 093,consolidated,6070,646,114547
+16,XA,Manufacturing,2018,Demo Firm 094,demo firm 094,consolidated,542,134,11365
+16,XA,Manufacturing,2019,Demo Firm 094,demo firm 094,consolidated,129,27,12195
+16,XA,Manufacturing,2020,Demo Firm 094,demo firm 094,consolidated,30,7,12326
+16,XA,Manufacturing,2021,Demo Firm 094,demo firm 094,consolidated,887,192,13047
+16,XA,Manufacturing,2022,Demo Firm 094,demo firm 094,consolidated,596,143,13169
+17,XA,Manufacturing,2018,Demo Firm 095,demo firm 095,consolidated,104,23,1068
+17,XA,Manufacturing,2019,Demo Firm 095,demo firm 095,consolidated,151,38,1127
+17,XA,Manufacturing,2020,Demo Firm 095,demo firm 095,consolidated,122,28,1151
+17,XA,Manufacturing,2022, demo firm 095,demo firm 095,consolidated,179,48,1109
+18,XA,Manufacturing,2018,Demo Firm 097,demo firm 097,unconsolidated,10245,2180,144200
+18,XA,Manufacturing,2019,Demo Firm 097,demo firm 097,unconsolidated,12300,2772,153908
+18,XA,Manufacturing,2020,Demo Firm 097,demo firm 097,unconsolidated,18008,3761,154687
+18,XA,Manufacturing,2021,Demo  Firm  097 ,demo firm 097,unconsolidated,21744,4754,153620
+18,XA,Manufacturing,2022,Demo Firm 097,demo firm 097,unconsolidated,14611,3165,157204
+19,XA,Finance,2018,Demo Firm 115,demo firm 115,unconsolidated,264,66,2390
+19,XA,Finance,2019,Demo Firm 115,demo firm 115,unconsolidated,412,95,2382
+19,XA,Finance,2020,Demo Firm 115,demo firm 115,unconsolidated,406,83,2613
+19,XA,Finance,2022,Demo Firm 115,demo firm 115,unconsolidated,455,98,2850
+20,XA,Energy,2020,Demo Firm 116,demo firm 116,consolidated,11544,2074,120514
+20,XA,Energy,2021,Demo Firm 116,demo firm 116,consolidated,15514,3270,129504
+20,XA,Energy,2022,Demo Firm 116,demo firm 116,consolidated,19159,3877,126176
+21,XA,Finance,2018,Demo Firm 118,demo firm 118,unconsolidated,3429,873,33305
+21,XA,Finance,2019,Demo Firm 118,demo firm 118,unconsolidated,4145,1120,34971
+21,XA,Finance,2020,Demo  Firm  118 ,demo firm 118,unconsolidated,2594,729,35194
+21,XA,Finance,2021,Demo Firm 118,demo firm 118,unconsolidated,3013,753,37480
+21,XA,Finance,2022,Demo Firm 118,demo firm 118,unconsolidated,2881,872,39951
+22,XA,Services,2018,Demo Firm 120,demo firm 120,unconsolidated,348,73,19246
+22,XA,Services,2019,Demo  Firm  120 ,demo firm 120,unconsolidated,-767,0,20719
+22,XA,Services,2020,Demo Firm 120,demo firm 120,unconsolidated,434,95,22355
+22,XA,Services,2021,Demo Firm 120,demo firm 120,unconsolidated,-882,0,24454
+22,XA,Services,2022,Demo Firm 120,demo firm 120,unconsolidated,-725,0,26206
+23,XA,Services,2018,Demo Firm 121,demo firm 121,consolidated,4843,992,94355
+23,XA,Services,2019,Demo Firm 121,demo firm 121,consolidated,11278,1904,95939
+23,XA,Services,2020,Demo Firm 121,demo firm 121,consolidated,12100,1784,102197
+23,XA,Services,2021,Demo  Firm  121 ,demo firm 121,consolidated,5757,1089,102108
+23,XA,Services,2022,Demo Firm 121,demo firm 121,consolidated,10396,1881,101798
+24,XA,Finance,2018,Demo Group 01 Holdings,demo group 01 holdings,unconsolidated,-921,0,68837
+24,XA,Finance,2019,Demo Group 01 Holdings,demo group 01 holdings,unconsolidated,-1347,0,74732
+24,XA,Finance,2020,Demo Group 01 Holdings,demo group 01 holdings,unconsolidated,1563,362,82197
+24,XA,Finance,2021,Demo Group 01 Holdings,demo group 01 holdings,unconsolidated,415,101,90374
+24,XA,Finance,2022, demo group 01 holdings,demo group 01 holdings,unconsolidated,3655,880,88759
+25,XA,Manufacturing,2018,Demo Group 11 Holdings,demo group 11 holdings,consolidated,137,34,12872
+25,XA,Manufacturing,2019,Demo Group 11 Holdings,demo group 11 holdings,consolidated,277,66,14056
+25,XA,Manufacturing,2020,Demo Group 11 Holdings,demo group 11 holdings,consolidated,922,198,13903
+26,XB,Services,2018,Demo Firm 004,demo firm 004,consolidated,276,38,3797
+26,XB,Services,2020,Demo Firm 004,demo firm 004,consolidated,201,25,3980
+26,XB,Services,2021,Demo Firm 004,demo firm 004,consolidated,152,23,4013
+26,XB,Services,2022,Demo Firm 004,demo firm 004,consolidated,216,28,4148
+27,XB,Technology,2018,Demo Firm 029,demo firm 029,unconsolidated,11,,375
+27,XB,Technology,2019,Demo Firm 029,demo firm 029,unconsolidated,-4,0,395
+27,XB,Technology,2020,Demo Firm 029,demo firm 029,unconsolidated,-9,0,427
+27,XB,Technology,2021,Demo Firm 029,demo firm 029,unconsolidated,-13,0,434
+27,XB,Technology,2022,Demo Firm 029,demo firm 029,unconsolidated,14,2,464
+28,XB,Technology,2018,Demo Firm 032,demo firm 032,consolidated,122,35,1677
+28,XB,Technology,2019,Demo Firm 032,demo firm 032,consolidated,204,61,1844
+28,XB,Technology,2020,Demo Firm 032,demo firm 032,consolidated,202,58,1976
+28,XB,Technology,2021,Demo Firm 032,demo firm 032,consolidated,143,43,2045
+28,XB,Technology,2022,Demo Firm 032,demo firm 032,consolidated,127,35,2018
+29,XB,Energy,2018,Demo Firm 034,demo firm 034,unconsolidated,11304,3751,155654
+29,XB,Energy,2019,Demo Firm 034,demo firm 034,unconsolidated,7683,2384,166862
+29,XB,Energy,2020,Demo Firm 034,demo firm 034,unconsolidated,11547,3844,178001
+29,XB,Energy,2021,Demo Firm 034,demo firm 034,unconsolidated,14336,4236,184737
+30,XB,Services,2018,Demo Firm 035,demo firm 035,consolidated,203,49,3925
+30,XB,Services,2019,Demo Firm 035,demo firm 035,consolidated,406,99,4205
+30,XB,Services,2020,Demo Firm 035,demo firm 035,consolidated,168,34,4363
+30,XB,Services,2021,Demo Firm 035,demo firm 035,consolidated,376,88,4586
+30,XB,Services,2022,Demo Firm 035,demo firm 035,consolidated,317,62,4646
+31,XB,Technology,2018,Demo Firm 041,demo firm 041,unconsolidated,2741,397,79526
+31,XB,Technology,2019,Demo Firm 041,demo firm 041,unconsolidated,7279,1275,82386
+31,XB,Technology,2020,Demo Firm 041,demo firm 041,unconsolidated,4185,613,88596
+31,XB,Technology,2021,Demo Firm 041,demo firm 041,unconsolidated,2313,323,90067
+32,XB,Finance,2018,Demo Firm 042,demo firm 042,unconsolidated,405,82,6603
+32,XB,Finance,2019,Demo Firm 042,demo firm 042,unconsolidated,518,,6902
+32,XB,Finance,2020,Demo Firm 042,demo firm 042,unconsolidated,54,10,6762
+32,XB,Finance,2021,Demo Firm 042,demo firm 042,unconsolidated,310,54,6788
+32,XB,Finance,2022,Demo Firm 042,demo firm 042,unconsolidated,290,51,6689
+33,XB,Technology,2018,Demo Firm 051,demo firm 051,consolidated,15,2,474
+33,XB,Technology,2019, demo firm 051,demo firm 051,consolidated,-3,0,516
+33,XB,Technology,2020,Demo Firm 051,demo firm 051,consolidated,-6,0,517
+34,XB,Energy,2020,Demo Firm 057,demo firm 057,consolidated,66,13,13028
+34,XB,Energy,2021,Demo Firm 057,demo firm 057,consolidated,332,58,13498
+34,XB,Energy,2022,Demo Firm 057,demo firm 057,consolidated,712,122,13834
+35,XB,Manufacturing,2018,Demo Firm 086,demo firm 086,unconsolidated,1058,235,10430
+35,XB,Manufacturing,2019,Demo Firm 086,demo firm 086,unconsolidated,1535,393,11466
+35,XB,Manufacturing,2020,Demo Firm 086,demo firm 086,unconsolidated,791,192,12308
+35,XB,Manufacturing,2021,Demo Firm 086,demo firm 086,unconsolidated,839,184,12244
+35,XB,Manufacturing,2022,Demo Firm 086,demo firm 086,unconsolidated,1044,273,12128
+36,XB,Manufacturing,2018,Demo Firm 087,demo firm 087,consolidated,91,20,1381
+36,XB,Manufacturing,2019,Demo Firm 087,demo firm 087,consolidated,161,40,1467
+36,XB,Manufacturing,2020,Demo Firm 087,demo firm 087,consolidated,87,22,1563
+36,XB,Manufacturing,2021,Demo Firm 087,demo firm 087,consolidated,125,26,1646
+36,XB,Manufacturing,2022,Demo Firm 087,demo firm 087,consolidated,190,39,1722
+37,XB,Manufacturing,2018,Demo Firm 090,demo firm 090,unconsolidated,12,2,448
+37,XB,Manufacturing,2019,Demo Firm 090,demo firm 090,unconsolidated,39,5,440
+37,XB,Manufacturing,2020,Demo Firm 090,demo firm 090,unconsolidated,35,5,466
+37,XB,Manufacturing,2021,Demo Firm 090,demo firm 090,unconsolidated,28,,466
+37,XB,Manufacturing,2022,Demo Firm 090,demo firm 090,unconsolidated,35,4,487
+38,XB,Manufacturing,2018,Demo Firm 092,demo firm 092,unconsolidated,1983,552,44616
+38,XB,Manufacturing,2019,Demo Firm 092,demo firm 092,unconsolidated,1989,629,49033
+38,XB,Manufacturing,2020,DEMO FIRM 092,demo firm 092,unconsolidated,1435,400,53629
+38,XB,Manufacturing,2021,Demo Firm 092,demo firm 092,unconsolidated,544,153,53205
+38,XB,Manufacturing,2022,Demo Firm 092,demo firm 092,unconsolidated,2975,852,51982
+39,XB,Technology,2019,Demo Firm 108,demo firm 108,unconsolidated,247,48,12478
+39,XB,Technology,2020,Demo Firm 108,demo firm 108,unconsolidated,950,211,12107
+39,XB,Technology,2021,Demo Firm 108,demo firm 108,unconsolidated,492,106,12437
+40,XB,Technology,2018,Demo Firm 110,demo firm 110,consolidated,258,55,3059
+40,XB,Technology,2019,Demo Firm 110,demo firm 110,consolidated,151,33,3315
+40,XB,Technology,2020,Demo Firm 110,demo firm 110,consolidated,82,,3470
+40,XB,Technology,2021, demo firm 110,demo firm 110,consolidated,174,39,3528
+41,XB,Technology,2019,Demo Firm 111,demo firm 111,unconsolidated,9,2,280
+41,XB,Technology,2020,Demo Firm 111,demo firm 111,unconsolidated,7,1,306
+41,XB,Technology,2021,Demo Firm 111,demo firm 111,unconsolidated,9,2,323
+41,XB,Technology,2022,Demo Firm 111,demo firm 111,unconsolidated,10,,348
+42,XB,Manufacturing,2018,Demo Firm 114,demo firm 114,consolidated,64,18,478
+42,XB,Manufacturing,2019,Demo Firm 114,demo firm 114,consolidated,69,19,499
+42,XB,Manufacturing,2020,Demo Firm 114,demo firm 114,consolidated,77,22,513
+42,XB,Manufacturing,2021,Demo Firm 114,demo firm 114,consolidated,81,22,502
+42,XB,Manufacturing,2022,Demo Firm 114,demo firm 114,consolidated,75,19,512
+43,XB,Energy,2018,Demo Firm 119,demo firm 119,unconsolidated,380,94,2865
+43,XB,Energy,2019,Demo Firm 119,demo firm 119,unconsolidated,268,53,2794
+43,XB,Energy,2020, demo firm 119,demo firm 119,unconsolidated,253,56,2887
+43,XB,Energy,2022,Demo Firm 119,demo firm 119,unconsolidated,246,54,2925
+44,XB,Services,2019,Demo Firm 122,demo firm 122,consolidated,319,78,7581
+44,XB,Services,2020,Demo Firm 122,demo firm 122,consolidated,238,60,8289
+44,XB,Services,2021, demo firm 122,demo firm 122,consolidated,354,99,8297
+44,XB,Services,2022,Demo Firm 122,demo firm 122,consolidated,272,78,8687
+45,XB,Services,2018,Demo Firm 136,demo firm 136,unconsolidated,126,37,4080
+45,XB,Services,2020,Demo Firm 136,demo firm 136,unconsolidated,-28,0,4233
+45,XB,Services,2021,Demo Firm 136,demo firm 136,unconsolidated,-169,0,4474
+46,XB,Services,2018,Demo Firm 138,demo firm 138,consolidated,35,4,3303
+46,XB,Services,2019,Demo Firm 138,demo firm 138,consolidated,127,15,3393
+46,XB,Services,2020,Demo Firm 138,demo firm 138,consolidated,159,25,3599
+46,XB,Services,2021, demo firm 138,demo firm 138,consolidated,165,18,3499
+47,XB,Technology,2018,Demo Group 05 Holdings,demo group 05 holdings,unconsolidated,3,1,448
+47,XB,Technology,2019,Demo Group 05 Holdings,demo group 05 holdings,unconsolidated,10,3,490
+47,XB,Technology,2020, demo group 05 holdings,demo group 05 holdings,unconsolidated,14,4,511
+47,XB,Technology,2021,Demo Group 05 Holdings,demo group 05 holdings,unconsolidated,19,6,508
+47,XB,Technology,2022,Demo Group 05 Holdings,demo group 05 holdings,unconsolidated,5,2,517
+48,XB,Manufacturing,2018,Demo Group 10 Holdings,demo group 10 holdings,consolidated,2467,666,23017
+48,XB,Manufacturing,2019,Demo Group 10 Holdings,demo group 10 holdings,consolidated,3264,968,25015
+48,XB,Manufacturing,2020,Demo Group 10 Holdings,demo group 10 holdings,consolidated,3974,1204,25758
+48,XB,Manufacturing,2021,Demo Group 10 Holdings,demo group 10 holdings,consolidated,3891,1043,25512
+48,XB,Manufacturing,2022,Demo Group 10 Holdings,demo group 10 holdings,consolidated,4544,1382,27549
+49,XC,Energy,2018,Demo Firm 007,demo firm 007,unconsolidated,116,22,1438
+49,XC,Energy,2019,Demo Firm 007,demo firm 007,unconsolidated,73,14,1428
+49,XC,Energy,2020,Demo Firm 007,demo firm 007,unconsolidated,39,8,1498
+49,XC,Energy,2021,Demo Firm 007,demo firm 007,unconsolidated,90,18,1472
+49,XC,Energy,2022,Demo Firm 007,demo firm 007,unconsolidated,115,28,1518
+50,XC,Services,2020,Demo Firm 039,demo firm 039,consolidated,-427,0,14047
+50,XC,Services,2021,Demo Firm 039,demo firm 039,consolidated,221,43,13879
+50,XC,Services,2022,Demo Firm 039,demo firm 039,consolidated,442,72,14930
+51,XC,Energy,2018,Demo Firm 067,demo firm 067,consolidated,-1747,0,142823
+51,XC,Energy,2019,Demo Firm 067,demo firm 067,consolidated,1978,303,141537
+51,XC,Energy,2020,Demo Firm 067,demo firm 067,consolidated,3060,351,151450
+51,XC,Energy,2021,Demo Firm 067,demo firm 067,consolidated,-922,0,164340
+51,XC,Energy,2022,Demo Firm 067,demo firm 067,consolidated,-613,0,170335
+52,XC,Finance,2018,Demo Firm 070,demo firm 070,unconsolidated,1996,409,15703
+52,XC,Finance,2019,Demo Firm 070,demo firm 070,unconsolidated,1084,196,16132
+52,XC,Finance,2020,Demo Firm 070,demo firm 070,unconsolidated,825,142,16086
+52,XC,Finance,2021,Demo Firm 070,demo firm 070,unconsolidated,1517,276,15902
+52,XC,Finance,2022,Demo Firm 070,demo firm 070,unconsolidated,1226,264,15430
+53,XC,Manufacturing,2020, demo firm 071,demo firm 071,unconsolidated,224,44,13807
+53,XC,Manufacturing,2021,Demo Firm 071,demo firm 071,unconsolidated,112,18,13657
+53,XC,Manufacturing,2022,Demo Firm 071,demo firm 071,unconsolidated,-361,0,13468
+54,XC,Energy,2018,Demo Firm 088,demo firm 088,unconsolidated,162,37,1065
+54,XC,Energy,2019,Demo Firm 088,demo firm 088,unconsolidated,142,37,1043
+54,XC,Energy,2020,Demo Firm 088,demo firm 088,unconsolidated,149,34,1048
+54,XC,Energy,2021,Demo Firm 088,demo firm 088,unconsolidated,134,30,1103
+54,XC,Energy,2022, demo firm 088,demo firm 088,unconsolidated,146,32,1209
+55,XC,Services,2018,Demo Firm 105,demo firm 105,unconsolidated,12848,3276,92722
+55,XC,Services,2019,Demo Firm 105,demo firm 105,unconsolidated,7445,1937,91490
+55,XC,Services,2020,Demo Firm 105,demo firm 105,unconsolidated,11069,2915,92689
+55,XC,Services,2021,Demo Firm 105,demo firm 105,unconsolidated,10964,2876,94722
+55,XC,Services,2022,Demo Firm 105,demo firm 105,unconsolidated,10888,2427,99635
+56,XC,Services,2018,Demo Firm 123,demo firm 123,unconsolidated,9,2,224
+56,XC,Services,2019,Demo  Firm  123 ,demo firm 123,unconsolidated,13,3,236
+56,XC,Services,2020,Demo Firm 123,demo firm 123,unconsolidated,14,3,235
+56,XC,Services,2021,Demo Firm 123,demo firm 123,unconsolidated,22,5,236
+56,XC,Services,2022,Demo Firm 123,demo firm 123,unconsolidated,21,5,242
+57,XC,Finance,2018,Demo Firm 124,demo firm 124,consolidated,199,43,1383
+57,XC,Finance,2019,Demo Firm 124,demo firm 124,consolidated,226,46,1506
+57,XC,Finance,2020,Demo Firm 124,demo firm 124,consolidated,165,32,1514
+58,XC,Technology,2018,Demo Firm 126,demo firm 126,unconsolidated,470,70,4891
+58,XC,Technology,2019,Demo Firm 126,demo firm 126,unconsolidated,699,94,4896
+58,XC,Technology,2020,Demo Firm 126,demo firm 126,unconsolidated,653,96,5105
+58,XC,Technology,2021,Demo Firm 126,demo firm 126,unconsolidated,596,88,5124
+58,XC,Technology,2022,Demo Firm 126,demo firm 126,unconsolidated,877,128,5504
+59,XC,Technology,2018,Demo Firm 127,demo firm 127,unconsolidated,20,6,26609
+59,XC,Technology,2019,Demo Firm 127,demo firm 127,unconsolidated,-1113,0,28141
+59,XC,Technology,2020,Demo Firm 127,demo firm 127,unconsolidated,683,219,27562
+59,XC,Technology,2021,Demo Firm 127,demo firm 127,unconsolidated,-1111,0,29912
+59,XC,Technology,2022,DEMO FIRM 127,demo firm 127,unconsolidated,-128,0,32049
+60,XC,Manufacturing,2018,Demo Firm 135,demo firm 135,unconsolidated,7131,1213,165228
+60,XC,Manufacturing,2019,Demo Firm 135,demo firm 135,unconsolidated,3011,501,167274
+60,XC,Manufacturing,2020,Demo Firm 135,demo firm 135,unconsolidated,5862,1026,176925
+60,XC,Manufacturing,2022,Demo Firm 135,demo firm 135,unconsolidated,6179,1157,185988
+61,XD,Energy,2018,Demo Firm 001,demo firm 001,unconsolidated,1049,146,9095
+61,XD,Energy,2019,Demo Firm 001,demo firm 001,unconsolidated,1029,126,9096
+61,XD,Energy,2020,Demo Firm 001,demo firm 001,unconsolidated,516,83,9025
+61,XD,Energy,2021,Demo Firm 001,demo firm 001,unconsolidated,633,106,8758
+61,XD,Energy,2022,Demo Firm 001,demo firm 001,unconsolidated,524,67,9132
+62,XD,Services,2019,Demo Firm 014,demo firm 014,consolidated,-275,0,36304
+62,XD,Services,2020,Demo Firm 014,demo firm 014,consolidated,1058,102,36555
+62,XD,Services,2021,Demo Firm 014,demo firm 014,consolidated,-723,0,35766
+62,XD,Services,2022,Demo  Firm  014 ,demo firm 014,consolidated,-1020,0,35967
+63,XD,Energy,2020,Demo Firm 019,demo firm 019,consolidated,183,52,3023
+63,XD,Energy,2022,Demo Firm 019,demo firm 019,consolidated,267,67,2998
+64,XD,Energy,2018,Demo Firm 020,demo firm 020,consolidated,5745,1567,41921
+64,XD,Energy,2019,Demo Firm 020,demo firm 020,consolidated,5340,1613,44338
+64,XD,Energy,2020,Demo Firm 020,demo firm 020,consolidated,4170,1153,43191
+64,XD,Energy,2021,Demo Firm 020,demo firm 020,consolidated,5577,1578,43129
+64,XD,Energy,2022,Demo Firm 020,demo firm 020,consolidated,6054,1832,46975
+65,XD,Energy,2018,Demo Firm 022,demo firm 022,unconsolidated,690,176,6910
+65,XD,Energy,2019,Demo Firm 022,demo firm 022,unconsolidated,900,234,6968
+65,XD,Energy,2020,Demo Firm 022,demo firm 022,unconsolidated,853,198,7119
+65,XD,Energy,2021,Demo  Firm  022 ,demo firm 022,unconsolidated,575,124,7546
+65,XD,Energy,2022,Demo Firm 022,demo firm 022,unconsolidated,613,,7944
+66,XD,Energy,2019,Demo Firm 023,demo firm 023,consolidated,151,50,7375
+66,XD,Energy,2020,Demo Firm 023,demo firm 023,consolidated,-109,0,7875
+66,XD,Energy,2021,Demo Firm 023,demo firm 023,consolidated,288,96,8639
+66,XD,Energy,2022,Demo Firm 023,demo firm 023,consolidated,164,51,8430
+67,XD,Energy,2018,Demo Firm 025,demo firm 025,consolidated,9840,1484,138389
+67,XD,Energy,2019,Demo Firm 025,demo firm 025,consolidated,6568,716,141609
+67,XD,Energy,2020,Demo Firm 025,demo firm 025,consolidated,2504,258,138890
+67,XD,Energy,2021,Demo Firm 025,demo firm 025,consolidated,6981,912,145804
+67,XD,Energy,2022,Demo  Firm  025 ,demo firm 025,consolidated,4299,587,156445
+68,XD,Energy,2018,Demo Firm 026,demo firm 026,unconsolidated,1191,359,16121
+68,XD,Energy,2019,Demo Firm 026,demo firm 026,unconsolidated,90,27,16848
+68,XD,Energy,2020,Demo Firm 026,demo firm 026,unconsolidated,1267,375,17404
+68,XD,Energy,2021, demo firm 026,demo firm 026,unconsolidated,821,229,17486
+68,XD,Energy,2022,Demo Firm 026,demo firm 026,unconsolidated,371,93,17004
+69,XD,Services,2019,Demo Firm 038,demo firm 038,unconsolidated,38,8,13860
+69,XD,Services,2020,Demo Firm 038,demo firm 038,unconsolidated,-445,0,13562
+69,XD,Services,2021,Demo Firm 038,demo firm 038,unconsolidated,273,66,14115
+69,XD,Services,2022,Demo Firm 038,demo firm 038,unconsolidated,274,54,14263
+70,XD,Manufacturing,2018,Demo Firm 061,demo firm 061,unconsolidated,830,185,76752
+70,XD,Manufacturing,2019,Demo Firm 061,demo firm 061,unconsolidated,-572,0,76620
+70,XD,Manufacturing,2020,Demo Firm 061,demo firm 061,unconsolidated,3575,753,78988
+70,XD,Manufacturing,2021,Demo Firm 061,demo firm 061,unconsolidated,-499,0,86326
+70,XD,Manufacturing,2022,Demo Firm 061,demo firm 061,unconsolidated,-1163,0,91329
+71,XD,Manufacturing,2018,Demo Firm 062,demo firm 062,consolidated,26,6,407
+71,XD,Manufacturing,2019,Demo Firm 062,demo firm 062,consolidated,32,8,395
+71,XD,Manufacturing,2020,Demo Firm 062,demo firm 062,consolidated,8,,402
+71,XD,Manufacturing,2021,Demo Firm 062,demo firm 062,consolidated,21,4,395
+71,XD,Manufacturing,2022,Demo Firm 062,demo firm 062,consolidated,19,5,407
+72,XD,Manufacturing,2018,Demo Firm 063,demo firm 063,unconsolidated,92,14,4328
+72,XD,Manufacturing,2019,Demo Firm 063,demo firm 063,unconsolidated,143,25,4392
+72,XD,Manufacturing,2020,Demo Firm 063,demo firm 063,unconsolidated,71,12,4314
+72,XD,Manufacturing,2021,Demo Firm 063,demo firm 063,unconsolidated,-69,0,4220
+72,XD,Manufacturing,2022,Demo Firm 063,demo firm 063,unconsolidated,-22,0,4598
+73,XD,Manufacturing,2019,Demo Firm 065,demo firm 065,unconsolidated,284,49,3447
+73,XD,Manufacturing,2020,Demo Firm 065,demo firm 065,unconsolidated,538,78,3773
+73,XD,Manufacturing,2021,Demo Firm 065,demo firm 065,unconsolidated,462,70,3757
+73,XD,Manufacturing,2022,DEMO FIRM 065,demo firm 065,unconsolidated,335,45,3878
+74,XD,Manufacturing,2018,Demo Firm 066,demo firm 066,unconsolidated,369,90,3290
+74,XD,Manufacturing,2019,Demo Firm 066,demo firm 066,unconsolidated,367,91,3308
+74,XD,Manufacturing,2020,Demo Firm 066,demo firm 066,unconsolidated,276,71,3216
+74,XD,Manufacturing,2021,Demo Firm 066,demo firm 066,unconsolidated,313,88,3468
+74,XD,Manufacturing,2022,Demo Firm 066,demo firm 066,unconsolidated,412,119,3505
+75,XD,Finance,2018,Demo Firm 072,demo firm 072,consolidated,1012,191,11993
+75,XD,Finance,2019,Demo Firm 072,demo firm 072,consolidated,551,127,11659
+75,XD,Finance,2020,Demo Firm 072,demo firm 072,consolidated,956,185,12342
+75,XD,Finance,2021,Demo Firm 072,demo firm 072,consolidated,659,140,12810
+75,XD,Finance,2022,Demo Firm 072,demo firm 072,consolidated,1175,282,13235
+76,XD,Manufacturing,2020,Demo Firm 074,demo firm 074,unconsolidated,3918,766,156655
+76,XD,Manufacturing,2021,Demo Firm 074,demo firm 074,unconsolidated,1019,206,154580
+76,XD,Manufacturing,2022,Demo Firm 074,demo firm 074,unconsolidated,7665,1633,153554
+77,XD,Energy,2018,Demo Firm 085,demo firm 085,consolidated,-101,0,2111
+77,XD,Energy,2019,Demo Firm 085,demo firm 085,consolidated,-32,0,2053
+77,XD,Energy,2020,Demo Firm 085,demo firm 085,consolidated,-86,0,2025
+77,XD,Energy,2021,Demo Firm 085,demo firm 085,consolidated,-114,0,2173
+77,XD,Energy,2022,Demo Firm 085,demo firm 085,consolidated,-60,0,2275
+78,XD,Services,2018,Demo Firm 104,demo firm 104,unconsolidated,-5,0,38895
+78,XD,Services,2019,Demo Firm 104,demo firm 104,unconsolidated,2157,526,38479
+78,XD,Services,2020,Demo Firm 104,demo firm 104,unconsolidated,1201,341,41620
+78,XD,Services,2022,Demo Firm 104,demo firm 104,unconsolidated,33,8,46176
+79,XD,Finance,2019,Demo Firm 133,demo firm 133,unconsolidated,720,213,15693
+79,XD,Finance,2020,Demo Firm 133,demo firm 133,unconsolidated,1254,410,16840
+79,XD,Finance,2021, demo firm 133,demo firm 133,unconsolidated,1937,542,16651
+79,XD,Finance,2022,DEMO FIRM 133,demo firm 133,unconsolidated,1063,303,18214
+80,XD,Services,2018,Demo Firm 137,demo firm 137,consolidated,5167,1295,39372
+80,XD,Services,2019,Demo  Firm  137 ,demo firm 137,consolidated,5324,1516,41008
+80,XD,Services,2020,Demo Firm 137,demo firm 137,consolidated,6239,1656,43378
+80,XD,Services,2021,Demo Firm 137,demo firm 137,consolidated,5179,1346,45450
+80,XD,Services,2022,Demo Firm 137,demo firm 137,consolidated,4886,1300,45292
+81,XD,Energy,2018,Demo Group 04 Holdings,demo group 04 holdings,unconsolidated,7889,1389,78885
+81,XD,Energy,2019,Demo Group 04 Holdings,demo group 04 holdings,unconsolidated,6813,1348,79446
+81,XD,Energy,2020, demo group 04 holdings,demo group 04 holdings,unconsolidated,8634,1901,79680
+81,XD,Energy,2021,Demo Group 04 Holdings,demo group 04 holdings,unconsolidated,10520,1916,81267
+81,XD,Energy,2022,Demo Group 04 Holdings,demo group 04 holdings,unconsolidated,10070,2022,80606
+82,XD,Manufacturing,2018,Demo Group 08 Holdings,demo group 08 holdings,unconsolidated,-1427,0,133019
+82,XD,Manufacturing,2019,Demo Group 08 Holdings,demo group 08 holdings,unconsolidated,-1812,0,135037
+82,XD,Manufacturing,2020,Demo Group 08 Holdings,demo group 08 holdings,unconsolidated,-4569,0,132656
+82,XD,Manufacturing,2021,Demo Group 08 Holdings,demo group 08 holdings,unconsolidated,5242,1491,144651
+82,XD,Manufacturing,2022,Demo Group 08 Holdings,demo group 08 holdings,unconsolidated,4753,1215,158581
+83,XE,Energy,2018,Demo Firm 005,demo firm 005,consolidated,19,6,201
+83,XE,Energy,2019,Demo Firm 005,demo firm 005,consolidated,27,8,219
+83,XE,Energy,2020,Demo Firm 005,demo firm 005,consolidated,22,7,225
+83,XE,Energy,2021,Demo Firm 005,demo firm 005,consolidated,16,5,232
+84,XE,Energy,2018,Demo Firm 006,demo firm 006,consolidated,4422,838,131449
+84,XE,Energy,2019,Demo Firm 006,demo firm 006,consolidated,3770,705,135646
+84,XE,Energy,2020,Demo Firm 006,demo firm 006,consolidated,2890,647,135402
+84,XE,Energy,2021,Demo Firm 006,demo firm 006,consolidated,13151,2928,142997
+84,XE,Energy,2022,Demo Firm 006,demo firm 006,consolidated,13812,3108,155177
+85,XE,Energy,2018,Demo Firm 008,demo firm 008,consolidated,14,3,397
+85,XE,Energy,2019,Demo Firm 008,demo firm 008,consolidated,39,7,386
+85,XE,Energy,2020,Demo Firm 008,demo firm 008,consolidated,43,10,405
+85,XE,Energy,2021,Demo Firm 008,demo firm 008,consolidated,31,7,415
+85,XE,Energy,2022,Demo Firm 008,demo firm 008,consolidated,30,6,405
+86,XE,Services,2018,Demo Firm 009,demo firm 009,consolidated,2031,482,13916
+86,XE,Services,2019,Demo Firm 009,demo firm 009,consolidated,1380,293,13742
+86,XE,Services,2020,Demo Firm 009,demo firm 009,consolidated,1903,418,14920
+86,XE,Services,2021,Demo Firm 009,demo firm 009,consolidated,2280,495,16034
+86,XE,Services,2022,Demo Firm 009,demo firm 009,consolidated,1413,313,16088
+87,XE,Finance,2018,Demo Firm 011,demo firm 011,unconsolidated,6176,986,66348
+87,XE,Finance,2019,Demo Firm 011,demo firm 011,unconsolidated,5005,900,72852
+87,XE,Finance,2020,Demo Firm 011,demo firm 011,unconsolidated,8058,1463,79751
+87,XE,Finance,2021,Demo Firm 011,demo firm 011,unconsolidated,10460,1873,84806
+87,XE,Finance,2022,Demo Firm 011,demo firm 011,unconsolidated,9610,1653,89358
+88,XE,Services,2018,Demo Firm 015,demo firm 015,consolidated,937,159,19319
+88,XE,Services,2019,Demo Firm 015,demo firm 015,consolidated,493,,21237
+88,XE,Services,2021,Demo Firm 015,demo firm 015,consolidated,1985,324,21228
+88,XE,Services,2022,Demo Firm 015,demo firm 015,consolidated,1956,311,21374
+89,XE,Services,2018,Demo Firm 016,demo firm 016,unconsolidated,589,114,13986
+89,XE,Services,2019,Demo Firm 016,demo firm 016,unconsolidated,-20,0,13777
+89,XE,Services,2020,Demo Firm 016,demo firm 016,unconsolidated,426,98,13747
+90,XE,Services,2018, demo firm 017,demo firm 017,unconsolidated,14,4,302
+90,XE,Services,2019,Demo Firm 017,demo firm 017,unconsolidated,0,0,306
+90,XE,Services,2020,Demo Firm 017,demo firm 017,unconsolidated,-2,0,308
+90,XE,Services,2021,Demo Firm 017,demo firm 017,unconsolidated,15,4,317
+90,XE,Services,2022,DEMO FIRM 017,demo firm 017,unconsolidated,-2,0,331
+91,XE,Finance,2018,Demo Firm 018,demo firm 018,unconsolidated,196,30,1298
+91,XE,Finance,2019,Demo Firm 018,demo firm 018,unconsolidated,189,32,1269
+91,XE,Finance,2020,Demo Firm 018,demo firm 018,unconsolidated,149,26,1388
+91,XE,Finance,2021,Demo Firm 018,demo firm 018,unconsolidated,213,30,1511
+91,XE,Finance,2022,Demo Firm 018,demo firm 018,unconsolidated,172,22,1483
+92,XE,Energy,2018,Demo Firm 024,demo firm 024,unconsolidated,953,176,8911
+92,XE,Energy,2019,Demo Firm 024,demo firm 024,unconsolidated,761,129,9449
+92,XE,Energy,2020,Demo Firm 024,demo firm 024,unconsolidated,1129,224,9567
+92,XE,Energy,2021,Demo Firm 024,demo firm 024,unconsolidated,934,179,9759
+92,XE,Energy,2022,Demo Firm 024,demo firm 024,unconsolidated,1349,279,10116
+93,XE,Technology,2018,Demo Firm 027,demo firm 027,consolidated,122,34,1071
+93,XE,Technology,2019,Demo Firm 027,demo firm 027,consolidated,115,34,1107
+93,XE,Technology,2020,Demo Firm 027,demo firm 027,consolidated,166,50,1088
+94,XE,Services,2018,Demo Firm 028,demo firm 028,unconsolidated,338,,4064
+94,XE,Services,2019,Demo Firm 028,demo firm 028,unconsolidated,357,50,4385
+94,XE,Services,2020,DEMO FIRM 028,demo firm 028,unconsolidated,354,40,4408
+94,XE,Services,2021,Demo Firm 028,demo firm 028,unconsolidated,51,8,4828
+94,XE,Services,2022,Demo Firm 028,demo firm 028,unconsolidated,365,41,5115
+95,XE,Manufacturing,2018,Demo Firm 045,demo firm 045,consolidated,1381,303,24228
+95,XE,Manufacturing,2019,Demo Firm 045,demo firm 045,consolidated,1432,232,23806
+95,XE,Manufacturing,2020,Demo Firm 045,demo firm 045,consolidated,1315,287,24322
+95,XE,Manufacturing,2021,Demo Firm 045,demo firm 045,consolidated,1553,290,23842
+95,XE,Manufacturing,2022,Demo Firm 045,demo firm 045,consolidated,2256,,24602
+96,XE,Technology,2018,Demo Firm 049,demo firm 049,unconsolidated,397,65,34116
+96,XE,Technology,2019,Demo Firm 049,demo firm 049,unconsolidated,-399,0,36940
+96,XE,Technology,2020,Demo  Firm  049 ,demo firm 049,unconsolidated,1785,288,38302
+96,XE,Technology,2021,Demo Firm 049,demo firm 049,unconsolidated,-966,0,37361
+97,XE,Energy,2018,Demo Firm 055,demo firm 055,consolidated,3741,521,27050
+97,XE,Energy,2019,Demo Firm 055,demo firm 055,consolidated,2517,417,27814
+97,XE,Energy,2020,Demo Firm 055,demo firm 055,consolidated,1998,264,28275
+97,XE,Energy,2021,Demo Firm 055,demo firm 055,consolidated,2409,328,29767
+97,XE,Energy,2022,Demo Firm 055,demo firm 055,consolidated,3813,606,31024
+98,XE,Energy,2018,Demo Firm 056,demo firm 056,consolidated,165,41,2113
+98,XE,Energy,2019,Demo Firm 056,demo firm 056,consolidated,138,33,2115
+98,XE,Energy,2020,Demo Firm 056,demo firm 056,consolidated,233,64,2168
+99,XE,Technology,2018,Demo Firm 058,demo firm 058,consolidated,236,56,1631
+99,XE,Technology,2019,Demo Firm 058,demo firm 058,consolidated,150,31,1733
+99,XE,Technology,2020,Demo Firm 058,demo firm 058,consolidated,220,47,1831
+99,XE,Technology,2021, demo firm 058,demo firm 058,consolidated,275,65,2006
+99,XE,Technology,2022,Demo Firm 058,demo firm 058,consolidated,277,68,2017
+100,XE,Services,2020,Demo Firm 059,demo firm 059,consolidated,115,25,1234
+100,XE,Services,2021,Demo Firm 059,demo firm 059,consolidated,79,17,1238
+100,XE,Services,2022,Demo Firm 059,demo firm 059,consolidated,93,20,1316
+101,XE,Finance,2018,Demo Firm 060,demo firm 060,unconsolidated,12216,2366,94936
+101,XE,Finance,2019,Demo Firm 060,demo firm 060,unconsolidated,13314,2699,93351
+101,XE,Finance,2020, demo firm 060,demo firm 060,unconsolidated,16945,2868,95577
+101,XE,Finance,2021,Demo Firm 060,demo firm 060,unconsolidated,9647,1984,96834
+101,XE,Finance,2022,DEMO FIRM 060,demo firm 060,unconsolidated,18147,3350,104003
+102,XE,Energy,2020,Demo Firm 081,demo firm 081,unconsolidated,13,2,251
+102,XE,Energy,2021,Demo Firm 081,demo firm 081,unconsolidated,20,4,258
+102,XE,Energy,2022,Demo Firm 081,demo firm 081,unconsolidated,20,4,258
+103,XE,Services,2020,Demo Firm 091,demo firm 091,unconsolidated,22,3,2967
+103,XE,Services,2021,Demo Firm 091,demo firm 091,unconsolidated,120,20,2943
+103,XE,Services,2022,Demo Firm 091,demo firm 091,unconsolidated,-18,0,2866
+104,XE,Finance,2018,Demo Firm 099,demo firm 099,consolidated,-3451,0,70267
+104,XE,Finance,2019,Demo Firm 099,demo firm 099,consolidated,1125,239,71727
+104,XE,Finance,2020,Demo Firm 099,demo firm 099,consolidated,-1113,0,73354
+104,XE,Finance,2021,Demo Firm 099,demo firm 099,consolidated,1779,326,75584
+104,XE,Finance,2022,Demo Firm 099,demo firm 099,consolidated,-2447,0,76123
+105,XE,Technology,2018,Demo Firm 103,demo firm 103,consolidated,20,3,419
+105,XE,Technology,2019,Demo Firm 103,demo firm 103,consolidated,12,3,431
+105,XE,Technology,2020,Demo Firm 103,demo firm 103,consolidated,13,2,422
+105,XE,Technology,2021,Demo Firm 103,demo firm 103,consolidated,21,4,461
+105,XE,Technology,2022,Demo Firm 103,demo firm 103,consolidated,17,3,486
+106,XE,Manufacturing,2018,Demo Firm 128,demo firm 128,consolidated,99,31,1624
+106,XE,Manufacturing,2019,Demo Firm 128,demo firm 128,consolidated,122,35,1657
+106,XE,Manufacturing,2020,Demo Firm 128,demo firm 128,consolidated,106,33,1629
+106,XE,Manufacturing,2021,Demo Firm 128,demo firm 128,consolidated,142,43,1731
+106,XE,Manufacturing,2022,Demo Firm 128,demo firm 128,consolidated,176,50,1773
+107,XE,Finance,2018,Demo Firm 131,demo firm 131,unconsolidated,40,9,449
+107,XE,Finance,2019,Demo Firm 131,demo firm 131,unconsolidated,48,11,493
+107,XE,Finance,2020,Demo Firm 131,demo firm 131,unconsolidated,26,6,479
+107,XE,Finance,2021,Demo Firm 131,demo firm 131,unconsolidated,49,10,485
+108,XE,Energy,2018,Demo Firm 132,demo firm 132,consolidated,329,95,16192
+108,XE,Energy,2019,Demo Firm 132,demo firm 132,consolidated,-310,0,16056
+108,XE,Energy,2020,Demo Firm 132,demo firm 132,consolidated,-365,0,16336
+108,XE,Energy,2021, demo firm 132,demo firm 132,consolidated,123,36,17138
+108,XE,Energy,2022,Demo Firm 132,demo firm 132,consolidated,419,137,17868
+109,XE,Finance,2018,Demo Firm 134,demo firm 134,unconsolidated,14,4,355
+109,XE,Finance,2019,Demo Firm 134,demo firm 134,unconsolidated,11,3,377
+109,XE,Finance,2020,Demo Firm 134,demo firm 134,unconsolidated,25,8,373
+109,XE,Finance,2021,Demo Firm 134,demo firm 134,unconsolidated,28,9,389
+109,XE,Finance,2022,Demo Firm 134,demo firm 134,unconsolidated,38,12,419
+110,XE,Energy,2018,Demo Group 02 Holdings,demo group 02 holdings,consolidated,3627,1139,93276
+110,XE,Energy,2019,Demo Group 02 Holdings,demo group 02 holdings,consolidated,907,280,102097
+110,XE,Energy,2020,Demo Group 02 Holdings,demo group 02 holdings,consolidated,2426,700,106682
+110,XE,Energy,2021,Demo Group 02 Holdings,demo group 02 holdings,consolidated,2807,787,111842
+110,XE,Energy,2022,Demo Group 02 Holdings,demo group 02 holdings,consolidated,9101,3035,117146
+111,XE,Services,2018,Demo Group 03 Holdings,demo group 03 holdings,unconsolidated,28,6,386
+111,XE,Services,2019,Demo Group 03 Holdings,demo group 03 holdings,unconsolidated,55,11,393
+111,XE,Services,2020,Demo Group 03 Holdings,demo group 03 holdings,unconsolidated,33,7,387
+111,XE,Services,2021,Demo Group 03 Holdings,demo group 03 holdings,unconsolidated,51,12,378
+111,XE,Services,2022,DEMO GROUP 03 HOLDINGS,demo group 03 holdings,unconsolidated,41,9,382
+112,XE,Energy,2018,Demo Group 07 Holdings,demo group 07 holdings,unconsolidated,6,1,262
+112,XE,Energy,2019,Demo Group 07 Holdings,demo group 07 holdings,unconsolidated,15,2,255
+112,XE,Energy,2020,Demo Group 07 Holdings,demo group 07 holdings,unconsolidated,9,1,264
+112,XE,Energy,2021,Demo Group 07 Holdings,demo group 07 holdings,unconsolidated,16,2,281
+112,XE,Energy,2022,Demo Group 07 Holdings,demo group 07 holdings,unconsolidated,21,4,295
+113,XF,Finance,2018,Demo Firm 010,demo firm 010,consolidated,15,4,1153
+113,XF,Finance,2019,Demo Firm 010,demo firm 010,consolidated,-29,0,1137
+113,XF,Finance,2020,Demo Firm 010,demo firm 010,consolidated,-51,0,1219
+113,XF,Finance,2021,Demo Firm 010,demo firm 010,consolidated,-30,0,1270
+113,XF,Finance,2022,Demo Firm 010,demo firm 010,consolidated,-39,0,1247
+114,XF,Energy,2019,Demo Firm 012,demo firm 012,consolidated,163,47,1160
+114,XF,Energy,2020,Demo Firm 012,demo firm 012,consolidated,104,34,1258
+114,XF,Energy,2021,Demo Firm 012,demo firm 012,consolidated,168,56,1310
+114,XF,Energy,2022,Demo Firm 012,demo firm 012,consolidated,103,33,1417
+115,XF,Finance,2018,Demo Firm 021,demo firm 021,unconsolidated,21982,4268,127207
+115,XF,Finance,2019,Demo Firm 021,demo firm 021,unconsolidated,18550,3029,135087
+115,XF,Finance,2020,Demo Firm 021,demo firm 021,unconsolidated,16723,3074,136497
+115,XF,Finance,2021,Demo Firm 021,demo firm 021,unconsolidated,21860,,148995
+115,XF,Finance,2022,Demo Firm 021,demo firm 021,unconsolidated,18709,3031,162004
+116,XF,Technology,2018,Demo Firm 033,demo firm 033,consolidated,872,220,13629
+116,XF,Technology,2019,Demo Firm 033,demo firm 033,consolidated,-46,0,14410
+116,XF,Technology,2020,Demo Firm 033,demo firm 033,consolidated,1004,,14503
+116,XF,Technology,2021,Demo Firm 033,demo firm 033,consolidated,937,256,15176
+116,XF,Technology,2022,Demo Firm 033,demo firm 033,consolidated,58,16,16001
+117,XF,Services,2018,Demo Firm 046,demo firm 046,consolidated,-1038,0,41315
+117,XF,Services,2019,Demo Firm 046,demo firm 046,consolidated,-1143,0,41341
+117,XF,Services,2020,Demo Firm 046,demo firm 046,consolidated,-437,0,42731
+117,XF,Services,2021,Demo Firm 046,demo firm 046,consolidated,-513,0,44306
+117,XF,Services,2022,Demo Firm 046,demo firm 046,consolidated,-141,0,47674
+118,XF,Finance,2018,Demo Firm 047,demo firm 047,consolidated,1129,250,8467
+118,XF,Finance,2019,Demo Firm 047,demo firm 047,consolidated,1028,233,9199
+118,XF,Finance,2020,Demo Firm 047,demo firm 047,consolidated,1033,217,9437
+118,XF,Finance,2021,Demo Firm 047,demo firm 047,consolidated,1557,371,9416
+118,XF,Finance,2022,Demo Firm 047,demo firm 047,consolidated,1290,295,9665
+119,XF,Technology,2018,Demo Firm 052,demo firm 052,unconsolidated,38,4,411
+119,XF,Technology,2019,Demo Firm 052,demo firm 052,unconsolidated,18,2,428
+119,XF,Technology,2020,DEMO FIRM 052,demo firm 052,unconsolidated,48,5,451
+119,XF,Technology,2021,Demo Firm 052,demo firm 052,unconsolidated,37,5,447
+119,XF,Technology,2022,Demo Firm 052,demo firm 052,unconsolidated,44,6,444
+120,XF,Technology,2018, demo firm 053,demo firm 053,consolidated,-53,0,3726
+120,XF,Technology,2019,Demo  Firm  053 ,demo firm 053,consolidated,142,27,3674
+120,XF,Technology,2020,Demo Firm 053,demo firm 053,consolidated,-23,0,3639
+120,XF,Technology,2021,Demo Firm 053,demo firm 053,consolidated,-45,0,3836
+120,XF,Technology,2022,Demo  Firm  053 ,demo firm 053,consolidated,103,17,3811
+121,XF,Energy,2018,Demo Firm 054,demo firm 054,consolidated,135,41,3826
+121,XF,Energy,2019,Demo Firm 054,demo firm 054,consolidated,83,25,3870
+121,XF,Energy,2020, demo firm 054,demo firm 054,consolidated,41,12,4212
+121,XF,Energy,2021,Demo Firm 054,demo firm 054,consolidated,261,74,4481
+121,XF,Energy,2022,Demo Firm 054,demo firm 054,consolidated,34,11,4349
+122,XF,Services,2018,Demo Firm 069,demo firm 069,consolidated,50,14,330
+122,XF,Services,2019,Demo Firm 069,demo firm 069,consolidated,54,16,334
+122,XF,Services,2020,Demo Firm 069,demo firm 069,consolidated,33,9,357
+122,XF,Services,2021,Demo Firm 069,demo firm 069,consolidated,31,9,355
+122,XF,Services,2022, demo firm 069,demo firm 069,consolidated,34,10,355
+123,XF,Finance,2018,Demo Firm 075,demo firm 075,unconsolidated,248,51,1991
+123,XF,Finance,2019,Demo Firm 075,demo firm 075,unconsolidated,332,56,2121
+123,XF,Finance,2020,Demo Firm 075,demo firm 075,unconsolidated,218,,2293
+123,XF,Finance,2021,Demo Firm 075,demo firm 075,unconsolidated,258,48,2507
+123,XF,Finance,2022,Demo Firm 075,demo firm 075,unconsolidated,269,61,2539
+124,XF,Finance,2018,Demo Firm 076,demo firm 076,unconsolidated,93,13,1063
+124,XF,Finance,2019,Demo Firm 076,demo firm 076,unconsolidated,139,14,1060
+124,XF,Finance,2020,Demo Firm 076,demo firm 076,unconsolidated,144,15,1059
+124,XF,Finance,2021,Demo Firm 076,demo firm 076,unconsolidated,102,11,1142
+124,XF,Finance,2022,Demo Firm 076,demo firm 076,unconsolidated,73,8,1243
+125,XF,Manufacturing,2018,Demo Firm 077,demo firm 077,consolidated,26,5,723
+125,XF,Manufacturing,2020,Demo Firm 077,demo firm 077,consolidated,33,6,698
+126,XF,Finance,2018,Demo Firm 078,demo firm 078,consolidated,124,32,861
+126,XF,Finance,2019,Demo Firm 078,demo firm 078,consolidated,74,15,917
+126,XF,Finance,2020,Demo Firm 078,demo firm 078,consolidated,76,17,990
+126,XF,Finance,2021,Demo Firm 078,demo firm 078,consolidated,115,25,1005
+126,XF,Finance,2022,Demo Firm 078,demo firm 078,consolidated,135,32,985
+127,XF,Energy,2018,Demo Firm 080,demo firm 080,unconsolidated,16456,3455,142234
+127,XF,Energy,2019,Demo Firm 080,demo firm 080,unconsolidated,17458,3714,142450
+127,XF,Energy,2021,Demo Firm 080,demo firm 080,unconsolidated,24654,5297,162136
+127,XF,Energy,2022, demo firm 080,demo firm 080,unconsolidated,24671,6062,170843
+128,XF,Manufacturing,2018,Demo Firm 082,demo firm 082,unconsolidated,957,203,12233
+128,XF,Manufacturing,2019,Demo  Firm  082 ,demo firm 082,unconsolidated,846,174,12126
+128,XF,Manufacturing,2020,Demo Firm 082,demo firm 082,unconsolidated,476,101,13015
+128,XF,Manufacturing,2021,Demo Firm 082,demo firm 082,unconsolidated,1310,271,13933
+128,XF,Manufacturing,2022,DEMO FIRM 082,demo firm 082,unconsolidated,1215,310,13669
+129,XF,Energy,2019,Demo Firm 083,demo firm 083,unconsolidated,36,8,2750
+129,XF,Energy,2020,Demo Firm 083,demo firm 083,unconsolidated,-10,0,3016
+129,XF,Energy,2021,Demo Firm 083,demo firm 083,unconsolidated,-33,0,2963
+129,XF,Energy,2022,Demo Firm 083,demo firm 083,unconsolidated,-183,0,3172
+130,XF,Manufacturing,2019,Demo Firm 096,demo firm 096,unconsolidated,12613,2746,127030
+130,XF,Manufacturing,2020,Demo Firm 096,demo firm 096,unconsolidated,19299,3555,127309
+130,XF,Manufacturing,2021,Demo Firm 096,demo firm 096,unconsolidated,20368,3517,137237
+130,XF,Manufacturing,2022,Demo Firm 096,demo firm 096,unconsolidated,10534,2203,142113
+131,XF,Technology,2018,Demo Firm 098,demo firm 098,consolidated,-5,0,222
+131,XF,Technology,2019,Demo Firm 098,demo firm 098,consolidated,0,0,234
+131,XF,Technology,2020,Demo Firm 098,demo firm 098,consolidated,-1,0,254
+131,XF,Technology,2021,Demo Firm 098,demo firm 098,consolidated,7,1,251
+132,XF,Finance,2018,Demo Firm 100,demo firm 100,unconsolidated,10663,2324,112668
+132,XF,Finance,2019, demo firm 100,demo firm 100,unconsolidated,4483,1121,110860
+132,XF,Finance,2020,Demo Firm 100,demo firm 100,unconsolidated,6647,1759,119498
+133,XF,Manufacturing,2018,Demo Firm 102,demo firm 102,unconsolidated,86,11,4994
+133,XF,Manufacturing,2019,Demo Firm 102,demo firm 102,unconsolidated,350,37,5030
+133,XF,Manufacturing,2020,Demo Firm 102,demo firm 102,unconsolidated,219,26,5326
+134,XF,Finance,2018,Demo Firm 106,demo firm 106,consolidated,1157,371,43692
+134,XF,Finance,2019,Demo Firm 106,demo firm 106,consolidated,1654,495,42642
+134,XF,Finance,2020,Demo Firm 106,demo firm 106,consolidated,-481,,43670
+134,XF,Finance,2021,Demo Firm 106,demo firm 106,consolidated,-402,0,47189
+134,XF,Finance,2022,Demo Firm 106,demo firm 106,consolidated,1370,395,49447
+135,XF,Services,2018,Demo  Firm  107 ,demo firm 107,unconsolidated,8572,1320,93725
+135,XF,Services,2020,Demo Firm 107,demo firm 107,unconsolidated,12659,2469,105152
+135,XF,Services,2021,Demo Firm 107,demo firm 107,unconsolidated,9117,1735,109901
+135,XF,Services,2022,Demo Firm 107,demo firm 107,unconsolidated,13633,2498,119588
+136,XF,Technology,2018,Demo Firm 109,demo firm 109,unconsolidated,352,86,4017
+136,XF,Technology,2019,Demo Firm 109,demo firm 109,unconsolidated,333,83,4041
+136,XF,Technology,2020,DEMO FIRM 109,demo firm 109,unconsolidated,401,105,4170
+136,XF,Technology,2021,Demo Firm 109,demo firm 109,unconsolidated,277,67,4517
+136,XF,Technology,2022,Demo Firm 109,demo firm 109,unconsolidated,282,68,4428
+137,XF,Energy,2018,Demo Firm 112,demo firm 112,consolidated,7,2,732
+137,XF,Energy,2019,Demo Firm 112,demo firm 112,consolidated,8,2,779
+137,XF,Energy,2020,Demo Firm 112,demo firm 112,consolidated,29,8,819
+137,XF,Energy,2021,Demo Firm 112,demo firm 112,consolidated,4,1,813
+137,XF,Energy,2022,Demo Firm 112,demo firm 112,consolidated,18,5,812
+138,XF,Technology,2018,Demo Firm 113,demo firm 113,unconsolidated,28,7,378
+138,XF,Technology,2019,Demo Firm 113,demo firm 113,unconsolidated,23,6,380
+138,XF,Technology,2020,Demo Firm 113,demo firm 113,unconsolidated,35,8,415
+138,XF,Technology,2021,Demo Firm 113,demo firm 113,unconsolidated,32,7,447
+138,XF,Technology,2022,DEMO FIRM 113,demo firm 113,unconsolidated,17,4,486
+139,XF,Finance,2018,Demo Firm 117,demo firm 117,consolidated,-321,0,16037
+139,XF,Finance,2019,Demo Firm 117,demo firm 117,consolidated,66,13,16115
+139,XF,Finance,2020,Demo Firm 117,demo firm 117,consolidated,529,114,15631
+139,XF,Finance,2021,Demo Firm 117,demo firm 117,consolidated,685,140,16348
+139,XF,Finance,2022,Demo Firm 117,demo firm 117,consolidated,-1,0,17110
+140,XF,Finance,2020,Demo Firm 125,demo firm 125,unconsolidated,73,24,1854
+140,XF,Finance,2021,Demo Firm 125,demo firm 125,unconsolidated,169,56,2008
+140,XF,Finance,2022, demo firm 125,demo firm 125,unconsolidated,122,39,2125
+141,XF,Services,2018,Demo Firm 129,demo firm 129,consolidated,20721,3127,122714
+141,XF,Services,2019,Demo Firm 129,demo firm 129,consolidated,19600,2558,127276
+141,XF,Services,2020,Demo Firm 129,demo firm 129,consolidated,15977,1943,136541
+141,XF,Services,2021,Demo Firm 129,demo firm 129,consolidated,17434,2537,137867
+141,XF,Services,2022,Demo Firm 129,demo firm 129,consolidated,19087,2665,138511
+142,XF,Services,2019,Demo Firm 130,demo firm 130,unconsolidated,141,39,969
+142,XF,Services,2020,Demo  Firm  130 ,demo firm 130,unconsolidated,99,28,976
+142,XF,Services,2021,Demo Firm 130,demo firm 130,unconsolidated,139,38,980
+142,XF,Services,2022,Demo Firm 130,demo firm 130,unconsolidated,138,41,1044
+143,XF,Manufacturing,2018,Demo Group 06 Holdings,demo group 06 holdings,unconsolidated,2068,450,40831
+143,XF,Manufacturing,2019,Demo Group 06 Holdings,demo group 06 holdings,unconsolidated,3241,753,40386
+143,XF,Manufacturing,2020,Demo Group 06 Holdings,demo group 06 holdings,unconsolidated,2125,544,41928
+143,XF,Manufacturing,2021,Demo Group 06 Holdings,demo group 06 holdings,unconsolidated,1891,492,44523
+143,XF,Manufacturing,2022,Demo Group 06 Holdings,demo group 06 holdings,unconsolidated,779,197,46792
+144,XF,Energy,2018,Demo Group 09 Holdings,demo group 09 holdings,consolidated,758,176,14389
+144,XF,Energy,2019,Demo Group 09 Holdings,demo group 09 holdings,consolidated,846,173,14762
+144,XF,Energy,2020,Demo Group 09 Holdings,demo group 09 holdings,consolidated,143,31,14382
+145,XF,Technology,2020,Demo Group 12 Holdings,demo group 12 holdings,consolidated,64,13,799
+145,XF,Technology,2021,Demo Group 12 Holdings,demo group 12 holdings,consolidated,78,19,825
+145,XF,Technology,2022,Demo Group 12 Holdings,demo group 12 holdings,consolidated,52,13,873

@@ -1,0 +1,18 @@
+section,check,value
+financial,rows in input,669
+financial,distinct firm names as typed,197
+financial,distinct firm names after standardization,145
+financial,rows dropped: reporting scope not valid,8
+financial,rows dropped: profit or assets missing,22
+financial,rows in panel (firm-years),639
+financial,firms in panel,145
+financial,firm-years with tax missing,17
+ownership,links in input,890
+ownership,duplicate links,0
+ownership,links with subsidiary matched to a master ID,840
+ownership,links with parent matched to a master ID,660
+ownership,links with both matched,630
+panel,duplicate firm-years,0
+panel,firm-years with a recorded parent,497
+panel,firm-years with parent matched to a master ID,472
+panel,firm-years with parent financials,413
