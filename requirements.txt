@@ -1,1 +1,10 @@
+# pipeline
 pandas>=2.0
+
+# analysis notebook
+networkx>=3.0
+matplotlib>=3.7
+jupyterlab
+
+# tests
+pytest
