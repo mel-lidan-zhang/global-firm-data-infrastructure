@@ -19,7 +19,7 @@ python src/00_run_all.py
 
 The only dependency is pandas. The scripts find the repository folder themselves, so they
 run from any directory. Tested with pandas 2.0.3 (Python 3.11), 2.2.3 (Python 3.12) and
-3.0.5 (Python 3.13); all three write identical files.
+3.1.2 (Python 3.13); all three write identical files.
 
 ## What the pipeline does
 
@@ -78,18 +78,18 @@ pipeline regenerates the same files.
 
 Selected columns of version 2:
 
-| master_firm_id | country | year | firm_name_raw | profit | top_parent_name | top_parent_share | parent_count | parent_profit |
-|---|---|---|---|---|---|---|---|---|
-| 1 | CN | 2020 | Demo Parent A | 400 |  |  |  |  |
-| 1 | CN | 2021 | Demo Parent A | 420 |  |  |  |  |
-| 2 | DE | 2020 | Demo Firm 2 | 105 | Demo Parent C | 0.8 | 1.0 | 900.0 |
-| 2 | DE | 2021 | Demo Firm 2 | 130 | Demo Parent C | 0.8 | 1.0 | 950.0 |
-| 3 | MX | 2020 | Demo Parent C | 900 |  |  |  |  |
-| 3 | MX | 2021 | Demo Parent C | 950 |  |  |  |  |
-| 4 | US | 2020 | Demo Firm 1 | 100 | Demo Parent A | 0.75 | 1.0 | 400.0 |
-| 4 | US | 2021 | Demo Firm 1 | 80 | Demo Parent A | 0.6 | 2.0 | 420.0 |
-| 5 | US | 2020 | Demo Parent B | 700 |  |  |  |  |
-| 5 | US | 2021 | Demo Parent B | 730 |  |  |  |  |
+| master_firm_id | year | firm_name_raw | top_parent_name | parent_count | parent_profit |
+|---|---|---|---|---|---|
+| 1 | 2020 | Demo Parent A |  |  |  |
+| 1 | 2021 | Demo Parent A |  |  |  |
+| 2 | 2020 | Demo Firm 2 | Demo Parent C | 1.0 | 900.0 |
+| 2 | 2021 | Demo Firm 2 | Demo Parent C | 1.0 | 950.0 |
+| 3 | 2020 | Demo Parent C |  |  |  |
+| 3 | 2021 | Demo Parent C |  |  |  |
+| 4 | 2020 | Demo Firm 1 | Demo Parent A | 1.0 | 400.0 |
+| 4 | 2021 | Demo Firm 1 | Demo Parent A | 2.0 | 420.0 |
+| 5 | 2020 | Demo Parent B |  |  |  |
+| 5 | 2021 | Demo Parent B |  |  |  |
 
 In 2021 Demo Firm 1 has two parents (A with 60%, B with 40%). The panel keeps A as the top
 parent and records `parent_count = 2`, and the firm-year stays a single row.
@@ -116,9 +116,9 @@ These numbers describe the mock data only. They are not research results.
 ```
 ├── README.md
 ├── requirements.txt
-├── data/mock_data/     synthetic inputs
-├── docs/               pipeline_logic.md: the rules behind each step
-├── outputs/            the two panels the pipeline writes
+├── data/mock_data/              synthetic inputs
+├── docs/                        pipeline_logic.md: the rules behind each step
+├── outputs/                     the two panels the pipeline writes
 └── src/
     ├── 00_run_all.py            runs 01 then 02
     ├── 01_create_mock_data.py   writes the mock inputs
