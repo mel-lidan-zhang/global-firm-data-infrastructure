@@ -58,13 +58,12 @@ valid_scopes = {"consolidated", "unconsolidated"}
 financial = financial[financial["reporting_scope"].isin(valid_scopes)].copy()
 
 
-# Required non-missing core vars
-required_core = [c for c in ["profit", "assets", "asset"] if c in financial.columns]
-
 # normalize asset -> assets
 if "asset" in financial.columns and "assets" not in financial.columns:
     financial = financial.rename(columns={"asset": "assets"})
 
+# Required non-missing core vars
+required_core = [c for c in ["profit", "assets"] if c in financial.columns]
 financial = financial.dropna(subset=required_core)
 
 print("Rows after filters:", len(financial))
@@ -146,8 +145,9 @@ print(f"Ownership match rate to parent_master_firm_id: {par_match_rate:.1%}")
 own_top = (
     ownership_both.dropna(subset=["sub_master_firm_id"])
     .sort_values(["sub_master_firm_id", "year", "ownership_share"], ascending=[True, True, False])
-    .groupby(["sub_master_firm_id", "year"], as_index=False)
-    .first()
+    # keep the whole top row: groupby().first() would skip missing values column
+    # by column and could pair one parent's name with another parent's ID
+    .drop_duplicates(subset=["sub_master_firm_id", "year"], keep="first")
     [["sub_master_firm_id", "year", "parent_master_firm_id", "parent_name", "ownership_share"]]
     .rename(columns={
         "parent_name":"top_parent_name",
